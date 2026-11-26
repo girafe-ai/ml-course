@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#8B93A3" />
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#F2C77E" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="900" fill="#101217" />
+
+  <text x="800" y="92" text-anchor="middle" font-size="54" font-weight="bold" fill="#F4F5F7">Генерация презентаций</text>
+
+  
+  <rect x="560" y="132" width="480" height="58" rx="12" fill="#181C24" stroke="#39414F" stroke-width="1.5" />
+  <text x="800" y="169" text-anchor="middle" font-size="26" fill="#F4F5F7">Материалы + задача + шаблон</text>
+
+  
+  <path d="M800 192 V256 Q800 268 788 268 H222 Q210 268 210 280 V355" fill="none" stroke="#8B93A3" stroke-width="3" marker-end="url(#arrowGray)" />
+
+  
+  
+  <rect x="90" y="360" width="240" height="130" rx="12" fill="#142825" stroke="#6DE1D1" stroke-width="2" />
+  <text x="210" y="407" text-anchor="middle" font-size="28" fill="#F4F5F7">Составить</text>
+  <text x="210" y="439" text-anchor="middle" font-size="28" fill="#F4F5F7">план</text>
+  <text x="210" y="474" text-anchor="middle" font-size="24" font-weight="bold" fill="#6DE1D1">модель</text>
+
+  
+  <rect x="385" y="360" width="240" height="130" rx="12" fill="#142825" stroke="#6DE1D1" stroke-width="2" />
+  <text x="505" y="407" text-anchor="middle" font-size="28" fill="#F4F5F7">Подготовить</text>
+  <text x="505" y="439" text-anchor="middle" font-size="28" fill="#F4F5F7">содержание</text>
+  <text x="505" y="474" text-anchor="middle" font-size="24" font-weight="bold" fill="#6DE1D1">модель</text>
+
+  
+  <rect x="680" y="360" width="240" height="130" rx="12" fill="#211D2D" stroke="#B7A1EF" stroke-width="2" />
+  <text x="800" y="407" text-anchor="middle" font-size="28" fill="#F4F5F7">Собрать</text>
+  <text x="800" y="439" text-anchor="middle" font-size="28" fill="#F4F5F7">PPTX</text>
+  <text x="800" y="474" text-anchor="middle" font-size="24" font-weight="bold" fill="#B7A1EF">код</text>
+
+  
+  <rect x="975" y="360" width="240" height="130" rx="12" fill="#211D2D" stroke="#B7A1EF" stroke-width="2" />
+  <text x="1095" y="407" text-anchor="middle" font-size="28" fill="#F4F5F7">Получить</text>
+  <text x="1095" y="439" text-anchor="middle" font-size="28" fill="#F4F5F7">превью</text>
+  <text x="1095" y="474" text-anchor="middle" font-size="24" font-weight="bold" fill="#B7A1EF">код</text>
+
+  
+  <rect x="1270" y="360" width="240" height="130" rx="12" fill="#142825" stroke="#6DE1D1" stroke-width="2" />
+  <text x="1390" y="407" text-anchor="middle" font-size="28" fill="#F4F5F7">Проверить</text>
+  <text x="1390" y="439" text-anchor="middle" font-size="28" fill="#F4F5F7">результат</text>
+  <text x="1390" y="474" text-anchor="middle" font-size="24" font-weight="bold" fill="#6DE1D1">модель</text>
+
+  
+  <line x1="330" y1="425" x2="382" y2="425" stroke="#8B93A3" stroke-width="3" marker-end="url(#arrowGray)" />
+  <line x1="625" y1="425" x2="677" y2="425" stroke="#8B93A3" stroke-width="3" marker-end="url(#arrowGray)" />
+  <line x1="920" y1="425" x2="972" y2="425" stroke="#8B93A3" stroke-width="3" marker-end="url(#arrowGray)" />
+  <line x1="1215" y1="425" x2="1267" y2="425" stroke="#8B93A3" stroke-width="3" marker-end="url(#arrowGray)" />
+
+  
+  <path d="M1390 490 V526 Q1390 538 1378 538 H517 Q505 538 505 526 V495" fill="none" stroke="#F2C77E" stroke-width="3" marker-end="url(#arrowGold)" />
+  <text x="948" y="575" text-anchor="middle" font-size="24" font-weight="bold" fill="#F2C77E">правки</text>
+
+  
+  <path d="M1460 490 V605 Q1460 617 1448 617 H812 Q800 617 800 629 V650" fill="none" stroke="#8B93A3" stroke-width="3" marker-end="url(#arrowGray)" />
+
+  
+  <rect x="570" y="655" width="460" height="60" rx="12" fill="#181C24" stroke="#6DE1D1" stroke-width="1.5" />
+  <text x="800" y="694" text-anchor="middle" font-size="26" fill="#F4F5F7">Готовая презентация</text>
+  <text x="800" y="746" text-anchor="middle" font-size="24" fill="#AEB6C4">Редактируемые тексты, схемы и диаграммы</text>
+</svg>

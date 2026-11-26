@@ -1,0 +1,34 @@
+$ python3 pipeline.py --period 2026-10
+LLM_BACKEND=openai LLM_MODEL_FAST=qwen3.5:2b LLM_MODEL_SMART=qwen3:8b
+
+1/4 read_reviews
+2/4 label
+  разметка: 0 из кэша, 105 отправляем модели
+  [llm] openai:qwen3.5:2b 29.9s
+  [llm] openai:qwen3.5:2b attempt 1 failed: empty answer
+  [llm] openai:qwen3.5:2b 49.3s
+  [llm] openai:qwen3.5:2b attempt 1 failed: empty answer
+  [llm] openai:qwen3.5:2b 67.8s
+  [llm] openai:qwen3.5:2b attempt 1 failed: empty answer
+  [llm] openai:qwen3.5:2b 87.7s
+  [llm] openai:qwen3.5:2b attempt 1 failed: empty answer
+  [llm] openai:qwen3.5:2b 76.3s
+  [llm] openai:qwen3.5:2b attempt 2 failed: empty answer
+  [llm] openai:qwen3.5:2b 75.5s
+  [llm] openai:qwen3.5:2b attempt 2 failed: empty answer
+  [llm] openai:qwen3.5:2b 74.6s
+  [llm] openai:qwen3.5:2b attempt 2 failed: empty answer
+  [llm] openai:qwen3.5:2b 73.7s
+  [llm] openai:qwen3.5:2b attempt 2 failed: empty answer
+  [llm] openai:qwen3.5:2b 75.8s
+  [llm] openai:qwen3.5:2b attempt 1 failed: empty answer
+  [llm] openai:qwen3.5:2b 86.2s
+  [llm] openai:qwen3.5:2b attempt 1 failed: empty answer
+  [llm] openai:qwen3.5:2b 48.6s
+  [llm] openai:qwen3.5:2b attempt 2 failed: empty answer
+  [llm] openai:qwen3.5:2b 48.9s
+  [llm] openai:qwen3.5:2b attempt 2 failed: empty answer
+ошибка вызова модели: model call failed: empty answer
+без модели: python3 pipeline.py --no-llm
+
+exit=1; elapsed_seconds=260.07

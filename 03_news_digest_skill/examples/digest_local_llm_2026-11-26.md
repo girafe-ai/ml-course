@@ -1,0 +1,15 @@
+# Сводка: локальные языковые модели
+20.11–26.11.2026 · новостей найдено: 13, в сводке: 5
+
+Nvidia выпустила компактные ПК для запуска ИИ-моделей на 120 млрд параметров без облака, а Microsoft добавила в Windows 11 возможность объединять несколько ПК в локальный ИИ-кластер. Для Mac на Apple Silicon вышел локальный агент программирования LocalCode.
+
+## Программные инструменты и настройка
+
+- **LocalCode для Mac на Apple Silicon.** mjwsolo опубликовал LocalCode, локального агента для программирования на Mac с Apple Silicon. — [news.lavx.hu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVkwSWJRNThra1pKYXdmMGdIZng5VkV6dVA1c29RenNjWGFFU01Lbzk2dGlQN1JadXJlTm9mZjhHOUJ2VjJJbktITHlYRVAtVVdUS1QzYXdyVjJHTklkTmVncjQ5NEplNXdQWGRfUGxBcjlENUg1bjRWX1UxZDRyM0E3MGhFeHQySmtpVTBwbG5RclVkT0ZrYjJiWHNtV1VRS01xZTdsY05PeEc3Q05YWXZybkEtTEhpdWRvd3d3V2w?oc=5), 23.11
+- **Локальный ИИ после перехода с NVIDIA на AMD.** На Хабре разобрали, почему после замены видеокарты NVIDIA на AMD локальный ИИ может переключиться на CPU и как это исправить. — [Хабр](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5URnRzYnE0ZGowMUZjNWpCTFB3eXFEQXlxalp0bmFTMmhiN1VtWWIwQ0NtZEJhaHJrYU9qeEtqbVRMd0tjNDBQd0EzQ2dCSkhuN2haY3N3aGZPWnQ5YkFpS0NB0gFYQVVfeXFMT2ZRWFpNZ1VXa1dkaGprcmVRS2RTWk0xeGFrXzlPOXdjV3Iza0RfQXctTDFGb01rci1DcGFXdEdEdjdpNlZGTDI2eHN3ZDRoWGJyLWRqaTh2aA?oc=5), 24.11
+
+## Оборудование и инфраструктура
+
+- **Компактные ПК Nvidia для запуска моделей без облака.** Nvidia выпустила компактные ПК, рассчитанные на локальный запуск ИИ-моделей на 120 млрд параметров. — [iXBT.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNREdQTnNOVFJKN3BSd1h4TlFzcnJMaFVacEpUYnZwUzdnbTI5a3J5YWIwQVFjZE1PVXkxQmlpRG5lM0ZzdWZTYlhmRm5TRkVWZVJTQnNWRDB6ZjAydzQxTkNWOVBpV2UydGNiOWZIckozSTRERmlQMmtQUGcybV9lV20xVWhTblRNRU9oN0FYM0NLb2xuYVRITjJaa0ltaUNRQlJSLXQwQkRoU0RKOFVYZ1BSb1o2dVlHUDFVaU0yMlJ5OFJLUm5oVkxR0gHPAUFVX3lxTE9nRkhvLVJRbkJrT3lRcTV1c0xocWZOd2lLejRqOVljRmgwT0JLdS1xa243cmxzcF9pYkZuekxwZGVHZDFDNzdNZXFJQlExZWpsdkNjemhLaGU2MWZfaHVYYTR1RFRfWjZWenlBaS1TSzZJdnB6ZlVSckhfUmNkQ2hnU3l0cWh1QzB3UDBobUl6c2VjdHhMVUhDRHNGTkU3STJHRlJhdHhRbVdCc2lzVEhBZG1aRnpjalJqX3lBQlVoZUcyOHp4MzdxX2RJYnE1RQ?oc=5), 20.11
+- **Локальные ИИ-кластеры в Windows 11.** Microsoft добавила в Windows 11 поддержку RDMA по USB4, чтобы объединять несколько ПК в один локальный ИИ-кластер. — [GoHa.Ru](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMDdfZU0tTnYweEhmWElfZF9yaFlScTVBOUxYbTU0cFE0REtCel9MZXlUVVRQcGphTTQzbDBScXZkQTBsLTY4QXR3b2RxTnk3V3dYbTdVMDd5NHVWalEzNXNrY2N2aU9wd1Z4RjVncGxjTDJzeXhVek5LYzBVajFwS2ZZTTY2SjBpMFRkTGprZVVsbGlqWW1tN1lkUnFMem0ySzNYSVYwV0Q0YVlZNUptRzNwMUlTOFdTY3E3cmVsTmo1b1VSUWdtMHN2SkRXaUNYWFNXQmpmUGVZQQ?oc=5), 21.11
+- **Тест MSI Pro Max Edge AI+.** Вышел обзор MSI Pro Max Edge AI+ с 128 ГБ памяти для локального ИИ. — [Hardwareluxx Russia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeFNSNUpvdDhYX1dpam91akFzbG1ZR293TGVrTU1yLWJJMVZERWJJVkcxTTZaMHFacmVVbmh0cGhvTWl5S1lFWXZGLTJlMWctbVFRckY2dTN0U0w3NzRFdHR1VEQ4eVVBNHFocjcxLXpoajl3SzVuZGN3VEVQTU9tcEhTcy14ZnRDUDVPLWRBbnRzb29xT1B6cU1RUVdrY2Fyc0k1NXFURXdaRktaM0pFY09Zdzl0MXhEM2FnMi1QV0Z1Rnh3a09YSmNiZlJXNG1DNm1r?oc=5), 22.11

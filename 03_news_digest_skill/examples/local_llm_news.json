@@ -1,0 +1,112 @@
+{
+ "query": "локальные языковые модели",
+ "days": 7,
+ "fetched_at": "2026-11-26T07:30+00:00",
+ "errors": [],
+ "items": [
+  {
+   "id": "n01",
+   "title": "ИИ-тренды 2027–2030: локальный инференс, неязыковые модели и агентный слой в классическом ПО",
+   "source": "habr.com",
+   "date": "2026-11-26T07:01+00:00",
+   "url": "https://habr.com/ru/companies/lansoft_career/articles/1112508/",
+   "snippet": "Искусственный интеллект влияет на все отрасли и рынки. Меняются бизнес-модели, рабочие процессы и требования к инфраструктуре. Изменения происходят настолько быстро, что привычного горизонта технологического планирования уже недостаточно. Если раньше форсайт можно было проводить с большими интервалами, то теперь отслеживать технологические сдвиги, вызванные ИИ, и оценивать их последствия для бизне"
+  },
+  {
+   "id": "n02",
+   "title": "OpenAI «по ошибке» дали в подписке больше лимитов на модели Астру и Sol 6.2",
+   "source": "habr.com",
+   "date": "2026-11-26T06:43+00:00",
+   "url": "https://habr.com/ru/articles/1112514/",
+   "snippet": "Не успел я порадоваться лимитам на новую Астру и Sol-6.2, как OpenAI признались, что они просто по ошибке списывали со всех меньше. И теперь они будут расходоваться на 40% быстрее. Но списывать за их ошибку с нас задним числом они не будут. Так и живем Читать далее"
+  },
+  {
+   "id": "n03",
+   "title": "Вышло обновление открытого проекта LocalSend 1.19 для обмена файлами на любых устройствах по локальной сети",
+   "source": "habr.com",
+   "date": "2026-11-26T02:08+00:00",
+   "url": "https://habr.com/ru/articles/1112218/",
+   "snippet": "Состоялся выпуск обновления открытого проекта LocalSend 1.19 (на базе LocalSend Protocol ). Это кроссплатформенное решение для обмена файлами на любых устройствах (например, по Wi‑Fi между ноутбуком и смартфоном) по локальной сети без использования интернета или сторонних серверов. Читать далее"
+  },
+  {
+   "id": "n04",
+   "title": "Узбекистан отдал OpenAI и Meta корпус узбекского языка для обучения нейросетей",
+   "source": "Пресса.uz – Новости Узбекистана",
+   "date": "2026-11-25T13:29+00:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90RlF2U3c4QkdNQ05LMGJsekQwRjdFamFWRUx0ZTlQaF9RQVBnVXNGVmFUVjNER28yUUljYVFBQkg5OWdGT2pjWWtSYW9SRWNvM0NiZmhBa0pZdllGU3QtcmMyeExwVDVGYmJqSmltVklDcFY2amFzVjdNeGlUcEE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n05",
+   "title": "Content AI выходит на рынок агентной автоматизации с платформой Content AI Novella",
+   "source": "Компьютерра",
+   "date": "2026-11-25T10:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUNnNjc1akpsbHBUYzVNZ1RKU1ZvVmNWWTNQV0pCVFoyc2dqU2hWV3gyaWxKeWQ5VHBCWkF4RWpCalc3T2tfRlNWbHVyM2xiYi1WYUFIalpiUHpFMFVicUFkZTVfUGxsV1B2dUEtbUhQcS03SEtpWnRzYzBQXzdETTdmanZvRUoySE10T1U2ekw0eWh0X2RxcXlpMFh3SlBwcElzQ2NGdmV2VFU1dDJfQjZMUVlKNnE4?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n06",
+   "title": "Конец эпохи ИИ-экспериментов: как компании встраивают нейросети в рабочие процессы",
+   "source": "CNews.ru",
+   "date": "2026-11-24T17:17+00:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Lekp4dkR0b0VGNG9KYlRieXNyNVRDVVk3VTFoM2c2Y3BRMWVVUi1JUi1ySWFpZWwwTzYwMFQ1Z1R1emdnbVM3c1VMX2ZfaUhrNEM0VER3MGM3MFZ0RVJ2VXM4WTU4R2pTV1dsMW5UbEFKTjdIekJvOFBTNWs5cG8?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n07",
+   "title": "Почему после замены NVIDIA на AMD локальный ИИ переключается на CPU и как это исправить",
+   "source": "Хабр",
+   "date": "2026-11-24T08:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5URnRzYnE0ZGowMUZjNWpCTFB3eXFEQXlxalp0bmFTMmhiN1VtWWIwQ0NtZEJhaHJrYU9qeEtqbVRMd0tjNDBQd0EzQ2dCSkhuN2haY3N3aGZPWnQ5YkFpS0NB0gFYQVVfeXFMT2ZRWFpNZ1VXa1dkaGprcmVRS2RTWk0xeGFrXzlPOXdjV3Iza0RfQXctTDFGb01rci1DcGFXdEdEdjdpNlZGTDI2eHN3ZDRoWGJyLWRqaTh2aA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "mjwsolo публикует LocalCode, локальный агент для программирования для Mac на Apple Silicon",
+   "source": "news.lavx.hu",
+   "date": "2026-11-23T00:49+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVkwSWJRNThra1pKYXdmMGdIZng5VkV6dVA1c29RenNjWGFFU01Lbzk2dGlQN1JadXJlTm9mZjhHOUJ2VjJJbktITHlYRVAtVVdUS1QzYXdyVjJHTklkTmVncjQ5NEplNXdQWGRfUGxBcjlENUg1bjRWX1UxZDRyM0E3MGhFeHQySmtpVTBwbG5RclVkT0ZrYjJiWHNtV1VRS01xZTdsY05PeEc3Q05YWXZybkEtTEhpdWRvd3d3V2w?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n09",
+   "title": "Тест и обзор: MSI Pro Max Edge AI+: 128 ГБ памяти для локального ИИ",
+   "source": "Hardwareluxx Russia",
+   "date": "2026-11-22T14:38+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeFNSNUpvdDhYX1dpam91akFzbG1ZR293TGVrTU1yLWJJMVZERWJJVkcxTTZaMHFacmVVbmh0cGhvTWl5S1lFWXZGLTJlMWctbVFRckY2dTN0U0w3NzRFdHR1VEQ4eVVBNHFocjcxLXpoajl3SzVuZGN3VEVQTU9tcEhTcy14ZnRDUDVPLWRBbnRzb29xT1B6cU1RUVdrY2Fyc0k1NXFURXdaRktaM0pFY09Zdzl0MXhEM2FnMi1QV0Z1Rnh3a09YSmNiZlJXNG1DNm1r?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n10",
+   "title": "Microsoft добавила в Windows 11 технологию RDMA по USB4 для объединения нескольких ПК в единый локальный ИИ-кластер",
+   "source": "GoHa.Ru",
+   "date": "2026-11-21T19:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMDdfZU0tTnYweEhmWElfZF9yaFlScTVBOUxYbTU0cFE0REtCel9MZXlUVVRQcGphTTQzbDBScXZkQTBsLTY4QXR3b2RxTnk3V3dYbTdVMDd5NHVWalEzNXNrY2N2aU9wd1Z4RjVncGxjTDJzeXhVek5LYzBVajFwS2ZZTTY2SjBpMFRkTGprZVVsbGlqWW1tN1lkUnFMem0ySzNYSVYwV0Q0YVlZNUptRzNwMUlTOFdTY3E3cmVsTmo1b1VSUWdtMHN2SkRXaUNYWFNXQmpmUGVZQQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n11",
+   "title": "Казахстан получил уникальный шанс на рынке нейросетей: локальные массивы данных поменяют условия",
+   "source": "Правда.Ру",
+   "date": "2026-11-21T12:37+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjRaZGdYWVFBMm5VdTVjLW9ZLW5HYm1PV0dqeXREUEFTaTE5ekRNWFhfTVotaXhEd19Kb1MtRjdZaE51Mm94LXgtVWVEWXd6S2w0TXpTVGh1LUY0NGJCeDh6MnZvdXBGNEpBSWtiLV9pTzc5NUQxdk54TWhsSktkRkVzQXBMcHph?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "Nvidia выпустила компактные ПК для запуска ИИ-моделей на 120 млрд параметров без облака",
+   "source": "iXBT.com",
+   "date": "2026-11-20T13:19+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNREdQTnNOVFJKN3BSd1h4TlFzcnJMaFVacEpUYnZwUzdnbTI5a3J5YWIwQVFjZE1PVXkxQmlpRG5lM0ZzdWZTYlhmRm5TRkVWZVJTQnNWRDB6ZjAydzQxTkNWOVBpV2UydGNiOWZIckozSTRERmlQMmtQUGcybV9lV20xVWhTblRNRU9oN0FYM0NLb2xuYVRITjJaa0ltaUNRQlJSLXQwQkRoU0RKOFVYZ1BSb1o2dVlHUDFVaU0yMlJ5OFJLUm5oVkxR0gHPAUFVX3lxTE9nRkhvLVJRbkJrT3lRcTV1c0xocWZOd2lLejRqOVljRmgwT0JLdS1xa243cmxzcF9pYkZuekxwZGVHZDFDNzdNZXFJQlExZWpsdkNjemhLaGU2MWZfaHVYYTR1RFRfWjZWenlBaS1TSzZJdnB6ZlVSckhfUmNkQ2hnU3l0cWh1QzB3UDBobUl6c2VjdHhMVUhDRHNGTkU3STJHRlJhdHhRbVdCc2lzVEhBZG1aRnpjalJqX3lBQlVoZUcyOHp4MzdxX2RJYnE1RQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Пит Уорден утверждает, что локальный ИИ может не уступать облачным моделям в повседневной работе.",
+   "source": "news.lavx.hu",
+   "date": "2026-11-20T00:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdHBOTnN3SjdJT1VOWE43eDhxYjgxQkp3RlFWRFJLN0hwaGdibFJNWDdYX2xPWGE1cWZrVnRDZi1JOGllZ0JmMEtzbEMtTGVnQndGVXpSN1RSUlFHNWc5aDRZX2JXb2FDT2lvLWdEWjR1b25mOUtQWmh2M3BoR2txYndEc25TVzF4NzlPSmdiLUJtMUNiWlc2NllBN1Z6cGJVSlRKOE5fVy1sRmR6cUlwVjl5UnRDT2hGay14blI3VlBmS1M5Ml9EcXlB?oc=5",
+   "snippet": ""
+  }
+ ]
+}

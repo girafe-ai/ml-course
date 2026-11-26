@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "news-digest",
+    "arguments": {
+      "args": "{\"topic\": \"open-source language models\"}"
+    },
+    "response": "Tool 'news-digest' was not available in this request. Available tools: [edit, load_skill, read_image, shell, tree, write]."
+  },
+  {
+    "tool": "web-search",
+    "arguments": {
+      "args": "{\"query\": \"open-source language models news latest 7 days\"]"
+    },
+    "response": "Tool 'web-search' was not available in this request. Available tools: [edit, load_skill, read_image, shell, tree, write]."
+  }
+]

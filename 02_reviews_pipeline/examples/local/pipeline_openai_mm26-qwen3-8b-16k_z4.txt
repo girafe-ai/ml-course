@@ -1,0 +1,25 @@
+$ python3 pipeline.py --period 2026-10
+LLM_BACKEND=openai LLM_MODEL_FAST=mm26-qwen3-8b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+1/4 read_reviews
+2/4 label
+  разметка: 0 из кэша, 105 отправляем модели
+  [llm] openai:mm26-qwen3-8b:16k 23.9s
+  [llm] openai:mm26-qwen3-8b:16k 37.6s
+  [llm] openai:mm26-qwen3-8b:16k 50.9s
+  [llm] openai:mm26-qwen3-8b:16k 64.7s
+  [llm] openai:mm26-qwen3-8b:16k 53.9s
+  [llm] openai:mm26-qwen3-8b:16k 44.1s
+3/4 count
+4/4 conclusions
+  [llm] openai:mm26-qwen3-8b:16k 11.8s
+  ✗ попытка 1: отклонено выводов 1: [('Доля негативных отзывов по приложению {app.negative_share} (было {app.negative_share_prev}), при этом средняя оценка {app.avg_rating} — это критический сигнал для продакт-менеджера, нужно срочно улучшать UX и исправлять баги.', 'нет такой метрики {app.negative_share_prev}')]
+  [llm] openai:mm26-qwen3-8b:16k 10.1s
+  ✗ попытка 2: отклонено выводов 2: [('Доля негативных отзывов по теме «Приложение» {app.negative_share} (было {app.negative_share_prev}), при этом средняя оценка {app.avg_rating} — это критический сигнал для продакт-менеджера, нужно срочно улучшить UX и исправить баги.', 'нет такой метрики {app.negative_share_prev}'), ('Доля негативных отзывов по теме «Цены и промо» {prices.negative_share} (было {prices.negative_share_prev}) осталась высокой, при этом доля отзывов {prices.share} (было {prices.share_prev}) выросла — стоит проверить прозрачность цен и качество промо.', 'нет такой метрики {prices.negative_share_prev}')]
+✓ метки есть у всех 105 отзывов (2026-10 и 2026-09), темы только из taxonomy.md
+✓ все числа в таблице и выводах посчитаны кодом из меток
+✗ выводов принято: 5, отклонено: 2 (нельзя писать цифры самому; метрики — только своих тем)
+готово: out/report_2026-10_продакт_менеджер.md
+
+exit=0; elapsed_seconds=103.69

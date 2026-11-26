@@ -1,0 +1,38 @@
+[
+  {
+    "tool": "load_skill",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "error"
+  },
+  {
+    "tool": "shell",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "ok"
+  },
+  {
+    "tool": "tree",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "ok"
+  }
+]

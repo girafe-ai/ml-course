@@ -1,0 +1,112 @@
+=== goose_qwen3.5-4b_initial.txt ===
+  [llm] goose:qwen3.5:4b attempt 1 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+  [llm] goose:qwen3.5:4b attempt 2 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+Не удалось собрать слайд: model call failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+real 33.95
+user 0.55
+sys 0.24
+
+=== goose_qwen3.5-4b_repair.txt ===
+  [llm] goose:qwen3.5:4b 14.5s
+Первая попытка отклонена: caption должен содержать 1–55 печатных символов
+  [llm] goose:qwen3.5:4b 26.9s
+  [llm] goose:qwen3.5:4b attempt 1 failed: $: missing keys ['caption', 'input', 'output', 'steps', 'title'], extra keys ['additionalProperties', 'properties', 'required', 'type']
+  [llm] goose:qwen3.5:4b 26.4s
+  [llm] goose:qwen3.5:4b attempt 2 failed: $: missing keys ['caption', 'input', 'output', 'steps', 'title'], extra keys ['additionalProperties', 'properties', 'required', 'type']
+Не удалось собрать слайд: model call failed: $: missing keys ['caption', 'input', 'output', 'steps', 'title'], extra keys ['additionalProperties', 'properties', 'required', 'type']
+real 67.94
+user 1.06
+sys 0.39
+
+=== goose_qwen3.5-4b_fields.txt ===
+  [llm] goose:qwen3.5:4b 177.8s
+  [llm] goose:qwen3.5:4b attempt 1 failed: $.steps: expected array
+  [llm] goose:qwen3.5:4b 212.7s
+Первая попытка отклонена: output должен содержать 1–28 печатных символов
+  [llm] goose:qwen3.5:4b 71.3s
+Не удалось собрать слайд: output должен содержать 1–28 печатных символов
+real 461.97
+user 1.05
+sys 0.39
+
+=== goose_qwen3.5-4b_lines.txt ===
+  [llm] goose:qwen3.5:4b 31.3s
+Первая попытка отклонена: ожидалось 9 строк, получено 6
+  [llm] goose:qwen3.5:4b 59.1s
+Не удалось собрать слайд: ожидалось 9 строк, получено 6
+real 90.49
+user 0.81
+sys 0.19
+
+=== goose_qwen3.5-4b_form.txt ===
+  [llm] goose:qwen3.5:4b 2.1s
+Отклонённый ответ 1:
+Построение презентации с редактируемыми элементами
+Причина: ожидалось 9 строк, получено 1
+  [llm] goose:qwen3.5:4b 2.7s
+Отклонённый ответ 2:
+Модель | Создает план по материалам
+Код | Формирует контент для слайдов
+Код | Генерирует структуру PPTX
+Превью | Подготовлено интерактивное
+ИИ | Оценил согласованность контента
+Причина: ожидалось 9 строк, получено 5
+Не удалось собрать слайд: ожидалось 9 строк, получено 5
+real 4.84
+user 0.50
+sys 0.16
+
+=== z4_goose_qwen3-8b_form.txt ===
+  [llm] goose:mm26-qwen3-8b:16k 28.6s
+Отклонённый ответ 1:
+Заголовок: Генерация презентаций  
+Исходные материалы: Материалы, задачи, шаблон  
+Модель | Составляет план  
+Модель | Готовит содержание  
+Код | Собирает презентацию  
+Код | Создаёт превью  
+Модель | Проверяет результат  
+Результат: Презентация с редактируемыми элементами  
+Польза результата: Упрощение создания презентаций с автоматической проверкой и редактированием
+Причина: input должен содержать 1–28 печатных символов
+  [llm] goose:mm26-qwen3-8b:16k 30.6s
+Отклонённый ответ 2:
+Заголовок: Генерация презентаций  
+Исходные материалы: Материалы, задачи, шаблон  
+Модель | Составляет план  
+Модель | Готовит содержание  
+Код | Собирает презентацию  
+Код | Создаёт превью  
+Модель | Проверяет результат  
+Результат: Презтизация с редактируемыми элементами  
+Польза результата: Упрощение создания презентаций с автоматической проверкой и редактированием
+Причина: input должен содержать 1–28 печатных символов
+Не удалось собрать слайд: input должен содержать 1–28 печатных символов
+real 59.28
+user 0.60
+sys 0.20
+
+=== goose_qwen3.5-4b_fields_separate.txt ===
+  [llm] goose:qwen3.5:4b 1.3s
+Отклонённый ответ 1: Генерация презентаций из материалов и задач
+Причина: title должен содержать 1–34 печатных символов
+  [llm] goose:qwen3.5:4b 1.1s
+Отклонённый ответ 2: Генерация презентаций из материалов
+Причина: title должен содержать 1–34 печатных символов
+Не удалось собрать слайд: title должен содержать 1–34 печатных символов
+real 2.50
+user 0.50
+sys 0.12
+
+=== z4_goose_qwen3-8b_fields_separate.txt ===
+  [llm] goose:mm26-qwen3-8b:16k 13.2s
+Отклонённый ответ 1: Генерация презентаций из материалов
+Причина: title должен содержать 1–34 печатных символов
+  [llm] goose:mm26-qwen3-8b:16k 78.9s
+Отклонённый ответ 2: Генерация презентаций из материалов
+Причина: title должен содержать 1–34 печатных символов
+Не удалось собрать слайд: title должен содержать 1–34 печатных символов
+real 92.17
+user 0.49
+sys 0.17
+

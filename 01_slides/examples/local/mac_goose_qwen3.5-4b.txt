@@ -1,0 +1,13 @@
+  [llm] goose:qwen3.5:4b 0.9s
+  [llm] goose:qwen3.5:4b 0.9s
+  [llm] goose:qwen3.5:4b 0.9s
+Отклонённая подпись: Сделать презентацию в PPTX
+Причина: action должен содержать 1–25 печатных символов
+  [llm] goose:qwen3.5:4b 0.9s
+  [llm] goose:qwen3.5:4b 0.8s
+  [llm] goose:qwen3.5:4b 0.8s
+Пять шагов проверены. Слайд: mac_goose_qwen3.5-4b.pptx
+Превью: mac_goose_qwen3.5-4b.svg
+real 5.35
+user 1.33
+sys 0.30

@@ -1,0 +1,925 @@
+{
+ "note": "всё, что собрал скрипт fetch_news.py в этом запуске агента (все запросы вместе)",
+ "items": [
+  {
+   "id": "n01",
+   "title": "OpenAI «по ошибке» дали в подписке больше лимитов на модели Астру и Sol 6.2",
+   "source": "habr.com",
+   "date": "2026-11-26T06:43+00:00",
+   "url": "https://habr.com/ru/articles/1112514/",
+   "snippet": "Не успел я порадоваться лимитам на новую Астру и Sol-6.2, как OpenAI признались, что они просто по ошибке списывали со всех меньше. И теперь они будут расходоваться на 40% быстрее. Но списывать за их ошибку с нас задним числом они не будут. Так и живем Читать далее"
+  },
+  {
+   "id": "n02",
+   "title": "Искусственный интеллект в работе: 26 открытых уроков",
+   "source": "habr.com",
+   "date": "2026-11-26T05:05+00:00",
+   "url": "https://habr.com/ru/companies/otus/articles/1111806/",
+   "snippet": "Как перейти от экспериментов с LLM к полноценным AI‑решениям, готовым к работе в реальных проектах? В дайджесте собрали открытые уроки, которые помогут разобраться в современных технологиях AI/ML и развить востребованные инженерные компетенции. Изучить программу"
+  },
+  {
+   "id": "n03",
+   "title": "Cisco и OpenAI представили Shirudo — платформу для обеспечения безопасности Linux на базе eBPF",
+   "source": "habr.com",
+   "date": "2026-11-26T02:25+00:00",
+   "url": "https://habr.com/ru/articles/1112166/",
+   "snippet": "Cisco и OpenAI представили Shirudo — платформу с открытым исходным кодом для обеспечения безопасности Linux на базе eBPF . Проект предназначен для защиты работающих систем Linux от эксплуатации уязвимостей, не требуя при этом перезагрузки системы или остановки приложений. Решение поддерживает архитектуры x86-64, ARM64 и RISC-V и распространяется по лицензии BSD 2-Clause; при этом для BPF-программ "
+  },
+  {
+   "id": "n04",
+   "title": "Virtual Patient Platform Simulates Multi-Session Psychotherapy Training Using Large Language Models",
+   "source": "Bioengineer.org",
+   "date": "2026-11-26T01:29+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmRjR2dyYW9aRE9vcGotR2xiQVFsTzJtS1hGTEJTdFQ5N3VwcWhJQWNzbG84ZjVhN1VFQUs2VDBGSE5URzgtOVYyRFlsZTFKOUYzLUVSaUl4UEhaSDRfTVgwM21RbUJVdkhaSUp6YkpycUNMNFpMR1BiWDhPUXJES2t6YjVZeXZkQ0hsNW03WlZQVW8ySnNnUHY1UlE2czd5aW1ZZlpacDMtRmpHSFZCM0ZkenZIcHhXbmZWY0dlZl9Ydw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n05",
+   "title": "agy-fast Antigravity Plugin: 33.7% Fewer Turns, Real?",
+   "source": "explainx.ai",
+   "date": "2026-11-26T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHhyWEM2aDVEMUJ0WTlLWExrMVVKNFYyei1zMTU1NFhxME9JS1gyR3BUcWgxQmI0djlmeHAyN2IwbEIybWF1RGxlYkp4MTFrbUVuNXZ2NkhsTlRZQkFfM3hwa1ozZDNUUzEyTkJONTh3NkFKeXNjLVFJTVBVcE40R3NKejlIY1I5QlZQbDdkRlp4c21nODh5aXZQRmMwVTRTSkFtRXhpdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n06",
+   "title": "20 Repos, 2M Stars: The Open Source Text Mining Tools That Read, Retrieve and Teach.",
+   "source": "HackerNoon",
+   "date": "2026-11-25T18:06+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRy0xZjVFNjZwQnhULTBuZEY0aFhhWERfRmVqSkJQOVFVWFVxRnZOT3R4M1hzZkJaQnNSb0FKVlZhaVdVdGJwRDJfNXdWYTl0MlB0cGxrVFZQTVBVRUlsQnJ1NXQ4R212UDNTNk1XZTN3ak9ocVotdDFDQWRFVFhsZ05VVDJfZ29HOVFkeHg1bHljZTE2OHE0cDNSNHR5QnR1UURLTjdB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n07",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "source": "Google Research",
+   "date": "2026-11-25T17:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSWQ3TFJEa3ZDekxUZllOanhyeHBYWEUyWVF3WXc3eXhKY0JnWTQxYzduS2wxYWJNTy1KM1BiVUFJNi1MRjlERVlqVUZ3aWpKMlRJZUtoUVNXUXNtNGpfRXVWLWFBM1YyYWUwS2NqZHhRZDE5QmxhWGJDcmRLemItM3RR?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "PostgreSQL 19 Delivering Nice Performance Gains, Benchmarks On 6th Gen AMD EPYC Venice",
+   "source": "Phoronix",
+   "date": "2026-11-25T16:31+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kUkM1RWpoSWJtVjlBajBwWkJtX1BjYUZlSWZRcUpSX0ZhNmdvU3VqWXV4dzZCUzBuTmtkcEFzR2JFbElTSURVLXpkXy04VjBLS0x4RzBsX2l6MmRPZ0p4ajFtTkE3cEU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n09",
+   "title": "Abacus AI, ChatLLM plans and comparison with ChatGPT and Claude",
+   "source": "Pasquale Pillitteri",
+   "date": "2026-11-25T16:26+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3ZTb3dQMTdxWFZPQnVlVUs1NUZ6MUZBZWYtd1lCU1loWTZjemU4Smg5STdEdlR0aHpOblo3VURtdGhBajByNVV3YjFLTTRMNFVHdlNwdGFRbkV4Y0tWbE1scGxPWHdXYzlzRVlnM3ZHYzQyeUdnbk45YktqVDRYbVdDV3AybVpZMlFKenRB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n10",
+   "title": "European Commission cyberattack: EU Academy leak",
+   "source": "NeoTeo",
+   "date": "2026-11-25T14:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWFuNXBQektzS3FmZE1sbE0ybnVSREk0Nk9yOWY0WkFjbmtnTmlIYXJaYzh3Mmh1dTBUVWY3YnBjdU1fcmtTZWoyRGs1SEQ5SGdGclN6N012eWNJVjdpMUdZX2RsRVd1NU03WUM0S3ItVURlYVluR21LaGdtTklLRVpLUDVvNW5OXzBGZmo2MkNUR2dqVGFJUFJWTjlnSUk?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n11",
+   "title": "The Roadmap to Becoming an AI Security Engineer in 2027",
+   "source": "KDnuggets",
+   "date": "2026-11-25T14:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWxzZWctQlAtS2VYRExoZjFjNWhiRHllUDJIS0V4ZHdod0pycEpjQVMydS1oYTlnTXRqSHQzcDVhRTZoSFpZcThaR0N5WkRUbkhPQXU5M255aTZZRmdYdWlVMzA2TkdwWnRrQnpBUjBqdUNhQy1ZNXRuN3VrNVFfc19RYUxOVHJF?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "One Claude Code App Build Saves $10 Using the Free LLM API",
+   "source": "Geeky Gadgets",
+   "date": "2026-11-25T09:47+00:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Tckk5TkgzTGNrM0xvQzFxQVhjSnhjUWliTjgzSGRGRXJvRkIxN3dNQ3duN3hkYjV6ZE5aVDQ4NVVJSVQ4eGVEWmEtVXJBTndlalJudnFfazg5VWx4SFNoem04bjA5Qlh0U2NJeldYTjBTWjg?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Best Free AI Models 2026: What's Free and Where to Use It",
+   "source": "Fello AI",
+   "date": "2026-11-25T09:11+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n14",
+   "title": "Treat Your LLM as a Supplier -",
+   "source": "Enterprise Times",
+   "date": "2026-11-25T07:13+00:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iMXNnSklNU09KM2NLdlpsTWhrME9YUlVCLUZyRzBUeHk1R3BpenpZTTJ0SFFBVXlKaF9XaEcxTzBXTlR6Y2xwNmk3NG91V2d4VVdHR1dCd2JpUjBlNXFzVWJiWUZ4d2JQd0lIckRSQW9XNlplcEQzeWJrdDJCSVk?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n15",
+   "title": "Krafton Unveils 30-Billion-Parameter Lightweight LLM 'Raon-1 Mini'… Free Release on Hugging Face",
+   "source": "BigGo Finance",
+   "date": "2026-11-25T06:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Db1NCUTIzZXVNU3BqOEpOdzNiRWRyV2lWVy1DUFpwRjBFYlAyNjk2a1MzYUE5RWp2cXVNa0RDS2VVRGY2NmRMNHRHZGpfdzVfZ3dSNGV3dDNyQ3MzLU9nWkRpRE9QbHlyRmxKU1dtaU9TTFQ5OFE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n16",
+   "title": "Krafton Unveils In-House LLM Raon-1 Mini, Pushes Commercial Use",
+   "source": "Seoul Economic Daily",
+   "date": "2026-11-25T05:54+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3F3aU5FR2ZoTTNWaERqeUpYYXM0Wk9jYnpnazZQT2F2VWNMN21rQXRQdk9HSVJORGh6R19ZZWYxU2I0NVIzV2JOUlN3UVZ5dnRERmFpQlRSaUVwd0Y2Z0Rsb1FIcnpyN2poX01iLWFqQ2ZXYXFfTUVXLTE3Q3ZQWWE3NDVZb3BGUTZGSnFPQWxheGs3ckU0MXJLQWY4QlV1UWxz?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n17",
+   "title": "KRAFTON Officially Launches In-House LLM 'Raon-1 mini'",
+   "source": "Inven Global",
+   "date": "2026-11-25T05:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFJyeUZWTXNOSV9ITHZma0hzTzNDZDdGNDQ2bG5tZUU0RGFKUklpQnlBTTBESFZYTkExYkpmS0ZNQTBtUWRLX2RGMlRQOXUxSEllS1hlQ3h1b2tOTDBUUTZMNExldUtKd0FsTncteFR6Y1RhRlptRkFDRWpDT3o4TDV2VDRsX0xMdDhtX1R2cUlMMkdoUllRYTZJYw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n18",
+   "title": "Financial Crimes Bureau Discloses ‘Cybersecurity Incident’",
+   "source": "Political Wire",
+   "date": "2026-11-25T03:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTNraHlaVTlNYzVVc21FWjYwTHB4UlFkMDR5ckw4RW5GeXdlREdDU0k4TEw1RlRLYXdUOS1YMVpUZFZDc2ppRGVwcEhOeFhHY3d3bTdPUGxSdktEd3FfQ3dEaldtMVgtaFRlUE1rNEQ2R24weVNycUhlSVBkUVE0d0FzeUpYT2RXSU5JRkhxZ3RhWjhLNnZCX1hB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n19",
+   "title": "NVIDIA Kumo: Foundation Models for Tabular Data (with Stanford Prof. Jure Leskovec)",
+   "source": "finance.biggo.com",
+   "date": "2026-11-25T02:18+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ybFRlX09lcFRGX2pXMmZpd0E4YTZlRVVjUTczdEZxR1hrbVY3Z01meXRQV0xUc2JhdmJUeE5JVHVESy1mVGJ4U3VsM0k4eGxpQUJxMmVsckhtT1lhd3dJ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n20",
+   "title": "Google Fuse Benchmark: LLM Social Reasoning Test (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXE3TVFybEtHNFltR19Mc0VxZXdPMDJoenhKWUVhVElXTkxFR1k3SEpEb2pWWndlRlBJdEhVb3BHZXc5SlhQdlNhREpYZmRseXNndWViYVpDbGpFRXQ0b3kxTU9pY2s0Mld3VU9mdXRWT0M4a281TVpQaGctMU9DQnAyZGdtV0hyWHlQa3RENmdrUFZCZVc4Qg?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n21",
+   "title": "KMed-31B: NAVER 31B Medical LLM Recipe (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFkyQzBfblprYUFyZFR1LW82QmpvWnlqUkRHNW9Pd1Q3cHYxcGRfcExzT1ZvX1Q3VnY4dllsbnVkbEhmMUUzUE1QYjI2NTk3Q3REdkxqV1lmVmNvbnZTaGhwWnJCVWNPc2ZyR0JzZmQ1WHhlOFpuQWFPOGZwcjBHZWxmeEtUMmxEZGp0ME5BNDBxaDA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n22",
+   "title": "ProofAtlas Open Problems: LLM Rank, Not Proof",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnpaSDY3RlpHenpmUWJxWm0xSFc4MGpuMWdLNVpoTHhIb2dvUFhGMU42WnI1anhubHJpV1NsOGk2S0w1SGkwaU9IMkJtMi1FdHFnLVJjbDBLY293aEF3OW51R3d6NkFvekFscXlSRG5HLS1PaDU3akFPeDktWHp3NWVmc1Y0bE13czhN?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n23",
+   "title": "8 best OpenClaw hosting providers in 2026",
+   "source": "Hostinger",
+   "date": "2026-11-24T23:49+00:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56M0RtXy1QdjhHNGNVZjVDMzlHZ2FlSHJueWtsZkd6NnZsclBNRF84NUxPZ25Ia1JDcHpUdUJ5OXQ0ZDB3Uy1xSlBXVzRJZWh4d0lxUFFYcEVLSlVfazhSU0dGNE5pSENZclk1Vld3?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n24",
+   "title": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
+   "source": "MarkTechPost",
+   "date": "2026-11-24T23:06+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTTdsZTlPNnd2U0hTTWlRWW9HWVhXemM0eUNVWjVWb1lqQXcxNG1YQm5YUmtSVlRQWVZhLVlqLVNzazBlNEIyaS1KMm0wTmdIbU1DS3RPVWRzM3ZXQTZxSUh5SFBjODNPb1N6bVRQRDV2X0RRV1pLWnNwT3U1UVZ4Yy1Od09uX0VYbGZnY0JnNEtnWlkzcFY1YXJvNNIBmwFBVV95cUxQTTdsZTlPNnd2U0hTTWlRWW9HWVhXemM0eUNVWjVWb1lqQXcxNG1YQm5YUmtSVlRQWVZhLVlqLVNzazBlNEIyaS1KMm0wTmdIbU1DS3RPVWRzM3ZXQTZxSUh5SFBjODNPb1N6bVRQRDV2X0RRV1pLWnNwT3U1UVZ4Yy1Od09uX0VYbGZnY0JnNEtnWlkzcFY1YXJvNA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n25",
+   "title": "Best Open Source AI Models in 2026, Ranked and Compared",
+   "source": "Fello AI",
+   "date": "2026-11-24T20:47+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n26",
+   "title": "Kumo's 200-million parameter model challenges LLM approaches to enterprise data, Stanford's Leskovec says",
+   "source": "BigGo Finance",
+   "date": "2026-11-24T20:08+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xazVxUE1QZmExNTQ3c240b3RBTnBqUVowcjFSNEs5VGktMjVkMTViZ2tjWGVtd2VGVkF5WGNFakRzU01sV1djYy1zalpzODlSN3czdjF5VE55YVU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n27",
+   "title": "LibreOffice Tightens LLM Rules, Bans AI-Written Commit Messages",
+   "source": "Technobezz",
+   "date": "2026-11-24T17:18+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMU41X1U4QjBFTTVqMU9jcE4xeU1QLUJYbXE3S1lsajNEY0QxZm9sMlpMUWhvblRUdlU1M3lLeTlDejJDTXdEeEtqM0I4S0tVRGtsM2Ztc3RvYjhGREtWUXh2LVFoZHZRYzdpVXdNYS1NV0VjWE02SlU2dDFEQTlfNTg2eVRUcWZr?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n28",
+   "title": "Zipher Raises $53M to Rebuild Data Infrastructure for Agents, by Agents",
+   "source": "VentureBeat",
+   "date": "2026-11-24T13:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaENmdmp2ZS02UjRsczlkM3RrVWFRYXhIZmNNUDRwZWNyWktZODkydGdOYjFwbTduMUFOd0V1RDZyRExfbVlCOS1FZ1lsanFxSE5qSG9ZbnowNk5JMG5fdWRnbThmREZDSHIxMWdEZW5mY1NZVkV5Y3hnWEZ6WVUxSldLeEFUWTJmR1NQajhGRTBfZURMVXBRR1gwdmtpNUpLdXJJSg?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n29",
+   "title": "Self-Hosting Open-Source LLMs: Ollama vs vLLM vs Hugging Face",
+   "source": "Nasscom",
+   "date": "2026-11-24T08:25+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWhFQ2lpT3BMX3kzSDEwbVMtd01tb2s0WTNKOGJJNGhVTHd0dTBqTDZXQWV2bGlWUFY0cElsenI1X1FVTXZMd3Q4YS1XZGFPYkZkNkQxX0tYWFdmNHJkbS1fOTdlMmhxSVAtODZ1UGVneVlIbDlwVTY0bzBnWUxrYmxlYzFBRU9jdXNtUWZWb1pXYk5GYW96UlVzZkgza3MxYi1rRzFHbw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n30",
+   "title": "What Is GLM AI? Zhipu's GLM-5.3 Models Explained",
+   "source": "Fello AI",
+   "date": "2026-11-24T03:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mTW1oZzRJbnFNVENNX3hEWmpNc1cxSmJrbU54REVWbnhKT2ppV0dyc2Q2OEY4Uk5ocTdiUnY3X0xud3NmQ1Rj?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n31",
+   "title": "Psionic AI launches OpenGateway LLM gateway for optimized open-weight models",
+   "source": "디지털투데이",
+   "date": "2026-11-24T00:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1BxNlBoVWxrUTBMdTAtZEF1WWs4ZmtfQWYxcWJqRW0wclQyNXQ4S2pFdjQ3Q0c2dVZZQ0pINktJRVhjb3hIcDdZcUozY21vMWs0eW9WbGp0NUlTb2drRW5JcXdDakdRWmo4eHFPMmhGS2xpTG5fQ0U3bW9VZnBySkhSbm5Fb3hxSW5ZZFVnaFFwVlNKenY5dkRNREVFMVE2VC01MV9qVFNjLTFpdnJJRFpxMkhxSjREdl9XbFFtOA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n32",
+   "title": "MemOnce LLM Memory: 1313× Smaller Cache at 1M Tokens",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sTVRFbGdfUHhWbTd1Vlo1R2xiblZuUzNHVmo3bWNhcjF4bnA3RFdYU1hPbURFanRIVkMwcVdpVXVLSlhCaktRUUxBb3RwcG5NWEZvVTNKNzA1X0g0SloycnlDWFZhVVIwS3Y5ZDJLLS1BcWdqZUpLdXJR?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n33",
+   "title": "Rockbox YP3 Port: Claude LLM Firmware Reverse Engineering",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeE9wRkVjTG5qMmhTYzdiTm41LUViR2dDM1BucDhYb2t2QUowbmhkLTZEc2c2TjQ1bHpod1RxYzhwTXh5MXpMYTdIUENNUDlyTVpCdjBNRVJPcmhwN2NZSkt1Y0VaUGpmQnZjenFqZ0kwSFE1R3NqaEV0NGI0Q3U3NDM3RQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n34",
+   "title": "Strands Decider v2: 5 Open Models (Apache 2.0)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybE5SQ1prVGhodTkyTjNfQXB2Rm45Vk50d3hvdnc1WGhRQ3h1ZVFWMS14aW1lNTJ0TDdUWENpRk9wc21vQklwNkRKbUFGaXdWVm9SQ2o0enVmMjlDS2hJUU9SdFJXTjZpT0NCZXh0bFI1Z19Cd2dV?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n35",
+   "title": "BEACON",
+   "source": "beaconbio.org",
+   "date": "2026-11-23T16:06+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vS24wcG14YzMzZmcxbVZQcDlOY1JHdWIxYmFJMlV1cUctUFlUYnJTdkF3SDBCTHBhZlN6NlUxRWpSUkI4V1Z1SEprY1ltemttcG5fTUFCWmhzSXRuaFk2LWdHWVVza2s?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n36",
+   "title": "How to Run Local LLMs on Windows and Mac With Ollama",
+   "source": "Online Tech Tips",
+   "date": "2026-11-23T13:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FVzZneldJTmx3eDJIVGV1aDdaaFNuT0J2NWZ0RlZLSE5hZ3p5bV9oSS1NdFpfR2k3MjF3c0JQdXZhUnU2U2hnQ1NzR3J5cHlMWEo0dWtQOEwzdHRKWDRWb0tJbEtJa2tEX3FVS1NCQ0IwTE1vNXc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n37",
+   "title": "Anthropic’s 8.5% Drop Clouds China’s AI IPO Pipeline",
+   "source": "shattered.io",
+   "date": "2026-11-23T11:17+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjMzTHp1WGt1V0RWdnVHWEhNRHVwN1ZsUGJsN1EtaEx1NnZoOWpoZWlsdlVFb2NtZlJhRndMZW1ROFZBcTdCMzlvNEZLZmlQMHBwQ1l5VDJTbjYtSEotby1YamFyU01OOEFCdGZKUTMzYXdEcmc4UFdQckx4Yk1fT3lKaW13azdJV2pzV2R4REpRb3N3MXdjOFEzdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n38",
+   "title": "Xfce targets 2027 release as MATE adds Wayland options",
+   "source": "news.lavx.hu",
+   "date": "2026-11-23T10:44+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVTdGMkp6ckRlcjQyVFVrb3BDZjRPd0dIeHd4UjlDbzdnTEtwLWV5c3ZUbDNYZGM3UVFndzVHbjJfa0Z6LXpZdXNBNHE2NHNtTm9zbUNRaGc1ZEZxX2RMSnhmZ1YtZDk1OTkzTEdWZkk2QjNhYTcxYjhqVV9oUkk5d3ZmdkZFZkhIN3VJ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n39",
+   "title": "How to map sidewalk accessibility for wheelchair users",
+   "source": "Pasquale Pillitteri",
+   "date": "2026-11-23T08:31+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcm1sRGU2YjJDa0ZtSEpqZ3hjRjVtRzlENEpPelhjbmZFeS1wRG40YmpMTmFUYS1Xdk1PdTdkUmZwZ3g0bFJIWnpjQmQyVFQzRUtUdmNUY1B5U0o5RW5ueTBYc1lGQkwxZW9YeExsNEhPVHlDX1lPMGQzTVVsZkgyQjBka0F5SUQySHUwZFJVdjlzVGNVTnd5RU9PN3J1Q2s?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n40",
+   "title": "What Is GLM 5.2? Zhipu's 1M-Context Open Model",
+   "source": "Fello AI",
+   "date": "2026-11-23T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MNGNBVGhaWlNpaTN6bXFVeWtLMzNvcXBjZmFWVC1CazVKbFlVa0p2cW5mQ1JwUzRBLU5vcHRlc1hCdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n01",
+   "title": "[Перевод] Можно ли программировать веса нейросети с помощью линейного программирования?",
+   "source": "habr.com",
+   "date": "2026-11-26T07:22+00:00",
+   "url": "https://habr.com/ru/articles/1108982/",
+   "snippet": "Недавно лаборатория MIT CSAIL опубликовала статью Sparks of Weight-Space Programming . В ней авторы описывают, как по исходным весам небольшой нейросети GPT-6 Astra могла определить, в какую игру её обучали играть. А получив только правила игры, она могла с нуля написать веса небольшой нейросети и обыграть сети, обученные с помощью PPO на протяжении 100 миллионов шагов. Ей не понадобилось никаких "
+  },
+  {
+   "id": "n02",
+   "title": "OpenAI «по ошибке» дали в подписке больше лимитов на модели Астру и Sol 6.2",
+   "source": "habr.com",
+   "date": "2026-11-26T06:43+00:00",
+   "url": "https://habr.com/ru/articles/1112514/",
+   "snippet": "Не успел я порадоваться лимитам на новую Астру и Sol-6.2, как OpenAI признались, что они просто по ошибке списывали со всех меньше. И теперь они будут расходоваться на 40% быстрее. Но списывать за их ошибку с нас задним числом они не будут. Так и живем Читать далее"
+  },
+  {
+   "id": "n03",
+   "title": "Cisco и OpenAI представили Shirudo — платформу для обеспечения безопасности Linux на базе eBPF",
+   "source": "habr.com",
+   "date": "2026-11-26T02:25+00:00",
+   "url": "https://habr.com/ru/articles/1112166/",
+   "snippet": "Cisco и OpenAI представили Shirudo — платформу с открытым исходным кодом для обеспечения безопасности Linux на базе eBPF . Проект предназначен для защиты работающих систем Linux от эксплуатации уязвимостей, не требуя при этом перезагрузки системы или остановки приложений. Решение поддерживает архитектуры x86-64, ARM64 и RISC-V и распространяется по лицензии BSD 2-Clause; при этом для BPF-программ "
+  },
+  {
+   "id": "n04",
+   "title": "Open-weight models are the hottest thing in AI. Are they right for you?",
+   "source": "SiliconANGLE",
+   "date": "2026-11-25T15:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2N4WTRTVFMwY2lVWnFNRVdDanN1Tmt4eXdpTVhmNnQ5QUp2cnl1TDhjeEp6S0Mza3RQZjh3bDNCVy1qU2hQYWtVTk9BalFtLU00Nmx3NjJLempXd1NDNFdjYUhkdlA0T1ljSzVmMUZpaFJBakh2b2FHZ1NtT2dtTzVOUWk5TXBaMGJXdUdYbGZub1hfRFc5cENNTnpsR2hQRUZvQk95ZTFaZw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n05",
+   "title": "MapleLLM Launches Canada-Hosted Open-Weight AI Platform Built on Sovereign Canadian GPU Infrastructure",
+   "source": "The Globe and Mail",
+   "date": "2026-11-25T15:21+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZV9ubnptQXVyejZaVGxTbW9XN01GUEd4NDd3b1pJM1lvWXVKTDFCMjQyNFFHbE5VUFJyYjdtUzMxbU9SUXBFamNlZ251clVSNFFxeERCN1RNUlloUm5CR0xXMC1UTWhDOHFFNDNvc1doV2FldnFaZEMwSHlETXp6bWFIYzVkVDZOOGdXa1hKM21wbU5oQ3VJUVlzbW5LT3JZUXNIRUlZQTFKMnU5Tm5QSzNaRHBSWUdzRG1UZkFYTFpaSXllTnF2V1doQ3J4TUJra2pNRVVvV1BwWUprR0EzRjdCT2FjZDUzWEJPeGd1dm5OV1NqeHdYeUpjcVVVRDB5cEZjMmFGLUlTZHFaSHpGendhT0t3QQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n06",
+   "title": "NVIDIA Posts Open Weights for Nemotron-Labs-Image, a 30B Image Model That Runs on 3B Active Parameters",
+   "source": "BigGo Finance",
+   "date": "2026-11-25T14:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEdVZUdHdsZjlXT3hXTXRpMDhBbXNaanQweVk3ZzJMRjZ0aWFNX3BLVHBYUW9YbVRrS2g3YXdKQk9yV0tBNmdpWkN1bF9jT1loVE9ka0NFazhSQm84TUhmaDFwOV9nenVtc2RoMzRJUzF4NEV6WWc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n07",
+   "title": "Jensen Huang’s Return Puts Open-Weight AI Back at the Center of Washington Policy",
+   "source": "Technology Org",
+   "date": "2026-11-25T09:09+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTE5VMTZ0NTBHN1lUdm9YRjVEU3piWXE4eklYSjBKN3dGcEYzd2V6czBnNlpjN3V2SWJrVnhELTMyREhFcGVib0tiS2FwMnNhSTlwb2U4THk5b3c0NDdCdl9rSGx0Q0otdHp2NFhETE13Q3lyY2JET2pjV1RHQnA4QXpGUHNWa2VlTTk3UlZOWmRERERiTXc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "Google DeepMind Releases \"gBench\" Evaluation Framework for Open LLMs Free of Charge",
+   "source": "BigGo Finance",
+   "date": "2026-11-25T08:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LLU9IRXVDeDNSNjBsdzhMWjhsWnlQWDcyaTZxdkwyQUY1akxqQWE1bTZpcU50U01XUTJHSy1IRldRM0ZBYkM5TW0zYjVpUmwxakRtVWgxeVdJSFdlVDI3bU5IUnYtcnpsVURIcjRUSmxlbF9xaFE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n09",
+   "title": "University of Illinois team says a 27B open-weight AI model can edit its own weights to improve math accuracy",
+   "source": "R&D World",
+   "date": "2026-11-25T07:32+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ0xTVzU0ZGFMMXZ0S1hNcVJxZHlQUDNINXlmTVUxSHA3UzVjMm1iNGVjeGQ2SUVUMDd4ay11REFaaUt5NTZvUWhSOTlfZzhFU25DZWFoZVc2RlNTVkJqdkJRQlJnTGgzLXFpcmg3VFBONmRXZEdkbnBhNlhVRVFYeHg3aHlqU2c5NVk0b2ZOc1BYQnliR2FCY0JVZVpNTEVWSTNFQmpZV3R3amhDYWsyRzMzYnA2bXpVbzJEZm4yVE1tY3BhclJ5T2ZSN3YtMUYtbUtFZFZRX0NjeDhUaUxCZUJJQVRlMDFDdjZuSzRDN093bGpZRUVRQUJ3?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n10",
+   "title": "Huang Open-Weight AI: Washington Fight (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T02:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLW9NWU54aVpIQUxTQ1h6blZUeW9RMWx1OUxQbV80MHQxMEx2WnRGajcxaWtNT2ZPVENhYzdRdjRidjkwa1lTVS1pMlNLZDYwanFxaDVwRjlQWHZlam9PZktkbEdRb0trRVBBNEcwdUZEdGtTR1lKUG5lSFBDSDQzQVJZNkxIYU1zckh3Sw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n11",
+   "title": "KMed-31B: NAVER 31B Medical LLM Recipe (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFkyQzBfblprYUFyZFR1LW82QmpvWnlqUkRHNW9Pd1Q3cHYxcGRfcExzT1ZvX1Q3VnY4dllsbnVkbEhmMUUzUE1QYjI2NTk3Q3REdkxqV1lmVmNvbnZTaGhwWnJCVWNPc2ZyR0JzZmQ1WHhlOFpuQWFPOGZwcjBHZWxmeEtUMmxEZGp0ME5BNDBxaDA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test",
+   "source": "Infosecurity Magazine",
+   "date": "2026-11-24T13:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QTBzSERCNGZfOC12ZzdrVml0MUw0bFhqZnRFZ2xFcGNwLWx0ZnE4U284bDZYbzR6SDk5QlVOVmJzRFd2VnhqOFlDZFFjdGNzWENkSDFNRlRKQjZrZzNibjQ4MVAxN2dLQ0ZaZ3gxVWtmZjA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Tencent Hy4 on Together AI: Open-Weight Inference Gets Multimodal",
+   "source": "The Futurum Group",
+   "date": "2026-11-24T12:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjFuNGZGRXJIR0dXR0xyQlN3Z3Z4SmJaNjdZaWRzWC1BcmpQUWJlaWQzV1Ztcmx2czFHTHViMUlkel80RUYyQmlZOGEtdjRNVXdScWdXYXkwT0VNR0J3Zmdwd0dVUFRSRndOTF9mallJakh4X05ubk5WbnI5cHM2SGRJWTh0SzUzMmFYYV95a21GTkNoaTNUYzhRUkUxbzMw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n14",
+   "title": "Local Open-Weight Language Models Standardize Emergency EEG Narratives Into Structured Clinical Descriptors",
+   "source": "Bioengineer.org",
+   "date": "2026-11-24T08:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUJjUE9TMElPSVh5WHBEZGltN2FVdzdrWXE2Zzhoa2FJUVZWeGdyWFRoVEVBcVBOOXFpczUwTTZ1ak4xMVlRbzVjNlpPbmYwQWJ5UTZTUVZsTVlhWnZpeklHdEFnZ1k1Q0lhM2IwazU4Yl80dXU4bkxQbXJBNmpEZVlJNVo4NEt3WDNNOXctVEh2R09WSThoSXdtMXZkZlNuX3hXZjVNOEJvQ3p1b0RkZUlHUlNnWVNncDhjQkNoLTF4YjhzSVFNODVadUw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n15",
+   "title": "What Is GLM AI? Zhipu's GLM-5.3 Models Explained",
+   "source": "Fello AI",
+   "date": "2026-11-24T03:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mTW1oZzRJbnFNVENNX3hEWmpNc1cxSmJrbU54REVWbnhKT2ppV0dyc2Q2OEY4Uk5ocTdiUnY3X0xud3NmQ1Rj?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n16",
+   "title": "Psionic AI launches OpenGateway LLM gateway for optimized open-weight models",
+   "source": "디지털투데이",
+   "date": "2026-11-24T00:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1BxNlBoVWxrUTBMdTAtZEF1WWs4ZmtfQWYxcWJqRW0wclQyNXQ4S2pFdjQ3Q0c2dVZZQ0pINktJRVhjb3hIcDdZcUozY21vMWs0eW9WbGp0NUlTb2drRW5JcXdDakdRWmo4eHFPMmhGS2xpTG5fQ0U3bW9VZnBySkhSbm5Fb3hxSW5ZZFVnaFFwVlNKenY5dkRNREVFMVE2VC01MV9qVFNjLTFpdnJJRFpxMkhxSjREdl9XbFFtOA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n17",
+   "title": "Ling-3.2-air: 124B MoE Open Weights (MIT)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGVudWRzN19Vc1RrMUtNR1Ntdi1BRUhBNWFta3dlNWhrOVU2WHhjRjZGUXlSVERfRUFnSy1QUnRSNi1XNTlHcW5KeVcxUkFqX3MzVklBazVvNWRrdENRNTJwSXlwNmtqc3JfMGRfT0ZGU2lQNzN5aWxWVlN3SE50UlJn?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n18",
+   "title": "LingSante-3.1-flash: 560B Open Medical MoE (MIT)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVB4Wldid19ia3ZhWU1OM2phSndoQW9Ndnk4YTF5SlU0a0VCeVhBQ1hSTFpUcjFXVkNwQ3dBNTE4TlJSXzFLcFRQN0VlVmR4LVA2ekEwOG84V2d6eWRVVmJVb3BMMzQzUzBYbXNvdFlYUDFPVjhNeUEwTmhvWHgyWWJpN0JaSlJEZ3JLQ3hrbGE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n19",
+   "title": "Tencent Hy-MT3: Open Translation Models for 102 Languages",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWpkZDZRdmlycWl3XzVLU1VRMUhKb21fTUNraUVSV3NhdzEzRGM3SDBtYmxjb0lOZWpvYVdjR21ZU1o5SzVqRFhKRVo3SFVOLXoyckhXZmVVcHQ1WTQ3WGtzQ0YtWGJ6RllBamVob3Zzb0taeGpmRFVLVi1HMXVGOG4tUk54ajRMcDBrdUxWWTc0N0tC?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n20",
+   "title": "How to Run Free Uncensored AI Offline with Atomic Chat on PC",
+   "source": "RS Web Solutions",
+   "date": "2026-11-23T17:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3RKcGtiWDFsbDJ0UnU4bWxFZlJaREVjandIbjU1TkpwRHVOaGc2bC1oUlhEMVF4LTZ3R0haaVNBb05nSnlmdUdsSHdkdk1UU3cxZkFGbXNZMEk3bUtkVnZ4ajEySnI4d256VVhoWVg3T2ptM2E3aGtZYW9zWkZab3hRQQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n21",
+   "title": "Enterprise AI Model Flexibility: Why Switching Matters",
+   "source": "World Economic Forum",
+   "date": "2026-11-23T14:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGs2QmZETDhBRnRXdUZiWnIxSmY0SmpWRzlpS08yaDhfMEFBbmdMdEdqNEk4cXBSRlh1THpaTlZsN2N2NU11ZHlESTR5NjRPalB2VVV3OHRldDZiSm9venhlS1R4VUYtcHVwQ0x2NFRRMGlSZHN6N0N5NWFDd2lKdFpvdHdtTUFuc1FVZDFHX3p5UUZLcmcySUUwV3FId21maU9WczZQUQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n22",
+   "title": "What is a looped transformer and why Inkling 2 Mini uses one",
+   "source": "Pasquale Pillitteri",
+   "date": "2026-11-23T12:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXZaN2lEdkhiNnkzN2ZsbWpKak83MkhSMmloZXNjU0t6akdKWlNDRjB6cHlGWGtrVm5UbV9KZ1Qzem9Tdy1RcUJfWWxoWEROMTItaGpMTWxUdjUxY3ZHMllSRXdVWDRjSXgtU1lNTm1yb3FCdEpmX1JGV0E0U3lBaHJkV1ZOcC1mNmkxOGc4azVpVTVz?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n23",
+   "title": "Ant Group Begins Open-Weight Release of LingSante Medical AI Models",
+   "source": "Unite.AI",
+   "date": "2026-11-23T07:47+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXNhZHcxTDJPNWkyQ1p1UnpkWVJyUEJRMnBhR2E3UTNxSzV1UHdKRkw4dVpBUU8yVHh2SXlhLTN5OWhMV2VRd1pkdkNsSHJPOURkY19mZ1RKWGZYbnZWNUJYakdXcHg1WTlkVUVaanU5QTFQcnpwUG1WU1RMSk51cFpZeXp2TndsRERVYnk4NnA5cGM?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n24",
+   "title": "LlamaIndex Releases OCRia-Nano-1 Open Weights for CPU Document Parsing",
+   "source": "Unite.AI",
+   "date": "2026-11-23T05:17+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObm4xSENoU293UjJlWWkzblJmRWFiMHB0aTdnRHJqRmhjZGpvTDBhNktva3BZakE4MGNob0t5Tm5KQW5qMm5pbHVsME5Pc0ZxUEdxSkVFTGpqcG5ydmpDQnhaS01tWHpQVXJTZEJpemtyd1lVWnJrNWxoVmh2dUtQdm00aGcwWEJvT091c01aZkg3VkJrdGs4?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n25",
+   "title": "Huawei OpenPangu 2.1-Pro Brings Open Weights to Agents and Coding",
+   "source": "Intelligent Living",
+   "date": "2026-11-23T03:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93UENhd2dwUnhsODh5WUNmTm5XUWlINmhJeEExNG42STRBeEN4QTY4dFFHbVNCb2Q4T1VlLTM3enJIZGZOQ3E3bkExOHpqXzFRa0VHbkx0bU4wRVFfeFd1UnJ5N28zb0F6cE5tc0tQQjJjcXh6YjBjSlNQcTM?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n26",
+   "title": "Self-Rewriting AI: Models Edit Own Weights (2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-23T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEhoRUdRVGNnbUJyLTZLRGs3cC05Ry1Jc3A0Tk1ESEw1b0t4aDhRNzhSa0F0Z3h5ZEswRFhUQjlna3NFb3c5Vmo2SU8yVHNPZVBNWDhCWmtaT3Y3Q2Q5SXJlOHBXWGhyYnNiQXVLZHRTaXVYQzNuR3hZNDB1cDVKQXF6RVVQOHE3WWM1QlNB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n27",
+   "title": "Sarvam-105B-1711: a new Sarvam 105B checkpoint",
+   "source": "Sarvam AI",
+   "date": "2026-11-22T20:03+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10MzY2Y1daN0o5XzFhbWFEQjIxSGNwdmpubVJFbXZ1UndHcTkxdUFzVzQwZVBnd1AwY083OXhibXJaazUyOHc4Nmc4WHllOVozbWE5QXBmQQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n28",
+   "title": "Sarvam AI Releases Open-Weight 105B Checkpoint for Enterprise Agents",
+   "source": "Unite.AI",
+   "date": "2026-11-22T18:25+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDdLT21xR3Q0bjdENi1uMGZzR3VyS2hKVld2RnBZQXVoSGJfYkFoaUZWSXIybDlqQ29LT1ZIX3RUM2xHTUVqcVlLSThCcGJ2RmR6aGdhUEhMTXZjeEp1NERLWWpvaXpVY2lzakRiZTdDZkRPS2w3UGsydzMyOVdqTF9SSGlRQ1BUazY1SnMtajQ4SElw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n29",
+   "title": "Anysphere Weighs Moving Cursor Away From Chinese Open-Weight Models",
+   "source": "Unite.AI",
+   "date": "2026-11-20T23:24+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnBGQ285UjA0U19PN2RManVmWExBNlBJWHlDRjVtdUk5NW9JRFBIM3Fwa1hhdzhpWm5MTjNiWlNVaXhOazl3Wkp1SEM3TlJtYzFncGFMdzdFTC1RQ0txbkpPWXhHUXdYTEZTNXp6NHBYTmt1YUY3bnRvVGRnSHN2UlZ2dDhjeXRsUExPdVA2QV90eTg?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n30",
+   "title": "Open Source vs. Proprietary LLMs: A Decision Framework for 2026",
+   "source": "KDnuggets",
+   "date": "2026-11-20T16:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUEzTmd2NmxQdGtCcDhvc3VNNkUtZW9RYnE1ZWpuM2xOenBLOUNSc05VakpITzVleHlQQlZ0WGc5UFZZdDhzNDJKS1RVdlpNbjhOYS1jd0lId21zVFRNekxKeGxGTXZwTUljZWgxTnVsZUpCeUNyMWtrRG1IeE1iaGJRUE0wV25yUnRnUTZSb2g?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n31",
+   "title": "Cursor Weighs Dropping Chinese Open-Weight Models as House Report Urges Federal Ban",
+   "source": "BigGo Finance",
+   "date": "2026-11-20T14:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wempWWFI4Yzk5X0ttd1o5OTdGTG5jZ0t4VXdpNjVMWW50clJJUW9fZGkxNXZBRTRKRkVRZy1TbERWbFRlUVRobXVLaXFiXzlSZ3lTUDBBWVBqdERlejhsVEtJNlZoUlhqMmo2UF9PWTVTZ2FJQ1E?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n32",
+   "title": "27B Dense vs 280B MoE: Why Smaller Wins on Cost",
+   "source": "shattered.io",
+   "date": "2026-11-20T05:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQemM0Z3UwQVNKaGJ6VmlLRDk0Qnl5d09yTU1rdFlUYjQ2SGt2Sm5LV0tSZFNfa3VsZkVBN1RGSXFLLXV4S2F6QVhWVjNfQVdOQm4xbjZ5dGNMek9abDQ3VUxibWRDV0tKWnA2YjRvWHhvUmZlbDJKZjJfbndfeWI5RWNGb3ZMX1RnYy1xQVN3?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n33",
+   "title": "Pete Warden argues local AI can match cloud models for daily work",
+   "source": "news.lavx.hu",
+   "date": "2026-11-20T00:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2tNQ3kwaHlyNndac09EUW8yMEpVMkZMUjFoMmRINUVRUjhid1ZyeGN3OXo0QXI5bk1RR3VnMzViUkJBSkJnNTl3WFBDaEpYczc2VGIyaHBqZHdmeHdoa0hXV3B0UXJtdTJuNEVpM0wtTzQ5Mlp6c3Q3UUdpeGc2NEo2alRVcTlMaUVhOGloWTV3SG5XUm9wT1BR?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n34",
+   "title": "Open Weight AI Improves Biomedical Reproducibility but Requires Complete Computational Archiving",
+   "source": "Bioengineer.org",
+   "date": "2026-11-19T21:20+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHJSNm5yOGx4YlhSMWJMU0s5N2k5T1Z0RERMSHpCbmNCMDhwcEdadGJMQnczdHUyUmdZUFhNMWhMWmRadGk5VG1Pb0Z3SEpGeHB2NE9HQmpMZjRiNWZ0U2RnVUFxMzBoU3VQdFBYM2JXMnhDWDh0NmI3RVlQWld6cnZnaWdpUEo5WjY4T2NhcmNEMkRMeXYzUzBPVTd3d25jTWtva09kY0RZdWZ1Ty1GajJIcVNmUjRGYkZrbWhn?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n35",
+   "title": "Biomedical language models need not rely on Transformers: BioMamba adapts Mamba2 with an 8:1:1 data recipe",
+   "source": "EurekAlert!",
+   "date": "2026-11-19T19:38+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44LTdjaTdTT0ZxWEVqUXBsMkplRWI0VnJkcjktdTVkSTUzT0hSUWl4TkhvWHJmTUFLQ2NBajBIdU81aTlSY0Rzd1RIZW9GZm93N041Y1FHMUhEcDF0?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n01",
+   "title": "Чем пахнет безопасность? Учим муху-дрозофилу нюхать SOC-алерты",
+   "source": "habr.com",
+   "date": "2026-11-26T07:32+00:00",
+   "url": "https://habr.com/ru/companies/pt/articles/1090712/",
+   "snippet": "Многие слышали про ученых, которые оцифровали мозг мухи-дрозофилы и выложили модель из 166 тыс нейронов на гитхаб . Многие думали, что моделью заинтересуются другие ученые биологи и нейрофизиологи, но в дело вступили обычные разработчики. Моделям мушиного мозга нашли работу в играх (муха играет в DOOM) , музыке, торговать криптой и даже водить машину (FlyHard) . В конкурсе BlueSec (подробнее о кон"
+  },
+  {
+   "id": "n02",
+   "title": "ИИ решает великие задачи математики, вызывая кризис в научном сообществе",
+   "source": "Daily Beirut",
+   "date": "2026-11-26T07:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi8AVBVV95cUxOYVM2dlpZb014dFhYWUpkNlduc3hxZWp6dHVVNUwtc2UzLUhJcXpKbGF0Rk4xekxpRTJ5MU14eFhOZ1NBY2hFcjNHWUhWQ3hGbWVHRnp6VjV6WUY4SmFfSW1QTlM3Nzl5SHRrR0p5U2xGNGQwUDNKV3VmQ3c5Y05YRVR1eVhIaTNXd2xwXzVCQjZWMmNvbFhvNnRoa0FoU3hEeVJ4b202bk1ZXy1OMVkwU3Q4eThuRVdtWnhfLXpnZVM3RmVDZXJVRl9hMUNWd3RwVFNVMlZWT2UzeHQ4bGVSbE5CSENnY2hqNEhNb3N5bjZrcUtkVGxBd3VRT1BNODB4M0pLb1Z1ZFJtamV1QjdFYjBBSVJMVHNHWFBUcjNTOTZkblhzWHhQSEJQa0c2cWZhQktIWVRpUWVuRlVlT2pab3RWQjJBTlhQYWdGM3RKaFlkT3F3NUVCT2ZoSzN3QlpwNHhHSm4xOFE0cTdTdXBUUFh1enFwZmg0STFNNTFqVGVUa29nTlJOWWw1TENhMVVnVlR4SVVEUHZLUThTZGNLM1RzeDZpalNyc0FOT1ktLWg4SnlRdFhVQjBIM0o2UnlEekJ2LXNxZUFKcmluanFrNmd5X3ZxdW41ajZGQ0xLdk51LXhmWnNDcVdsOXRZWVNLc0JSZVcyTTFLR2VCcG1CdmRRaHhmRnp6NXZRRVlfVEk0TWZHMXdpTHlZeWF3SGU2U0xXVjEyTV9hODQtajhVNHZaenVvQmhOS1VFNjRNUGVUS0VSQ3BLWnlXOUNkREEtU0c1SF8zS0RxWk5lQkRBcThyZllKdnZ2cW9iSVBaVXRNT2xUWFhSZ0liSmtMYl9JaWRXOGxKcTNkaE9hX1M5QzZ4eTQyLWFMcVBXX1N0VGV2STUzbHlndHNoczZmamUyS1BpRk1XdWNxMWRueDEwN1haeEx2cWtZY3pNbFAwU2NodDFpSjNaNzI1dTh5bU9tNmtEUWtCUGpFUVlUMW0yVA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n03",
+   "title": "ИИ-тренды 2027–2030: локальный инференс, неязыковые модели и агентный слой в классическом ПО",
+   "source": "Хабр",
+   "date": "2026-11-26T07:01+00:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kcDZTbnFKbDJQTzdXUk9KTVRfSjF3VlRYaC0ybGlONHBDRjBYUXgybzJqNEx3TExTU2dJRV91VGR4QjFCSXl6cll4WVNoT1doMkFPc2g4czBuLU9BWTdwTGg2cmw5ZDdxSElsRDdNSdIBWEFVX3lxTFBWYWMtUEVVVW9IdjBBelVJVlFIUlRzSGQ2RlRuZV92aHpIc2xhUEhXejh2OGRDOEVyT2Q1OGJTRHBqRG1ocUl0cTRMT2d4WUNxaVRrakpnVno?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n04",
+   "title": "OpenAI «по ошибке» дали в подписке больше лимитов на модели Астру и Sol 6.2",
+   "source": "habr.com",
+   "date": "2026-11-26T06:43+00:00",
+   "url": "https://habr.com/ru/articles/1112514/",
+   "snippet": "Не успел я порадоваться лимитам на новую Астру и Sol-6.2, как OpenAI признались, что они просто по ошибке списывали со всех меньше. И теперь они будут расходоваться на 40% быстрее. Но списывать за их ошибку с нас задним числом они не будут. Так и живем Читать далее"
+  },
+  {
+   "id": "n05",
+   "title": "Что такое сознание, часть 2: абстрактное мышление, язык, спатиальность",
+   "source": "habr.com",
+   "date": "2026-11-26T05:20+00:00",
+   "url": "https://habr.com/ru/companies/ddosguard/articles/1112316/",
+   "snippet": "Первая часть этого материала была посвящена элементарному логическому разбору биологических оснований феномена сознания (что у человека оно есть, у животных его нет, а у «ИИ» и даже ИИ его быть не может) и, мельком, вновь коснулась заразившего сегодня большую часть человечества семантического заблуждения про то, что такое ИИ. Вторая часть посвящена моей теории (основанной на открытых доступных нау"
+  },
+  {
+   "id": "n06",
+   "title": "Искусственный интеллект в работе: 26 открытых уроков",
+   "source": "habr.com",
+   "date": "2026-11-26T05:05+00:00",
+   "url": "https://habr.com/ru/companies/otus/articles/1111806/",
+   "snippet": "Как перейти от экспериментов с LLM к полноценным AI‑решениям, готовым к работе в реальных проектах? В дайджесте собрали открытые уроки, которые помогут разобраться в современных технологиях AI/ML и развить востребованные инженерные компетенции. Изучить программу"
+  },
+  {
+   "id": "n07",
+   "title": "Облачный ИИ подлежит экспортному контролю… необходимо доработать критерии оценки для компаний",
+   "source": "재경일보",
+   "date": "2026-11-26T04:31+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jOFF3UWZ3YVZmN29rMUlJYmtVTkdNZHZkSU5mcG5NYzRFYV9DVnFVeFpvRkdqSnVpblgtcFI5RkJjUVp5cVpGZHV4bnBqeGJtV1YxMGRadUxiRHk4UlUzcU13?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "Nightmare Spire: Как я разрабатываю текстовую MMORPG в Telegram",
+   "source": "habr.com",
+   "date": "2026-11-26T02:37+00:00",
+   "url": "https://habr.com/ru/articles/1112490/",
+   "snippet": "Привет, Хабр. Меня зовут Трика. В одиночку я делаю Nightmare Spire, текстовую MMORPG в тёмном фэнтези, которая целиком живёт внутри Telegram-бота. В ней есть пошаговые бои, открытый мир из десяти регионов, Цитадели, которые захватывают кланы, восемь профессий и PvP с кармой. За последний месяц я фактически написал игру заново. Сейчас в ней около 296 тысяч строк Python и 4 тысячи тестов. В статье р"
+  },
+  {
+   "id": "n09",
+   "title": "Cisco и OpenAI представили Shirudo — платформу для обеспечения безопасности Linux на базе eBPF",
+   "source": "habr.com",
+   "date": "2026-11-26T02:25+00:00",
+   "url": "https://habr.com/ru/articles/1112166/",
+   "snippet": "Cisco и OpenAI представили Shirudo — платформу с открытым исходным кодом для обеспечения безопасности Linux на базе eBPF . Проект предназначен для защиты работающих систем Linux от эксплуатации уязвимостей, не требуя при этом перезагрузки системы или остановки приложений. Решение поддерживает архитектуры x86-64, ARM64 и RISC-V и распространяется по лицензии BSD 2-Clause; при этом для BPF-программ "
+  },
+  {
+   "id": "n10",
+   "title": "Вышло обновление открытого проекта LocalSend 1.19 для обмена файлами на любых устройствах по локальной сети",
+   "source": "habr.com",
+   "date": "2026-11-26T02:08+00:00",
+   "url": "https://habr.com/ru/articles/1112218/",
+   "snippet": "Состоялся выпуск обновления открытого проекта LocalSend 1.19 (на базе LocalSend Protocol ). Это кроссплатформенное решение для обмена файлами на любых устройствах (например, по Wi‑Fi между ноутбуком и смартфоном) по локальной сети без использования интернета или сторонних серверов. Читать далее"
+  },
+  {
+   "id": "n11",
+   "title": "ИИ-агент может предать своего владельца. Достаточно одной вредоносной инструкции",
+   "source": "SecurityLab.ru",
+   "date": "2026-11-25T16:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zY25wTlUwWXBFdHhKaTBKRkFZNGZuZWQ1THc2Qm01VUlkdThjcm81a2UwRXkxUG5tanZKVXlwTlhSbXk5NXZjUXhybmhpNlhjZzZ5SQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "Sapienza запустила MinervaE, итальянский ИИ, который рассуждает",
+   "source": "Pasquale Pillitteri",
+   "date": "2026-11-25T14:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUVhOGktTTBIaWlFRmpWWkVtY1RYY3h3UlZEZHhWbGt1UVVHbHYwT0h5RzRYVDNnNnpudTdsSlpCV04tS2p3U1lTTXNlV3JBNGhrbGw0aXN1b0NYX3pvNTdsVms1YUJNcXI3QmM0c0hmQ1hfeUZrRk1RZXJQN1NZbWprVGJMWUR2VlNPZF9QQm5SZWNQc042bWpwa01UUVk?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Узбекистан передал OpenAI, Anthropic, Meta и другим компаниям корпус узбекского языка для обучения ИИ",
+   "source": "Газета.uz",
+   "date": "2026-11-25T10:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zWFFYNE1JcFVBaTh2SDdHNV9IalBKZ0dJSV9EMC1EZGJSUnVPZTdGalo5anRsaFlQRGdya3J6bGxOTDVSVklIWUhLZ2xHU080dHk4TXduV2FDYjBDRE9rWHcwYWR2VVlNYVE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n14",
+   "title": "СёрчИнформ подвел итоги ИБ-турне",
+   "source": "ITSec.Ru",
+   "date": "2026-11-25T10:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51UXc2YUlCdGJYdklYOGE0TFZYUnhoeEFJcHpLOXpPREg3bjFaLWpPOHV1ekVEbmZCb1hGRTMwQlNaT0xvcnFGSWdHSzFmUWlFOXZjODg3cU1XYW1XYzFXdXk2QVZFVzM5M1FsY3lkeXJsdEZadHE5Ty1B0gF6QVVfeXFMTnVRdzZhSUJ0Ylh2SVg4YTRMVlhSeGh4QUlweks5ek9ESDduMVotak84dXV6RURuZkJvWEZFMzBCU1pPTG9ycUZJZ0dLMWZRaUU5dmM4ODdxTVdhbVdjMVd1eTZBVkVXMzkzUWxjeWR5cmx0Rlp0cTlPLUE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n15",
+   "title": "Обучение с подкреплением с проверяемыми убеждениями улучшает принятие решений ИИ",
+   "source": "blockchain.news",
+   "date": "2026-11-25T10:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWk5OVlrVERJQVVwOENleEljNTBzRmhrYkczVVp4T1psQlRDVFptcHJRcWhnRndHX2E3UXNPenVDUFA4WXNKR0NjWHVCcmM1OUZfWmw1ZUpvVmxnUTBDdnpkY1lrcnpJSTJ4Z3ByVDdkTHJfczZLVjktSlVnLWZDdk9B?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n16",
+   "title": "Я создал фальшивую научную статью с помощью ИИ. Вот что из этого вышло",
+   "source": "Хабр",
+   "date": "2026-11-25T08:13+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BWW0zSFozb3pRcnNOYlV2WG1lbDlCU0ROLVlVZ2hSemFJdExXQnZTeHAtbm96X0M5UjdzenRORGxScTNCNktxcWRkdTdoZ9IBWEFVX3lxTE1peVVHUGF1ZXA0bjNGLXVIN2MwSk1xS3FsTHExSV90MERsMmloNDJodlkzdWhOSXFDYkNTVFg0OVNEeWFsdUlVWDdrUnNld19OQlNJWkF5OWQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n17",
+   "title": "Я написал фейковую научную статью с помощью ИИ — вот что получилось",
+   "source": "SE7EN.ws",
+   "date": "2026-11-25T08:13+00:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfLVJ1T2l4ZzhPaHRsMDdMUW1lYTZPRTRmUGxBaFpDa2ZRSVFybmc3ZmJqU2NaMGdya09sNnItaC1yazgtSDlNelRmZHNPNjlBWUJkblhWQmotVm43R0cyYTU0V0NMdUNVbEtCNQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n18",
+   "title": "ФБР: хакеры автоматизируют атаки с помощью ИИ-инструмента ARTEX",
+   "source": "Techora.ru",
+   "date": "2026-11-25T02:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2R1UHBxRGlJdnhYZjlFME80Yll5dUs3b0tMQUI2WGpmWWhidUxDcWE2aWZFNFRocWdYQlc1ZW5QOWNUcHFKMkFjZ0JrZDk3Zzlrb3hLVm1CNVdtcTJxaGwtUHc4V3RGaW1wNWNERFE0VElsVVE1ZXJGY3JBVmp4NW1zU3VmVGFi?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n19",
+   "title": "Kolibri 1.1: открытая MoE-модель Aleph Alpha",
+   "source": "Tproger",
+   "date": "2026-11-24T20:37+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0dYSkc1UF9tSjM2OFAyaW94Wmc4UkJMNi1yR3hPWEpWeGg0RzVubC1HcllwTF8tVlF1NlBZVkFKa3pUZjY2VXMtRTZyc0E5Z2hkZ2RWNG1HTV93SVpJS2M1SFY2Y2RLU0IxSzl2LUU5Uy1pTlNySnF5aEUtcE9lYnVVV2JRamt6X2Z2VVNSZlRlUQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n20",
+   "title": "Тест Google DeepMind на 544 запросах выявил проблемы с согласованностью ответов больших языковых моделей",
+   "source": "Unite.AI",
+   "date": "2026-11-24T19:43+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWV5YlpQNDZxWG44VTFPVEpTQlFlR3NzSmp6ZndlaDJnTWxwQjltejJjdU01TllabzBlVjVXVXd6YUhjN3ZHc3FKVDZ2bEppS2N2X3dNZVdncXo1Y01PQkZuSEc4YmpFTnhpSGdUcTRPTjJlTC11eFhkMHF2M0RaOVNSSkRsQm9YTzh2MUlwQmVBWnIt?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n21",
+   "title": "Языковые модели в бизнес-процессах: брать не силой, а умом",
+   "source": "Издательство «Открытые системы»",
+   "date": "2026-11-24T13:52+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90azBiWHRsRmFQZTlHOVFIUHdRd3o4RkgtNnpxSFZXdFk0MzJzVjFWT0lQMC1KdThEWWltTXVqV2ZpaTJSNEItRjd6a0VmMVhTdFViNTVNajRKZw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n22",
+   "title": "Как сделать looped LLM: от архитектуры до обучения с подкреплением",
+   "source": "Хабр",
+   "date": "2026-11-24T13:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xTXhjYnRpWVNQSjJZTEJaY1A4bFFqQVVRcG9hTUR2ZTNtcHlvT0w3UFpmd0M3LWk2VE82NGxOb0dkVktsdi16OURwYTVLakFkQlpXd3dxYThqT19aakRkdXZoZWRpLUnSAVhBVV95cUxQZUZla3FrVzJxNUczbUNCSC1UUUxWcktMMEE4UGxRbGZ2SUkwRFFvUUl6Y1J2VWNFV2xISXJOMFdqdjdvVmFlRkdHRnAzMkt3VlNidW5fMDM2?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n23",
+   "title": "Tencent выпустила открытую ИИ-модель для перевода на 102 языка",
+   "source": "Компьютерра",
+   "date": "2026-11-24T11:24+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDdHZUFFcVBGQXdkb0trWXdzaHh5bW5tLVlqNXdaTXFocUpjbDhna3RsYW95cWZRVUVMTExTYjZNT29HUk52WmxrdXR6aGFFUGxBZDdxSG1tblZmUmNfZ1ZWazBJbkdva0hNbXpyRXdibkxPalRiZlREMlloSFE0UjZWeGg3aTJZNzJzSEhKTGh5dDk5WG1SZEtZQUc4SFU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n24",
+   "title": "Искусственный интеллект в разработке ПО: как получить результат, а не риски",
+   "source": "Anti-Malware.ru",
+   "date": "2026-11-24T09:17+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDVySHJjdTNMeHVaRUFpb0xkaWVfYzVhLVJpNGg3R1h4NWQxaFM0Y0FTMlhXTmNFMTU5VUVLcFpUQ1lLUGZYS2dxZ2RGOU1KRGlQX1MyRzM2Uk5pbWIzc2VWbXZsSE5RNWRqalQ3X0VGM0tqRkVIR2VQellXVUZMOGhTdUFJUURoN0dZek9vVktKTjVwdGY0?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n25",
+   "title": "StarGuard AI от Orion soft возглавил первый российский рейтинг решений для защиты корпоративного ИИ",
+   "source": "spbIT",
+   "date": "2026-11-24T07:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbU9NOU5sZ216d0JneDdpQ3M2WXpyanhmbGsxRm1NUEZwUi11bjJTb0hTeUZsTDFKcnlwRm9DOTlfdC1PeDEtQUVoeVV5OXBKemlBcEhFRnRJd21nQWtpbzFreDhPVWFWclA4Sk53Q0JsX2oybk1XX0FyNEUwdHR5RFZOZ3c4QVlpZ3RreWQxNEVBM2RZRE5qbjgyVnVpMHhMNS0yT0NOQ3ZPUlF1WG5VME1neHVjWWpIMWVWbWVVdFVZd1FramQ2RXdlcERUdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n26",
+   "title": "CERT-In выявила атаки ИИ, нацеленные на индийские банки и финтех-компании",
+   "source": "IDNFinancials",
+   "date": "2026-11-24T03:50+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNczQyMmhSbWtjbGViQjhYM0xHb1NxTUJfUVRyR3NKSklralJrTW5UV0F5Qlo3RUxsTkNxdnFiSTJZWkRlb1EtaW12YlhFUUtRWVM4NXloVk1RZm0tNlJfd0MycUtJMXduSmEzeWV1TDJ4ZVVMejNEbVVnRG8zOHJIY0hLblZzOEs4Nk92c2llZUllSHY5N1BTTkhNUGVSMnBrR3VISkN6YWNDeW1FMlRPS1puQ2M2aS1yOWJpY2laM0IxemxJTThrZmtIWFhDWXJXN1FJSEYyb3pIb2c3VDkwVzdqMjlJa1hrX0w5blo4Wnk0UmMtQjlJeXpCVmZwbmtUS2k0ZW12YVFQc1JTaUItUlM3SHM0Nmd6c3phQ00zeHYtMVJDMFFZNkZtc2h6dWoxZ2dVbWNyWkRjdHN2TDlBVV9IVy13M3NtTFNoX0RRZXFaV0RxNkZ4cFl4UXZUTTRNLUNJd0k1UzlPM29VUUcwd2RZOU5RNXlqZmQwZ2VpRHUwZFJpcENrMlIwbDZXZmUwdTNzWExsMGRja0haMkQyN3ZfbnRweXFiQjFRRFVGYWJWcnY0ZWtHVk9iZGNSZF9qTDNqcXRFTkdmS0ltZWRDeENScl9ZNE9Jdl9YMElMZGNQb3VyYnJuQ0pMbkY5VU5lbHV3Rnk1ekQyS3RsY2I1REcxRFFxMjVhOV8tZDNjV3ItTGRPUUh6ZHk0MXVmQWduWGhJTmVR?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n27",
+   "title": "Сбер открыл первый в России офис с ИИ-сотрудником. ФОТО",
+   "source": "TAdviser",
+   "date": "2026-11-23T14:41+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQWVZOMVZTdWVybVhWTExqS1lOTC14NG1UbFl4TnMzQUdsUWoyRUhkMllZSDRDcFhyTmp4Sm5QVmM0VDBCcGpiSVNtU1VZTUJQYjk2MHVDV2dKcXF1WEFocGtEMUlSTzR2UU9pLVV2Ym9PdlQ2a1BFYnhYRGNfdGthVzVpOXhneFlzTDA5ZWM2dXJkUnlQT1hKNXE4V2FMVXJLRDNPLXp4a3B1Q2hxYXo3NnBiY2l6MktXTGhmUFpOZV9hMThueldvd1E0OFF4b0VLOWNiWTlNeERjN3NQVUVnT2p5UUlWdTN2Rl96am14MmNhY0wtYzdiZ2dMUU9ZREtOM0U1dmlkVDdRQ0VFUndWWEdZaVd1TUQwZUhtME42SFRMaWpHZzBvbUQ5OHpOSVg1cDJmMFZFS1RMbXlZZzVxT3pUU3ctakRBNmxFSnBEZi0xbll5ZjdPZE5GQjVMT212eTdLR2R3NVlpVktYVEh4T0dFb1RyV3NVQm5yWEw5Yw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n28",
+   "title": "Яндекс 360 открыл доступ к своим сервисам через ИИ-агентов",
+   "source": "prospect.com.ru",
+   "date": "2026-11-23T09:43+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlBlTGFQekpuVF93UkI5OVlSSmxZQzFWeEdmNHlqcnJCY3RvTXhWVFhCam54SHEtUnNzNHdielg5b1Jyck5aMDFRNFpmcTkzRWhJSG9JU0owQ0pFLVJkN08xTm0xNjV2a3BKNFlhU0VjTW15T0J4QjQxQ2dnQTJUcy0tZnBLYjRySmUwdEVQbmgyel9IU3JmV1dkdnNFbnpmNnM4?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n29",
+   "title": "5 лучших больших языковых моделей (LLM) в ноябрь 2026",
+   "source": "Unite.AI",
+   "date": "2026-11-23T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVkY4b2J4Q0xtTDUtNHVQX0J0R3FkTFM0c0I1dGZ1aEFLb05RNlFhTVZub3NtdFNpSTg5STNMZzFYWTQycFNTbkRRMUlNMDNuN0FiOWpJRk50ZW9sMzVqWUtHa1J1T0k?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n30",
+   "title": "«Сбер» готовит крупнейшую российскую языковую модель GigaChat 4 с 708 млрд параметров",
+   "source": "Компьютерра",
+   "date": "2026-11-23T06:53+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTM1Y3VtUmllako1RTlxcjF1UnRnM1U5Zm1sdjh1OHYtRDV0OF9wWS1oVHZrSk9CRk9MNDRiTGJ5NzJ5d21KQ2tIbVdLaDNlZW5pN2p1bnQxc28tbnhfaXF0RDZxNVU0Y3FiNzRSN1dxajdQazBCRzYzMjhxSC1UOHhEdnBsa20zdzFBZ0tkUE5CSzQtTmJGb3QycXhySmhkOEFJaUkzUFltTjFuMFRBczdTTHhsRlljWXRnTQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n31",
+   "title": "«Наши две флагманские языковые модели входят в число лучших в мире». Проверяем по открытому рейтингу",
+   "source": "Хабр",
+   "date": "2026-11-23T02:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aSXhiZ251ZFZZcWxBLWhfaG9sMWY1TzMxZGdZbk9GVVBJSkR6N3BFMWtYc3NxR2ZyRk9LNWNiVFdYS1NITDVnejdHQVhCYjN0OU5TeDg1b1Q2UQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n32",
+   "title": "mjwsolo публикует LocalCode, локальный агент для программирования для Mac на Apple Silicon",
+   "source": "news.lavx.hu",
+   "date": "2026-11-23T00:49+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVkwSWJRNThra1pKYXdmMGdIZng5VkV6dVA1c29RenNjWGFFU01Lbzk2dGlQN1JadXJlTm9mZjhHOUJ2VjJJbktITHlYRVAtVVdUS1QzYXdyVjJHTklkTmVncjQ5NEplNXdQWGRfUGxBcjlENUg1bjRWX1UxZDRyM0E3MGhFeHQySmtpVTBwbG5RclVkT0ZrYjJiWHNtV1VRS01xZTdsY05PeEc3Q05YWXZybkEtTEhpdWRvd3d3V2w?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n33",
+   "title": "tiny-voca-ru: русский голос в 21 мегабайте",
+   "source": "Хабр",
+   "date": "2026-11-22T11:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02SVJnS0FfNUJPcXZIakd5Wi1TWGs4WG5MV3U3TUFQalVYc2taQS04Vm9rTldFNDFST3l3eHA2NFRIWDZRTEdNVFpueUp4QdIBWEFVX3lxTE10c3BiMzgybUNScUs5Nndzd3hFQmhxOGpaaVJ3NzFaNWUweTZxcnF1cGxsYnlXSW5aU1BLbjZHcUFBenRWV2NkTnAwTmZrMHZ0dng5aHNhZFA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n34",
+   "title": "Дообучаем на Mac малую языковую модель для RAG в браузере",
+   "source": "Хабр",
+   "date": "2026-11-21T13:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UcDFEeEpnMGx3U2xnVlpnbm1OQ1BEWVo3eXVBMDZZZUpERzl4MDdsQ1VPOTBlaWpnOWE5WjVnaXNheGswbzdfSzk1eWhES3ZFcG9mUFlrOGRseU1STFdWTkZB0gFYQVVfeXFMT0ZNN3NDRkpvZ2RKQ3dCVEdyY1JGU002MG5wYzlYcHdvREx2T2F4SkgybUNFcFpKR0gzNWRZN0FZOXVqTkdFYzMxN1hYbk5reVprS0RrNXRNVA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n35",
+   "title": "От текста к CAD: как спроектировать робота с помощью LLM и открытых инструментов",
+   "source": "Хабр",
+   "date": "2026-11-21T10:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52bkJDdVFRUFhPbVlXeC1yNU9faFZLUGk5TjZyOHdGdDd2VnVSSVBELXhpdGxhdzVqUkpySEo4bHJYSWdJZWxrMGkxR0RxZ9IBWEFVX3lxTE9RT1VhdDJ0UklTbFdEMFdTZHV3SzJWTDJMdVN3Qm9ORk5ZVXdUeUdYc3lnNURWMzEzZ0JWOWhWRmhqcVpwTDZDN0FaRnM4bzU2blpzYU1XNzQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n36",
+   "title": "Эксперт: Глобальная архитектура цифровых услуг Азербайджана выстроена на лидерском уровне",
+   "source": "Azərtac",
+   "date": "2026-11-20T16:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObHZZUWdCQU1wRjVkeGl3RjN5NFZFMFhpTUZkSGFRSGstRDJwdzVNRzZpSkhqTDVGN3pneUFENWFEdXNFMDluVGNwSGJCMEdSd1RWakhyMlAtVkpuMkdHUDFjRml3N3VXRDhOcDVHaXNvbzJwVTh0ZTlOWm5MSVdieDB5b05FODJEZ3MyQWFZT0NVWmxac05nOE9mcDM3NnpJcnM0d3NyRFc5SmxUd25DcDdWRnU5YklGY1E4YW9BNnZSWUk?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n37",
+   "title": "Мир захлестнула волна кибератак с использованием ИИ",
+   "source": "Techora.ru",
+   "date": "2026-11-20T13:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZUZYUFNIWTlOVUhaMDhqVXlOUS1jVGxMOFdicmRUR0lHLU1xMlF6aWprSlVQU0p4b2RUWWo4Z0xlTVJoTHNicFRfM3ZhMjV4Q08xN2g3anpMem1qS3NzUE5zZkxRTUV0czZ5aVAzZmk1WTNxQjU2ekp2VTZzMlMtSzhiVmJybmZwLXBz?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n38",
+   "title": "Разработчики из MWS AI открыли доступ к новому инструменту сжатия больших языковых моделей",
+   "source": "Наука РФ",
+   "date": "2026-11-20T11:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdVNlYVZJNGpUNjZDNGRWM0pKWUV6QWRqSFVkZGZvWDJ0bTI3alN1dG9vbTU1RTQxbXZHanZhQkFCbG13OFU4dlVTdFNfN1FyUlhnMVpyOEtzOVhPRHR1aS1ieTNTX0wtQ0UwdVFkSWZYSjY3VndFVC1RWFU0bXVnUnN1ekhBVmRrR3RvNWZmMkVibVNibDNFRkpoUVVJTlJ0N1pFUXdCZWZLS0hUNGxoZF92M0ZnWWRvbGxwMnhGNElZb29pdGlFNUtMSWozZw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n39",
+   "title": "«Яндекс 360» открыл доступ к своим сервисам внешним ИИ-агентам",
+   "source": "prospect.com.ru",
+   "date": "2026-11-20T10:54+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDdoTXpWMGQ1TGNXMFpnQVFYT1JBTU1OaUxIdElLUGFoUGtQOEhON3lNdWQxTlJGYmFMcGVKdm5KdkdDWjFtR1NCWFA3VWx6WVhSWlM4eWxzcHJYbkV5SjU4Qm0ybHpfQm9FTFdXTzM0XzJwR2lpRmFSWVExdU9YX3F3U09aYnVpd1pnT0VFZjAtM2NJRmdzbXFmTzZ3UUVKV2ZhY0xn?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n40",
+   "title": "ИИ научат лучше понимать узбекский язык с помощью базы из 6 млрд слов",
+   "source": "Daryo",
+   "date": "2026-11-20T09:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWlpdDZFVElNb05SMEVJdjRQdlJJZHFMR2szRjdtSlB4TEwyWnZFR1hNX1BmMlpMTGVRY3FQNUx2YmluVzFsTkk5ZllFeHBibnRzSEtVTUJqSnJuakZzXzRzUEhBazVsTWhCLU1wVVppb1Jpc2hjLUVuZjVXWGVpWUREZTVlWUlUSVJTU3o1Y3JGM09feEZGbllmdC1NV1pxNTRoaDZZYzU?oc=5",
+   "snippet": ""
+  }
+ ]
+}

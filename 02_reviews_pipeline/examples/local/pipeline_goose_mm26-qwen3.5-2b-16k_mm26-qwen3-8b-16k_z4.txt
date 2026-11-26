@@ -1,0 +1,24 @@
+$ python3 pipeline.py --period 2026-10
+LLM_BACKEND=goose LLM_MODEL_FAST=mm26-qwen3.5-2b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+1/4 read_reviews
+2/4 label
+  разметка: 0 из кэша, 105 отправляем модели
+  [llm] goose:mm26-qwen3.5-2b:16k 8.9s
+  [llm] goose:mm26-qwen3.5-2b:16k 14.9s
+  [llm] goose:mm26-qwen3.5-2b:16k attempt 1 failed: $: missing keys [], extra keys ['type']
+  [llm] goose:mm26-qwen3.5-2b:16k 20.2s
+  [llm] goose:mm26-qwen3.5-2b:16k attempt 1 failed: $.labels[0].sentiment: expected string
+  [llm] goose:mm26-qwen3.5-2b:16k 28.3s
+  [llm] goose:mm26-qwen3.5-2b:16k 27.5s
+  [llm] goose:mm26-qwen3.5-2b:16k 26.5s
+  [llm] goose:mm26-qwen3.5-2b:16k 28.6s
+  [llm] goose:mm26-qwen3.5-2b:16k 23.1s
+  [llm] goose:mm26-qwen3.5-2b:16k attempt 1 failed: $: missing keys ['labels'], extra keys ['additionalProperties', 'properties', 'required', 'type']
+  [llm] goose:mm26-qwen3.5-2b:16k 2.9s
+  [llm] goose:mm26-qwen3.5-2b:16k attempt 2 failed: $: missing keys [], extra keys ['type']
+ошибка вызова модели: model call failed: $: missing keys [], extra keys ['type']
+без модели: python3 pipeline.py --no-llm
+
+exit=1; elapsed_seconds=54.57

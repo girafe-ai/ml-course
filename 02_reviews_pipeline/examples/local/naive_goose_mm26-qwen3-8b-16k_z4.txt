@@ -1,0 +1,24 @@
+$ python3 naive.py --all --runs 3 --model mm26-qwen3-8b:16k
+LLM_BACKEND=goose LLM_MODEL_FAST=mm26-qwen3-8b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+  разметка: 150 из кэша, 0 отправляем модели
+  [llm] goose:mm26-qwen3-8b:16k 32.7s
+  [llm] goose:mm26-qwen3-8b:16k 18.0s
+  [llm] goose:mm26-qwen3-8b:16k 17.9s
+
+Отзывов за all: 150
+
+тема                        эталон  пайплайн  один промпт #1  один промпт #2  один промпт #3
+Сроки доставки                  48        45              17              33              34
+Курьер                          27        25              18              27              33
+Состав и качество заказа        43        37              13              21              24
+Оплата и возвраты               37        31              18              21              22
+Приложение                      36        35              14              16              17
+Цены и промо                    28        24              14              16              15
+Поддержка                       17        15              11              14              12
+сумма ошибок                     0        24             131              88              91
+
+сохранено: out/naive_all_mm26_qwen3_8b_16k.json
+
+exit=0; elapsed_seconds=68.79

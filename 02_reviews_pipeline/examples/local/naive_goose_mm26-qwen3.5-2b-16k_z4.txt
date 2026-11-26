@@ -1,0 +1,16 @@
+$ python3 naive.py --all --runs 3 --model mm26-qwen3.5-2b:16k
+LLM_BACKEND=goose LLM_MODEL_FAST=mm26-qwen3.5-2b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+  разметка: 100 из кэша, 50 отправляем модели
+  [llm] goose:mm26-qwen3.5-2b:16k 8.3s
+  ✗ пачка r101…, попытка 1: ["r104: темы ['courier', 'order_quality', 'prices', 'app']"]
+  [llm] goose:mm26-qwen3.5-2b:16k 15.8s
+  [llm] goose:mm26-qwen3.5-2b:16k 20.3s
+  [llm] goose:mm26-qwen3.5-2b:16k 20.2s
+  [llm] goose:mm26-qwen3.5-2b:16k attempt 1 failed: $: missing keys ['labels'], extra keys ['additionalProperties', 'properties', 'required', 'type']
+  [llm] goose:mm26-qwen3.5-2b:16k 5.8s
+  ✗ пачка r101…, попытка 2: ["r104: темы ['order_quality', 'courier', 'prices', 'app']"]
+модель дважды вернула некорректную разметку — останавливаемся, ничего не теряя молча
+
+exit=1; elapsed_seconds=34.34

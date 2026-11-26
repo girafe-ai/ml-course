@@ -1,0 +1,24 @@
+$ python3 pipeline.py --period 2026-10
+LLM_BACKEND=goose LLM_MODEL_FAST=mm26-qwen3-8b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+1/4 read_reviews
+2/4 label
+  разметка: 0 из кэша, 105 отправляем модели
+  [llm] goose:mm26-qwen3-8b:16k 20.8s
+  [llm] goose:mm26-qwen3-8b:16k 35.1s
+  [llm] goose:mm26-qwen3-8b:16k 49.4s
+  [llm] goose:mm26-qwen3-8b:16k 64.1s
+  [llm] goose:mm26-qwen3-8b:16k 78.3s
+  [llm] goose:mm26-qwen3-8b:16k 68.9s
+3/4 count
+4/4 conclusions
+  [llm] goose:mm26-qwen3-8b:16k 35.4s
+  ✗ попытка 1: отклонено выводов 7: [('Обратите внимание на резкое увеличение количества отзывов о приложении {app.count} (было {app.count_prev}), при этом средняя оценка {app.avg_rating} и доля негативных отзывов {app.negative_share} показывают серьезные проблемы с качеством продукта.', 'нет такой метрики {app.count_prev}'), ('Рост доли отзывов о составе и качестве заказа {order_quality.count} (было {order_quality.count_prev}) сопровождается высоким уровнем негатива {order_quality.negative_share} и средней оценкой {order_quality.avg_rating}, что требует немедленного вмешательства.', 'нет такой метрики {order_quality.count_prev}'), ('Снижение доли отзывов о курьере {courier.count} (было {courier.count_prev}) и рост негативных отзывов {courier.negative_share} требуют анализа причин недовольства и улучшения качества сервиса.', 'нет такой метрики {courier.count_prev}'), ('Снижение доли отзывов о сроках доставки {delivery_time.count} (было {delivery_time.count_prev}) и рост негативных отзывов {delivery_time.negative_share} указывает на необходимость улучшения логистики и управления ожиданиями клиентов.', 'нет такой метрики {delivery_time.count_prev}'), ('Снижение доли отзывов о платежах {payment.count} (было {payment.count_prev}) и рост негативных отзывов {payment.negative_share} требует проверки процессов оплаты и возвратов.', 'нет такой метрики {payment.count_prev}'), ('Падение доли отзывов о ценах и промо {prices.count} (было {prices.count_prev}) и стабильный уровень негатива {prices.negative_share} требует анализа конкурентоспособности и прозрачности цен.', 'нет такой метрики {prices.count_prev}'), ('Снижение доли отзывов о поддержке {support.count} (было {support.count_prev}) и рост негативных отзывов {support.negative_share} требует улучшения качества и доступности сервиса поддержки.', 'нет такой метрики {support.count_prev}')]
+  [llm] goose:mm26-qwen3-8b:16k 28.5s
+✓ метки есть у всех 105 отзывов (2026-10 и 2026-09), темы только из taxonomy.md
+✓ все числа в таблице и выводах посчитаны кодом из меток
+✓ выводов принято: 7, отклонено: 0 (нельзя писать цифры самому; метрики — только своих тем)
+готово: out/report_2026-10_продакт_менеджер.md
+
+exit=0; elapsed_seconds=167.90

@@ -1,0 +1,10 @@
+  [llm] goose:mm26-qwen3-8b:16k 31.2s
+  [llm] goose:mm26-qwen3-8b:16k 28.5s
+  [llm] goose:mm26-qwen3-8b:16k 41.9s
+  [llm] goose:mm26-qwen3-8b:16k 33.7s
+  [llm] goose:mm26-qwen3-8b:16k 17.8s
+Пять шагов проверены. Слайд: z4_goose_qwen3-8b_16k.pptx
+Превью: z4_goose_qwen3-8b_16k.svg
+real 153.20
+user 1.27
+sys 0.38

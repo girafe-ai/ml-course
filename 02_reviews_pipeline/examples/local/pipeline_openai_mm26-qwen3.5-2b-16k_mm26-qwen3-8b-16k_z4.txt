@@ -1,0 +1,22 @@
+$ python3 pipeline.py --period 2026-10
+LLM_BACKEND=openai LLM_MODEL_FAST=mm26-qwen3.5-2b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+1/4 read_reviews
+2/4 label
+  разметка: 0 из кэша, 105 отправляем модели
+  [llm] openai:mm26-qwen3.5-2b:16k 19.7s
+  [llm] openai:mm26-qwen3.5-2b:16k 27.7s
+  [llm] openai:mm26-qwen3.5-2b:16k 35.1s
+  [llm] openai:mm26-qwen3.5-2b:16k 42.9s
+  [llm] openai:mm26-qwen3.5-2b:16k 30.8s
+  [llm] openai:mm26-qwen3.5-2b:16k 25.5s
+3/4 count
+4/4 conclusions
+  [llm] openai:mm26-qwen3-8b:16k 33.6s
+✓ метки есть у всех 105 отзывов (2026-10 и 2026-09), темы только из taxonomy.md
+✓ все числа в таблице и выводах посчитаны кодом из меток
+✓ выводов принято: 7, отклонено: 0 (нельзя писать цифры самому; метрики — только своих тем)
+готово: out/report_2026-10_продакт_менеджер.md
+
+exit=0; elapsed_seconds=86.97

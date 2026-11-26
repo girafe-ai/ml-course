@@ -1,0 +1,49 @@
+{
+ "gold": {
+  "delivery_time": 48,
+  "courier": 27,
+  "order_quality": 43,
+  "payment": 37,
+  "app": 36,
+  "prices": 28,
+  "support": 17
+ },
+ "pipeline": {
+  "delivery_time": 47,
+  "courier": 27,
+  "order_quality": 42,
+  "payment": 35,
+  "app": 34,
+  "prices": 21,
+  "support": 15
+ },
+ "naive_runs": [
+  {
+   "delivery_time": 28,
+   "courier": 24,
+   "order_quality": 18,
+   "payment": 22,
+   "app": 19,
+   "prices": 16,
+   "support": 14
+  },
+  {
+   "delivery_time": 28,
+   "courier": 24,
+   "order_quality": 18,
+   "payment": 22,
+   "app": 19,
+   "prices": 16,
+   "support": 14
+  },
+  {
+   "delivery_time": 28,
+   "courier": 24,
+   "order_quality": 18,
+   "payment": 22,
+   "app": 19,
+   "prices": 16,
+   "support": 14
+  }
+ ]
+}

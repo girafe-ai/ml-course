@@ -1,0 +1,81 @@
+{
+  "period": "2026-10",
+  "previous_period": "2026-09",
+  "total": {
+    "count": 60,
+    "negative_share": 53.3,
+    "avg_rating": 3.0,
+    "count_prev": 45,
+    "negative_share_prev": 44.4
+  },
+  "topics": {
+    "delivery_time": {
+      "name": "Сроки доставки",
+      "count": 19,
+      "share": 31.7,
+      "share_prev": 31.1,
+      "share_change": 0.6,
+      "negative_share": 42.1,
+      "avg_rating": 3.1
+    },
+    "courier": {
+      "name": "Курьер",
+      "count": 7,
+      "share": 11.7,
+      "share_prev": 24.4,
+      "share_change": -12.8,
+      "negative_share": 42.9,
+      "avg_rating": 2.9
+    },
+    "order_quality": {
+      "name": "Состав и качество заказа",
+      "count": 18,
+      "share": 30.0,
+      "share_prev": 26.7,
+      "share_change": 3.3,
+      "negative_share": 50.0,
+      "avg_rating": 3.1
+    },
+    "payment": {
+      "name": "Оплата и возвраты",
+      "count": 12,
+      "share": 20.0,
+      "share_prev": 24.4,
+      "share_change": -4.4,
+      "negative_share": 33.3,
+      "avg_rating": 3.4
+    },
+    "app": {
+      "name": "Приложение",
+      "count": 24,
+      "share": 40.0,
+      "share_prev": 15.6,
+      "share_change": 24.4,
+      "negative_share": 87.5,
+      "avg_rating": 2.0
+    },
+    "prices": {
+      "name": "Цены и промо",
+      "count": 10,
+      "share": 16.7,
+      "share_prev": 24.4,
+      "share_change": -7.8,
+      "negative_share": 60.0,
+      "avg_rating": 2.8
+    },
+    "support": {
+      "name": "Поддержка",
+      "count": 7,
+      "share": 11.7,
+      "share_prev": 17.8,
+      "share_change": -6.1,
+      "negative_share": 42.9,
+      "avg_rating": 3.4
+    }
+  },
+  "sentiment": {
+    "negative": 32,
+    "mixed": 11,
+    "positive": 17
+  }
+}

@@ -1,0 +1,805 @@
+{
+ "note": "всё, что собрал скрипт fetch_news.py в этом запуске агента (все запросы вместе)",
+ "items": [
+  {
+   "id": "n01",
+   "title": "Чем пахнет безопасность? Учим муху-дрозофилу нюхать SOC-алерты",
+   "source": "habr.com",
+   "date": "2026-11-26T07:32+00:00",
+   "url": "https://habr.com/ru/companies/pt/articles/1090712/",
+   "snippet": "Многие слышали про ученых, которые оцифровали мозг мухи-дрозофилы и выложили модель из 166 тыс нейронов на гитхаб . Многие думали, что моделью заинтересуются другие ученые биологи и нейрофизиологи, но в дело вступили обычные разработчики. Моделям мушиного мозга нашли работу в играх (муха играет в DOOM) , музыке, торговать криптой и даже водить машину (FlyHard) . В конкурсе BlueSec (подробнее о кон"
+  },
+  {
+   "id": "n02",
+   "title": "ИИ-тренды 2027–2030: локальный инференс, неязыковые модели и агентный слой в классическом ПО",
+   "source": "habr.com",
+   "date": "2026-11-26T07:01+00:00",
+   "url": "https://habr.com/ru/companies/lansoft_career/articles/1112508/",
+   "snippet": "Искусственный интеллект влияет на все отрасли и рынки. Меняются бизнес-модели, рабочие процессы и требования к инфраструктуре. Изменения происходят настолько быстро, что привычного горизонта технологического планирования уже недостаточно. Если раньше форсайт можно было проводить с большими интервалами, то теперь отслеживать технологические сдвиги, вызванные ИИ, и оценивать их последствия для бизне"
+  },
+  {
+   "id": "n03",
+   "title": "Qwen-Audio-3.1 vs Ming 3.0 TTS: диалекты и веса",
+   "source": "OrcaRouter",
+   "date": "2026-11-26T06:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpUUY0dWJ6UnJkLXlFSnplQVNRZW5EMENoTVAxaG1Ya2s5TjJuTjNkdFFTNjlscENHTGRmcm1DbWVTYkNsWlFzd2JoaHphYmlmYVNJNVN4OUZqOHFZemFNcjQ0MTlkM3otS19RY0x2N3g1QQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n04",
+   "title": "OpenAI «по ошибке» дали в подписке больше лимитов на модели Астру и Sol 6.2",
+   "source": "habr.com",
+   "date": "2026-11-26T06:43+00:00",
+   "url": "https://habr.com/ru/articles/1112514/",
+   "snippet": "Не успел я порадоваться лимитам на новую Астру и Sol-6.2, как OpenAI признались, что они просто по ошибке списывали со всех меньше. И теперь они будут расходоваться на 40% быстрее. Но списывать за их ошибку с нас задним числом они не будут. Так и живем Читать далее"
+  },
+  {
+   "id": "n05",
+   "title": "Cisco и OpenAI представили Shirudo — платформу для обеспечения безопасности Linux на базе eBPF",
+   "source": "habr.com",
+   "date": "2026-11-26T02:25+00:00",
+   "url": "https://habr.com/ru/articles/1112166/",
+   "snippet": "Cisco и OpenAI представили Shirudo — платформу с открытым исходным кодом для обеспечения безопасности Linux на базе eBPF . Проект предназначен для защиты работающих систем Linux от эксплуатации уязвимостей, не требуя при этом перезагрузки системы или остановки приложений. Решение поддерживает архитектуры x86-64, ARM64 и RISC-V и распространяется по лицензии BSD 2-Clause; при этом для BPF-программ "
+  },
+  {
+   "id": "n06",
+   "title": "LingSante-Live vs Ming 3.0 Audio Flash: Веса или нет",
+   "source": "OrcaRouter",
+   "date": "2026-11-25T18:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jeVZkdF8tS3JvUkpST1lhYmYwbzMydlFoZVJDWXdqQ00tWTFuSzVxQk9WZ0RZd1VHRl9xQTQ3NUFubWdlb1BZVmxpcC1pOEg2dVpaV2hpMWhRM1hFVnFZcnNMTEJqaFpMVkQ2d1NUN2ozXzgtbWk4ZUQ2RHU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n07",
+   "title": "В LibreOffice теперь нужно разрешение, чтобы писать код с помощью LLM",
+   "source": "Tproger",
+   "date": "2026-11-25T10:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGF4VmI1aUswbFBDaW5uMWdlb1I5STlkZnVaMlUwWUtrRWEwSFZVRUg0aUM5S0tkLWNPMms2c1ZXZVpoYnI3QU5EdWpOeUJ5MXlIT1hjanRTREo2bTZEbXVDbzJGbTBVazQ5ckkzVmxSN0xhYTFoT1lHLS1fbHZ0bFhXN3FCODV5NENMOE5laHlIUQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "Пример Skynet от Check Point: prompt-инъекция, которая не сработала",
+   "source": "OrcaRouter",
+   "date": "2026-11-25T09:53+00:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wdDdXNTRCcmxad09kQmxRelM5R0w4Ny00dEM1NWNJWC1WdUtCUlh0ZGVydWVwbWdhN184eUttOEVaTzlXUjRDV1lnQ3k3QkZXSmdHb2M1b0xaaFR1Smh3UHBJcGF3bTFZV2p3bU9YeWc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n09",
+   "title": "Робот отказался стрелять. Затем сработал ролевой промпт",
+   "source": "OrcaRouter",
+   "date": "2026-11-25T09:53+00:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CeGFiUXlaeTdhTmh3MEtyel9UVHFzekhXSmlUdzQ5QzBtWXpKYjBDQzZzYUhQb3gyejBoNUFDbThzdENRV2c0OTRTSmpkU3VRWHpaVEptbFI1THlwcXZqb3hPZlN6ekgwS001MmgwRUluWnc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n10",
+   "title": "Kolibri 1.1: открытая MoE-модель Aleph Alpha",
+   "source": "Tproger",
+   "date": "2026-11-24T20:37+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0dYSkc1UF9tSjM2OFAyaW94Wmc4UkJMNi1yR3hPWEpWeGg0RzVubC1HcllwTF8tVlF1NlBZVkFKa3pUZjY2VXMtRTZyc0E5Z2hkZ2RWNG1HTV93SVpJS2M1SFY2Y2RLU0IxSzl2LUU5Uy1pTlNySnF5aEUtcE9lYnVVV2JRamt6X2Z2VVNSZlRlUQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n11",
+   "title": "Hy-MT3 против NLLB-200: Apache 2.0 против хвоста из 200 языков",
+   "source": "OrcaRouter",
+   "date": "2026-11-24T12:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TdEt3Ry0yTkYyMW4xdTlkcmd0SDE1THNEUGZ4akZTVFFmUVNCOHhOT2dKTzVaa0RMZS03aXN2TlF3Rk11VWtmRV9ITHN3S2Nwd2RhNzl1VjREeDFteWdadFlB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "Hy-MT3 против Helsinki Opus-MT: одна модель или 1000 пар",
+   "source": "OrcaRouter",
+   "date": "2026-11-24T11:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vV3pGenRSY19ISlpPSnJZNkRDWV9xQWFvRmFkRDhIX0UxbGd2YWJ4RE01dThpQWtHS1k3ei03MDZaNEM3QWNkM2xGdlB4eV9na2R1UURkYWRPZDBNUkppazQ3dUF3OGl2ZmFhZg?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Hy-MT3 vs Hy-SimulMT: переводчик текста или устный переводчик?",
+   "source": "OrcaRouter",
+   "date": "2026-11-24T11:52+00:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Pb1NvdkRuV09FMzhjVWhmMUk0S1FzREdabmp1ajlTcEUzWVhIbkFuSDI5d05JR2RGSWpSTzBiY2ktd2VSSk8zY3B3UWt4UUV5LXNEZXlMUXdSVjZRdnZmdmQ5YTZmZEdhcVVtU0QyNA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n14",
+   "title": "Hy MT3 против Tencent Hy MT2 1.8B: реально ли обновление?",
+   "source": "OrcaRouter",
+   "date": "2026-11-24T11:37+00:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVU9TRVJ5Mk9mWVZIQ2hnNlcwNkJvZ2dQYm9ELXpVZjNoQlAyTkZqN2F2QUp6czBDLVBkZ2ZmOUVkZUsyYm10U19xZEM2Snc5YjNSNkd6NkxGbTB3TzU5OHpQQm52Sko1SWc3M3hzYXM?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n15",
+   "title": "В Ашхабаде представлен Turkmenportal AI - первый ИИ-помощник на туркменском языке",
+   "source": "Turkmenportal.com",
+   "date": "2026-11-24T08:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVZDNFJtSjBMZ1lGREE0dmw2OWdweEZjVDNhaEwwblJoMWVJSE81eUdHcEVEN2FEUlQ2eEF6VjI4cnNnYjBpS3hveERFTWRLVGhpanhSQXVzVFBDVkZqY2trYWpXSnRnc2ZWemcwTVB0cFgwcXJOX2tKTnhYWkRkR2xfYU5KbXBXblhWZGlFZ0dQX3A2bUNxZkM4cmhZUDZDa1g3QkxKNlJ1c2prYk13VGEzdW5abzZFNHpucmc3SWt3dw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n16",
+   "title": "Ling-3.2-air vs LFM2.5-VL 3B: сравнение контекстных окон",
+   "source": "OrcaRouter",
+   "date": "2026-11-24T03:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yWWw4UmEwcTdCcXpjVk1UUXJ4OFU5S3NLRV8xSWlFOS1DOEhTUGEzM0dMZXZlVjJ5dFNnaE9Vc3diVXVOMzNsYlk0RlVXOHBzM1Qta2F2TzZUS3pvczhBZjhwQlRGMEpHV2w4ZUtQUQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n17",
+   "title": "ARTEX, что это и как использовать инструмент автономного пентеста с ИИ-агентами",
+   "source": "Pasquale Pillitteri",
+   "date": "2026-11-23T22:26+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlNIT3ZaWjRjLUhYbFV4TnVjb2ZMeGJ5Tmp4VXN2ZHh5ZXhGNThDQnBFWGN3RlJUamlCUlR2Z0phSmlIUnRJeHBLUGhFR1hyektNbFJHYVdRUXNnazNDVFhtZ20za2d4Zmg2RGl6bU5zb3A1emVzdFJRTWdjemR4X0hjM21XRHBiZE5v?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n18",
+   "title": "Ling-3.2-air vs MiniCPM-V 4.7: Дата-центр или телефон?",
+   "source": "OrcaRouter",
+   "date": "2026-11-23T15:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03ajVibHI5WFNuUk5idFZpNFdhTXZTR0lvdkVuMFkzX2xHMTFMcTNRTXZlOU5OUlZUOTNBOF9pNGNXMm1KSnRldFo2aEVmcVQ5R3J1ZkF0dnRobS1Hdk5TTXdNUWt6UGxkUHc1TjFUTVE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n19",
+   "title": "Сбер открыл первый в России офис с ИИ-сотрудником. ФОТО",
+   "source": "TAdviser",
+   "date": "2026-11-23T14:41+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQWVZOMVZTdWVybVhWTExqS1lOTC14NG1UbFl4TnMzQUdsUWoyRUhkMllZSDRDcFhyTmp4Sm5QVmM0VDBCcGpiSVNtU1VZTUJQYjk2MHVDV2dKcXF1WEFocGtEMUlSTzR2UU9pLVV2Ym9PdlQ2a1BFYnhYRGNfdGthVzVpOXhneFlzTDA5ZWM2dXJkUnlQT1hKNXE4V2FMVXJLRDNPLXp4a3B1Q2hxYXo3NnBiY2l6MktXTGhmUFpOZV9hMThueldvd1E0OFF4b0VLOWNiWTlNeERjN3NQVUVnT2p5UUlWdTN2Rl96am14MmNhY0wtYzdiZ2dMUU9ZREtOM0U1dmlkVDdRQ0VFUndWWEdZaVd1TUQwZUhtME42SFRMaWpHZzBvbUQ5OHpOSVg1cDJmMFZFS1RMbXlZZzVxT3pUU3ctakRBNmxFSnBEZi0xbll5ZjdPZE5GQjVMT212eTdLR2R3NVlpVktYVEh4T0dFb1RyV3NVQm5yWEw5Yw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n20",
+   "title": "Nvidia обсуждает покупку ИИ-стартапа Inception за более чем $500 млн",
+   "source": "Techora.ru",
+   "date": "2026-11-23T13:57+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXZ6OVdXVTJxSXIyMzVTU0JJUzk5blB0Tl85QlpaclRoSFBSXzVMbEJ6MHhLTGF5N0pUY1A1NTAtSU9OeHNHSWdBbVd2MUE5UEhkZ24wM2VWVXpyazBiWmMwclI4UTRsUnNBRVFHUFFaeVZXSndOVDVoWG1DVDctUEhURzhqSGJKQkE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n21",
+   "title": "MiniCPM5-15B-A2.5B против Granite Switch 4.1 8B: адаптеры против экспертов",
+   "source": "OrcaRouter",
+   "date": "2026-11-23T09:08+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVm1lTno5SWxISTcwZWJQeGRSSi1lSnNyT21BaDVGRmEzRFV6TmlUYkxBSFRLSnF5a1VGVEZ1NFBrMVNfUWhEWUFkWVpCanA5ZUtuSUhhMkI1ZUVfREZZYlYxbW5VWVRyU0k1WUVJZXBDYTVfaHdkNXNJOV9zUEs4Nkg5SQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n22",
+   "title": "5 лучших больших языковых моделей (LLM) в ноябрь 2026",
+   "source": "Unite.AI",
+   "date": "2026-11-23T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVkY4b2J4Q0xtTDUtNHVQX0J0R3FkTFM0c0I1dGZ1aEFLb05RNlFhTVZub3NtdFNpSTg5STNMZzFYWTQycFNTbkRRMUlNMDNuN0FiOWpJRk50ZW9sMzVqWUtHa1J1T0k?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n23",
+   "title": "WePocketModel1.0-2B vs LFM2.5 2.6B Base: базовая или продуктовая?",
+   "source": "OrcaRouter",
+   "date": "2026-11-23T03:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53X3haZ3hIREZLSmlOMV95MUo4aXlFY1ZDTnZKOUlkSzI4WjJKay0wMTlkOUJ6M0VvMGF3UEltNVg3TEVKMTVzbDgwV2RPT1BtSHBZZTZLaUZER2NTbkdTV3Q5Rkl4V0ZKNlpiYkFMM0tiVDdIWkxRd0VCcXZ4UQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n24",
+   "title": "LingSante-3.1-air-VL против North Micro Vision Instruct",
+   "source": "OrcaRouter",
+   "date": "2026-11-22T18:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRW9PZzVoUzJLOE5LZ1BqQTNEUWlmS0lScm5FNDU5SEU3eXY3aVB1Z01VaTlCWHMtUFJIVHNjTjVvSFFoT1dockl2QXM3RWRqT2pKZDZBZW01TVFyVlJEUVZCQnh4Yzdtbmd4RzhWYzZPSEJOZjdXTUVVV05KT1FQdWJjWkFsdVF4elpsTXFB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n25",
+   "title": "tiny-voca-ru: русский голос в 21 мегабайте",
+   "source": "Хабр",
+   "date": "2026-11-22T11:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02SVJnS0FfNUJPcXZIakd5Wi1TWGs4WG5MV3U3TUFQalVYc2taQS04Vm9rTldFNDFST3l3eHA2NFRIWDZRTEdNVFpueUp4QdIBWEFVX3lxTE10c3BiMzgybUNScUs5Nndzd3hFQmhxOGpaaVJ3NzFaNWUweTZxcnF1cGxsYnlXSW5aU1BLbjZHcUFBenRWV2NkTnAwTmZrMHZ0dng5aHNhZFA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n26",
+   "title": "От текста к CAD: как спроектировать робота с помощью LLM и открытых инструментов",
+   "source": "Хабр",
+   "date": "2026-11-21T10:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52bkJDdVFRUFhPbVlXeC1yNU9faFZLUGk5TjZyOHdGdDd2VnVSSVBELXhpdGxhdzVqUkpySEo4bHJYSWdJZWxrMGkxR0RxZ9IBWEFVX3lxTE9RT1VhdDJ0UklTbFdEMFdTZHV3SzJWTDJMdVN3Qm9ORk5ZVXdUeUdYc3lnNURWMzEzZ0JWOWhWRmhqcVpwTDZDN0FaRnM4bzU2blpzYU1XNzQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n27",
+   "title": "Check Point раскрыла кампании автономных ИИ-агентов на базе ARTEX",
+   "source": "Pasquale Pillitteri",
+   "date": "2026-11-21T09:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmd4WGFZTm5xemNhelVERnVXQmxQb2ZvbE9pMk9pYjJMMEZxWFpnS2taOUN5bU9uWUdSbVVuTE5oOU9UaUZtWFBnOHRpLTk0SWlScGl5WnhCdnN2Q2w1UHFLQ3NfeVROcURiZVRJTXpYeGEzWDg5b293enpyQTVXWTdFZ3hRMl9SZWg2QzBHcnNJTkljYVRF?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n28",
+   "title": "GPT-6.2 Astra возглавляет рейтинг роботов SO-101 с результатом 1 984 DCR",
+   "source": "OrcaRouter",
+   "date": "2026-11-21T02:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qbjNQT3pjQVl5QmxGWXBab3NuemlxUEdyWl84X3BqaTRRZE5kalkwWVZld3hBV2tKTjNxaVZJMU90eHBfRVMyQUI4cjh5eGJFYmtKaWMxN2kyMG83VDB3WkhJd1hEWHgxbk5YSVRoZi1ieERDTnFuUlozcTBEb0U?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n29",
+   "title": "LingSante-Pulse-1.0 против MiniCPM5 2B: 949 000 загрузок против нуля",
+   "source": "OrcaRouter",
+   "date": "2026-11-20T16:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkaERFaWpCaGFwOExSZmhZVUVoejNOemJjMXhoLW5tYVFwRl9OMXJSS0hJUml5MkZnMml1eXlrQV9XbEFLWV8wSHBVRlN3OTRjOW9saExwX0ZiVEUzQk5PQmJZU0tleTdrTFE1aUR0eFJEVExPcUow?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n30",
+   "title": "LingSante-Pulse-1.0 vs LFM3 1.7B Base: обе версии не завершены",
+   "source": "OrcaRouter",
+   "date": "2026-11-20T16:52+00:00",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRRlhrMk9yUDliRkxNRWVtUkJ1NlVLelcxeEw1VGU1bXBDWl9udWlFcU5Xb3FiNHpvT2Ezc2VIQUhneWFfVmNQVnZOMUpCeEhhU1F0TlVFcXpVMVJYMXlGX3FUbTlxYTBYRmROMHg0ZndYaDlDX2hGRFJIQQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n31",
+   "title": "Эксперт: Глобальная архитектура цифровых услуг Азербайджана выстроена на лидерском уровне",
+   "source": "Azərtac",
+   "date": "2026-11-20T16:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObHZZUWdCQU1wRjVkeGl3RjN5NFZFMFhpTUZkSGFRSGstRDJwdzVNRzZpSkhqTDVGN3pneUFENWFEdXNFMDluVGNwSGJCMEdSd1RWakhyMlAtVkpuMkdHUDFjRml3N3VXRDhOcDVHaXNvbzJwVTh0ZTlOWm5MSVdieDB5b05FODJEZ3MyQWFZT0NVWmxac05nOE9mcDM3NnpJcnM0d3NyRFc5SmxUd25DcDdWRnU5YklGY1E4YW9BNnZSWUk?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n32",
+   "title": "Разработчики из MWS AI открыли доступ к новому инструменту сжатия больших языковых моделей",
+   "source": "Наука РФ",
+   "date": "2026-11-20T11:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVpYS1F4YzZFVEdPQjBzM0pVeDU5Z3d4eTBINUMtd2hnMWpUcXg2ZWk2eTRwVEZjcW5zNmpXRTN1dHRmdjU0LWpsdU9wRTNEV1VXcHhSaC05U1pSOTF0SlJVWFAyMWtFcWJZTlgyNjVDTjRyNjdBWklvOFpXT00tS3czSDVuUGU4Y2pWUldvUnBGT2JqN1B2dWNuaVV2Z20yNWl5MF9ybkxMdXFZZUFtM0duM3dLU2QwYUdKT2hhZUJKRG15djhpSEtLR3JkQURJdEtRcHhINmJ0X3Q3?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n33",
+   "title": "FIBO 2.0 vs HY-Image 3.5: ничья, которая совсем не ничья",
+   "source": "OrcaRouter",
+   "date": "2026-11-19T20:37+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uTldXTlQxM3dDc1lEM1gtWk9hellncnFubkZmeEdNSXlGM1hvbjVBMllaQWlnRWN0VDhIaUNKaG93NHAxNXFqUE1MOVdLS3UzaGowb0I4b3UxdEgtVHdKcm43cUJ4SXJSX0E?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n34",
+   "title": "Ограничение данных для российских моделей приведет к потере их конкурентного преимущества",
+   "source": "CNews.ru",
+   "date": "2026-11-19T15:32+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVVzQ0tOUlE1SGVGeTFZbVpUeVB0enB6a1ZRSnpiQi10Zmhmajh5Rm0wRmlEb2xlNDJYQXdDZDZxUzlURTFuSkJXSFlCUU1mT3ZLeEJZWUhDZDdQTkQtdy0yc3ZYYXhQMVIyZm1wWlpCanF4X1RZcURMcy1tYjhSazN2RQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n35",
+   "title": "Названа угроза развитию российских ИИ",
+   "source": "Газета",
+   "date": "2026-11-19T14:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wYm1ZVi1NTF91UHJ3X3k4R2FhSGxvejJfejJBZnBCZ3ZScWh4MUpiLTlRTVhscjRPS2ttSFktUzhzSHY3Ukt2U3R3Vk5yakdzNWhKRnlQaWdzVmNjbWozX3kyTVFmZ3RDRDVHTdIBckFVX3lxTE1VYTdjSEo1dXduU3ZWMU5KYVlMVUpPLWRBRjFKN3FIRWRlZnBHSl9NbzNqbkY5d1BvMjQxdmtxSWRPNEVtd0MxM0N4Q1hEUzE2eWdyQlRReklxN3dQOFJOMjZjYU01U1BGUXd1SUc0bFpqUQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n36",
+   "title": "Российские LLM закрепились в топе локальных задач",
+   "source": "Компьютерра",
+   "date": "2026-11-19T08:31+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONThwTjRDM2pZOTlfdVk0alJacUpmMUhQWnNHVGJUV2o0a1NuZTNYYjhFTTVIdFdFOUZKdUFOc0NBRUNrVl9zakhJaloyNm16WUhJdWdWMlRoUEs1VmNCR0pHeEJOazVBNGpRMVJ0Y2o1VTQ4b00zSngtWHdNY0RSTjdsdy1JZDE5Znc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n01",
+   "title": "Best Free AI Models 2026: What's Free and Where to Use It",
+   "source": "Fello AI",
+   "date": "2026-11-25T09:11+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n02",
+   "title": "Enverus AI Water: $25 Inference vs Almond Milk (Nov 24)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T07:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVg2UHNfQ2xncEt1dzVjTUt4RENNR2ZWaWRBMVJ4WVdLR1k0NVJpUkdFSm5hUTFnQ2NZYm9HVlF2OEh4dms1WkVlR3pPMHJjWHFIWEFsN2FSc1RySzRmWnEzZUptMWZZZm9DSDZnV3Z2X2NyMFQtVHFsNXFfZFJScFN1OEI?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n03",
+   "title": "Huang Open-Weight AI: Washington Fight (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T02:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLW9NWU54aVpIQUxTQ1h6blZUeW9RMWx1OUxQbV80MHQxMEx2WnRGajcxaWtNT2ZPVENhYzdRdjRidjkwa1lTVS1pMlNLZDYwanFxaDVwRjlQWHZlam9PZktkbEdRb0trRVBBNEcwdUZEdGtTR1lKUG5lSFBDSDQzQVJZNkxIYU1zckh3Sw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n04",
+   "title": "Kolibri 1.1 Release: Specs and How to Run (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFpSSHVuZVZEVFpVdjU0cUQ3VXJacmhRX0xQeHkwMjBtVjBSQ081c1JsLTIxWFd3OF9KbHBObjlfVmZmcW91LVlXUWw0NDZPRnpES2Y2em9kYWQxeGRZVTd6RGFURHR2Y1FrSWJGR2F2eVd0amFGdm40dzcxQ013b1JpRHppZjVMaVBhNGdmSQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n05",
+   "title": "KMed-31B: NAVER 31B Medical LLM Recipe (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFkyQzBfblprYUFyZFR1LW82QmpvWnlqUkRHNW9Pd1Q3cHYxcGRfcExzT1ZvX1Q3VnY4dllsbnVkbEhmMUUzUE1QYjI2NTk3Q3REdkxqV1lmVmNvbnZTaGhwWnJCVWNPc2ZyR0JzZmQ1WHhlOFpuQWFPOGZwcjBHZWxmeEtUMmxEZGp0ME5BNDBxaDA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n06",
+   "title": "ReadyNeuro: 16 TB Open fMRI Dataset (22,083 Hours, CC0)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXFoTWhWUkptc290cFc3WnVKN0cyUlNYZXVVSndKVG9sSklWLUdTSFoxWV9iSjJLckh3SlhaNlVLMlBEV01nSzBkc196SERsY25kNGtsMm01NnJwTVEzaUR4SXhoVHlkRUlsdUdVMXNzOFNSYnVPajZzSFZqS3lQSFVOLS1zaXJGQTB2ZDFJVGFmU0Eyd2pZTk13?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n07",
+   "title": "Speculative Encoding by Ramp Labs: 7.5x Claim Checked",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdDE3RmJXN3J3UXgtUzhPa1FlR09ySGlQeW5DeFBBTXNydUZ2NjgtaEJWTk50OXg0WHNhX2ktMFB1T2g4M01BWUV2N2dnOTNrRXhqTjgzMnVOX01iTlFNeFNDeTJOSllCTldsN2NZV3VISzA4RV9WUmk1QnI0ckQ3eEFVa1VXWEVwMzc0cTlSTm42LV9FQUR0MkFQWFdTUFlqc0dzcGU5NnFuQlpxUk1kY0ZKVHdDalprQVF4NDJ0aklFdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "Best Open Source AI Models in 2026, Ranked and Compared",
+   "source": "Fello AI",
+   "date": "2026-11-24T20:47+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n09",
+   "title": "Kumo's 200-million parameter model challenges LLM approaches to enterprise data, Stanford's Leskovec says",
+   "source": "BigGo Finance",
+   "date": "2026-11-24T20:08+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xazVxUE1QZmExNTQ3c240b3RBTnBqUVowcjFSNEs5VGktMjVkMTViZ2tjWGVtd2VGVkF5WGNFakRzU01sV1djYy1zalpzODlSN3czdjF5VE55YVU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n10",
+   "title": "Muse Spark Open: 30.3% LAB All-Pass After Harvey RL",
+   "source": "explainx.ai",
+   "date": "2026-11-24T17:38+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnhSeXkwVEZ1X00zSl9HZ3pkTnBVX0JiNlJmUkpiVU5BWlFxM2U5dFBmMzlSblp3YzBwVU1JYlgtZ0V5NWNvLURiVFBrX3NpYmFmaXRBMWJ3U0ZUM2htZjVMUTktcGlZWC1XQm43SlE3bjZvdnZCNE9Ud2xCbnRLbTFPZFR1Y0dYd2tHZ0dJMmxCWnNMRGZNTTJlcVBsNDA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n11",
+   "title": "Kimi K4 Release Date: What We Know So Far",
+   "source": "Fello AI",
+   "date": "2026-11-24T12:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9HREdZR0drZDBrV21mSmdXNGFqVkFqYXllb1FIakZHZ1N3Z1RsREUzdi1yN2Q2YnE3dEw3eW9oLWFhdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "What Is GLM AI? Zhipu's GLM-5.3 Models Explained",
+   "source": "Fello AI",
+   "date": "2026-11-24T03:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mTW1oZzRJbnFNVENNX3hEWmpNc1cxSmJrbU54REVWbnhKT2ppV0dyc2Q2OEY4Uk5ocTdiUnY3X0xud3NmQ1Rj?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Psionic AI launches OpenGateway LLM gateway for optimized open-weight models",
+   "source": "디지털투데이",
+   "date": "2026-11-24T00:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1BxNlBoVWxrUTBMdTAtZEF1WWs4ZmtfQWYxcWJqRW0wclQyNXQ4S2pFdjQ3Q0c2dVZZQ0pINktJRVhjb3hIcDdZcUozY21vMWs0eW9WbGp0NUlTb2drRW5JcXdDakdRWmo4eHFPMmhGS2xpTG5fQ0U3bW9VZnBySkhSbm5Fb3hxSW5ZZFVnaFFwVlNKenY5dkRNREVFMVE2VC01MV9qVFNjLTFpdnJJRFpxMkhxSjREdl9XbFFtOA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n14",
+   "title": "Ling-3.2-air: 124B MoE Open Weights (MIT)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGVudWRzN19Vc1RrMUtNR1Ntdi1BRUhBNWFta3dlNWhrOVU2WHhjRjZGUXlSVERfRUFnSy1QUnRSNi1XNTlHcW5KeVcxUkFqX3MzVklBazVvNWRrdENRNTJwSXlwNmtqc3JfMGRfT0ZGU2lQNzN5aWxWVlN3SE50UlJn?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n15",
+   "title": "Atomic Engine: Inkling 2 Mini 122 tok/s on M5 Max",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3dFLXczdE5aZklCZ2JRVUNOdVpYalE1WWJPcjA2REx2ZnlQYXpZakxkOGkya2VSQzJubDVLNE9PSkVmelRNX29sejdZZXBJb1poTzFPc3pkZzFPNk1GaWgtMm40R0Y5N2ZYTkZwcERrbmxzb3RPRVdqQkFvVDEteXQwVWpnX2FIYjFZVXI5cks5aVJs?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n16",
+   "title": "LingSante-3.1-flash: 560B Open Medical MoE (MIT)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVB4Wldid19ia3ZhWU1OM2phSndoQW9Ndnk4YTF5SlU0a0VCeVhBQ1hSTFpUcjFXVkNwQ3dBNTE4TlJSXzFLcFRQN0VlVmR4LVA2ekEwOG84V2d6eWRVVmJVb3BMMzQzUzBYbXNvdFlYUDFPVjhNeUEwTmhvWHgyWWJpN0JaSlJEZ3JLQ3hrbGE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n17",
+   "title": "Strands Decider v2: 5 Open Models (Apache 2.0)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybE5SQ1prVGhodTkyTjNfQXB2Rm45Vk50d3hvdnc1WGhRQ3h1ZVFWMS14aW1lNTJ0TDdUWENpRk9wc21vQklwNkRKbUFGaXdWVm9SQ2o0enVmMjlDS2hJUU9SdFJXTjZpT0NCZXh0bFI1Z19Cd2dV?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n18",
+   "title": "Al Jazeera The Core + Google Cloud: AJ-LLM Archives (2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkM1UXZfUmFSM0ptWHNLZU9iLVVCNDI0S05SMmF2R3cxZnZOcGhzZlRMZmVjR0Uyd1pHNExfVHlodmotaTVsaHRQcFp3dlBGQmhYanFIU0ltc0lTUHI4M2Jvd2I1TEdMWWFHbV9WdTBpdGtXdlhsbkFtdmlqTk5HUUVvbnZDRHVNM29JaHkxaTFqRlFG?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n19",
+   "title": "Tencent Hy-MT3: Open Translation Models for 102 Languages",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWpkZDZRdmlycWl3XzVLU1VRMUhKb21fTUNraUVSV3NhdzEzRGM3SDBtYmxjb0lOZWpvYVdjR21ZU1o5SzVqRFhKRVo3SFVOLXoyckhXZmVVcHQ1WTQ3WGtzQ0YtWGJ6RllBamVob3Zzb0taeGpmRFVLVi1HMXVGOG4tUk54ajRMcDBrdUxWWTc0N0tC?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n20",
+   "title": "OCRia-nano-1: Parse PDFs on CPU (59.2 ParseBench-2)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObUhvRERrYngtbk9tQzdXMzlZN0VKaklFQ0ZiaG9FRnZVX3NsdDdNekRyLVR1ekk2dGVlTXp0eWw1Z3hKbU10TDBBTVRva0VWQjBLaVNYbW5SNE9leXRrR2lKcUVycFRZSWc2SjlCUGlGVjJzNTZ5NlJXTUtleElmczBnZU5UMXdqMmVn?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n21",
+   "title": "Shirudo: OpenAI + Cisco eBPF Shields Without Reboot",
+   "source": "explainx.ai",
+   "date": "2026-11-23T23:41+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1Z6UHF6NnhiOWQ1LVprZWdXU0hZdU9aMDUweFc0UTRxV2VuSmU3WnJSX1c4bmVzUldCa3Z5aFNxYnYzaUQ5b0M5c0YwY29HaVdaMklXVXRibVVnNTYwb1N4NXZNaElXWTVUaEJMVUMwVWdXSjQ3eWpnMkVyalFoVEJOLTdnSzByaGcyVTRRV3NEbVk?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n22",
+   "title": "GLM-5.4 Coding Plan: +50% Quota, Vision (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-23T11:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFduanNSbXJKbXd0VGhEaFlDLW1TMTZuNHNfNHBuS2hYUGVxcWV2MU9vbGlCQ3NDR3lFOVlPVHlOVURqSHR1LThsU1Y4WUtnYTd6NElyV1B0M1pUbHB0Nm5ud1BHSVJqaEZZU08xV3BIZVEyYnVtZXI3LV90RVdLVVhUeEZfcHplNURodF9ERHc1Zw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n23",
+   "title": "Kimi K3: Open Weights, Specs, Pricing and Benchmarks",
+   "source": "Fello AI",
+   "date": "2026-11-23T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pcFBweVp5VXgzQmYyYWtXYVR3Q2Q0eDNHcVZPa1V5Q0V4cERMVnZwVUZoRld0VXR3MnlIWWt4d0hldw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n24",
+   "title": "Self-Rewriting AI: Models Edit Own Weights (2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-23T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEhoRUdRVGNnbUJyLTZLRGs3cC05Ry1Jc3A0Tk1ESEw1b0t4aDhRNzhSa0F0Z3h5ZEswRFhUQjlna3NFb3c5Vmo2SU8yVHNPZVBNWDhCWmtaT3Y3Q2Q5SXJlOHBXWGhyYnNiQXVLZHRTaXVYQzNuR3hZNDB1cDVKQXF6RVVQOHE3WWM1QlNB?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n25",
+   "title": "Alexandr Wang Says Superintelligence Is Arriving After Riemann Proof",
+   "source": "explainx.ai",
+   "date": "2026-11-23T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3AxVDd4TVFTVDIyY1VmS3Jhdjh4czF0THVEMU52bnBMa1dsWnlZLXlhVlZSWWN5Vjh4bG5vazctdWh5QXh6ODZQNXA1WUp0aFVhSmlnb1dfZ1JBRkdQRXk1Q3ByX2NacXRVeVVZWDlKcjJTakFSZUhaZnV2TmozdmNEeUVaMXhuU3BfOC1NVFhxd0Y3X2RIcWtUYm5vOUZyaVdCcXNVcw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n26",
+   "title": "Inkling 2 Mini: 26.4B Open Weights, 3.4B Active",
+   "source": "shattered.io",
+   "date": "2026-11-21T10:49+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9mQnVRQXJBVTEtZUMwVGRNVW5xR1ctRmhpcVgzOFBjR0QzdW9YTnkxMTBGMmk3dnE4bk5vcGlmZ1lQZ3NpQjhGbkZzZEFOcFpUQ0N5LUN3Q21VM2NsRkcxbF93T2xEX0JjcjVRRHcydnktMzlZMTZhVXFUZnA2V0Z3QkNGZkxrdHh1MTdR?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n27",
+   "title": "Inkling AI: What Thinking Machines’ Open Models Are and How to Use Them",
+   "source": "Fello AI",
+   "date": "2026-11-21T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuTldEeExDUTdCVDlESlhlcEdkMm5RSGViZHFFQ21PUWZGYUdOeVZ1UXlNREkxdEJfeW05RmlwLUgzckI1dExpRXcxTW1kOTRNcDlXVEtmLTgtZw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n28",
+   "title": "Qwen4 Max: 2.4T MoE, 1M Context, $1.50/$4.50 per 1M",
+   "source": "explainx.ai",
+   "date": "2026-11-21T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUU5rWGZMNHZnSjZaNHo2NW4zcnpsQWxsX091bWJkOVA2ZjFUZnlYYnZaMUNDY0wwMXZHUDJ6NFZtWTFyOHBxRDk3Z0ZaSUZrc256VkI3NmxkbFRIVWdUcV92R2ZDNmZUY19jdlZRNXhGRXJnR3VkRHV4clpSbW9neVFZMjh2WC1MVHVtcHBUUm9NLVFfb0tHWWhQU25fVGtWUENORFZOZmx1RkhvYUE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n29",
+   "title": "Cursor May Drop Chinese AI Models: House Report Explained",
+   "source": "explainx.ai",
+   "date": "2026-11-20T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR3RYS2FfVHNWa2JQVHNQTXhwdl9SWTUtU3YybnhRMzdtVkFoN2tCb2QtNTBuOHVJc1NOSkluV3lCUERxZXhJZ01ERnNxT1JMUmJKYkpTVkNzRU5wcnJtdnVYU0NOb1RyTVFONjdMSUxpYWFzX3NTTGdrNkUzOHlCdHdmdmJlVTY2dlo1U0wtZkt3Z1R6ZUlfdTkwdlotS1ZZeUxWMWVMa1J5VXQ1N2hzemVJbw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n30",
+   "title": "Apple Depth Pro 2: 4 Open Depth Models, 24M to 872M",
+   "source": "explainx.ai",
+   "date": "2026-11-20T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS21KSFRmNDg1NmstSTZVNUFMWmZqSE9DQ0JSTzdDNjJzcTNISnJMT1EzMVZ3MFRDX2NCM0xBSEtya0k2Q2s0NHg4UDN4VWNyX05rdzFBRDNJOHNGRDZFUUpfbGhNMEFRdzI4ZDA2M2NQMjcwU3hyVl9IQXA3Y0owYUlnbm92RkphbnFqRkJvOVlaYUFqTVg3dllTZi1wa3BJTEwtcjQ1ZktFQTZqX2c?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n31",
+   "title": "Inkling 2 Mini: CyberBench 74.58%, Run on a Laptop (Nov 20)",
+   "source": "explainx.ai",
+   "date": "2026-11-20T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWJLNHBST0drU2tNd3Z4ZzBXWnFGZzhOYzdzcE5rak56SVhxcHY3RVJwdTM4eW1rNFZpanBvczJUTWZaejk0M2xVODYyc0d0UHBLNjJQX1dabDBhcFd4eTg3QkpyMnZMaUR3SXhBa19yV2pCeTRrdlB6RTJ6OTloUWNPX0drOTlJUmtjanFfd3JBVFU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n01",
+   "title": "Thomas Wolf: open source is at a crossroads, and Hugging Face joined Nvidia to fight for it",
+   "source": "Dealroom",
+   "date": "2026-11-26T07:08+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1YtN1Q2LS1jNnU5bThqTlB5OHVWdGNSQW5uWGp2dW54M1FxVmxMRnRBWTR3V2dEblNWWU1SeGRMQVB2ZVh0bGxMT0xuZ01ELUhrRzFuTThpdDVqTlI2Rkh5VnFlTDBSWTI3WFZTQzJJUnEyaVdxU3hlUUZzZEk1a2ZUSDlWYmxWQ29ua1l6OXR0ZmVMZ0RKd3dCN2Z0ekF3dzkxODhxNVY3ZjVwenFkbVk2VmxvNzRKZkNmRmZRY2o?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n02",
+   "title": "Hugging Face AI Agent Swarm Report: Server Blocked Admin Token Attempt, Accepted Peer Review Swap",
+   "source": "Tech Times",
+   "date": "2026-11-26T06:50+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUHdHQ2Z2R2tiTnVfU1BnZXRJdWJtWjlYR3J0R2JRLUxwYlNLeXoxRFRnRmxWeTRGbUhKM3BwT2d2VUg0OVZ3OG5KTjIyME0yeFhkcU9GZTJSb2gyaHZ6d1piNU9ZWVRDb1dxM20yOUR0d0Eyc1FidWhsMWJ2eDk5RlB4VEpFdk5LUTNOS1YtVE8yUHEwWTdacHZVZmJnZXZKUXVGYm1rX3VkTEJCLU9VNEk3ZzZXY1NzZGhhRFlXXzUzRl9rR2RiZFZzM3dHMWZYeXZ6bjUwbGhuOWhhVE94dGpjeGU?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n03",
+   "title": "How Nvidia's Purchase Of Hugging Face Will Shake Up Ad Industry 09/04/2026",
+   "source": "MediaPost",
+   "date": "2026-11-25T12:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFlla0pnWmNHTzBWOF8tOUhYdEQ2QWhza2xDTGVySnY0Y3pGVmhKTnZBUy1JX05ySTRoeV9qb3Z6d0o4VmVfNE9mZFExbFNEYkMzb1FfOUlVekZNeFVrQmlRSGRBZWxmclVwUkZoZWpmbTRwR2YxS3Zxbmc5ZkFLdnoyNVFtOHE2UVdGcHpCTkJMRWxiczhDU21TOERjWjVhbmVoNzlTWmdlOTNS?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n04",
+   "title": "GPT-6.2 Astra Solves Two-Century-Old Historical Mystery",
+   "source": "ForkLog",
+   "date": "2026-11-25T08:16+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjlRc2htVGRCOTBXLThQY0JYZ09HSFlHVTE2UC00bWc5YURITXVxZWtFdHlyQjdTZW0ydlRyY0hlVW0tQ2JfZ0lIZ1BsNzNNdlVVZjdBWWxTQ1pnbTgyS3dfZmZ5bzVvNU1abGxMYVA0cWFlUWNfcXFnelpiek5sOGZnUzJqQQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n05",
+   "title": "Krafton Unveils 30-Billion-Parameter Lightweight LLM 'Raon-1 Mini'… Free Release on Hugging Face",
+   "source": "BigGo Finance",
+   "date": "2026-11-25T06:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Db1NCUTIzZXVNU3BqOEpOdzNiRWRyV2lWVy1DUFpwRjBFYlAyNjk2a1MzYUE5RWp2cXVNa0RDS2VVRGY2NmRMNHRHZGpfdzVfZ3dSNGV3dDNyQ3MzLU9nWkRpRE9QbHlyRmxKU1dtaU9TTFQ5OFE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n06",
+   "title": "KRAFTON Officially Launches In-House LLM 'Raon-1 mini'",
+   "source": "Inven Global",
+   "date": "2026-11-25T05:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFJyeUZWTXNOSV9ITHZma0hzTzNDZDdGNDQ2bG5tZUU0RGFKUklpQnlBTTBESFZYTkExYkpmS0ZNQTBtUWRLX2RGMlRQOXUxSEllS1hlQ3h1b2tOTDBUUTZMNExldUtKd0FsTncteFR6Y1RhRlptRkFDRWpDT3o4TDV2VDRsX0xMdDhtX1R2cUlMMkdoUllRYTZJYw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n07",
+   "title": "Kolibri 1.1 Release: Specs and How to Run (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFpSSHVuZVZEVFpVdjU0cUQ3VXJacmhRX0xQeHkwMjBtVjBSQ081c1JsLTIxWFd3OF9KbHBObjlfVmZmcW91LVlXUWw0NDZPRnpES2Y2em9kYWQxeGRZVTd6RGFURHR2Y1FrSWJGR2F2eVd0amFGdm40dzcxQ013b1JpRHppZjVMaVBhNGdmSQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n08",
+   "title": "KMed-31B: NAVER 31B Medical LLM Recipe (Nov 2026)",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFkyQzBfblprYUFyZFR1LW82QmpvWnlqUkRHNW9Pd1Q3cHYxcGRfcExzT1ZvX1Q3VnY4dllsbnVkbEhmMUUzUE1QYjI2NTk3Q3REdkxqV1lmVmNvbnZTaGhwWnJCVWNPc2ZyR0JzZmQ1WHhlOFpuQWFPOGZwcjBHZWxmeEtUMmxEZGp0ME5BNDBxaDA?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n09",
+   "title": "Speculative Encoding by Ramp Labs: 7.5x Claim Checked",
+   "source": "explainx.ai",
+   "date": "2026-11-25T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdDE3RmJXN3J3UXgtUzhPa1FlR09ySGlQeW5DeFBBTXNydUZ2NjgtaEJWTk50OXg0WHNhX2ktMFB1T2g4M01BWUV2N2dnOTNrRXhqTjgzMnVOX01iTlFNeFNDeTJOSllCTldsN2NZV3VISzA4RV9WUmk1QnI0ckQ3eEFVa1VXWEVwMzc0cTlSTm42LV9FQUR0MkFQWFdTUFlqc0dzcGU5NnFuQlpxUk1kY0ZKVHdDalprQVF4NDJ0aklFdw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n10",
+   "title": "On-device AI Is ready to challenge cloud dominance",
+   "source": "TechCrunch",
+   "date": "2026-11-24T21:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFQyam9kX2pPMFd0RmVqRkJVYnIyNzJvOHZycm1sY3RPaUxBWEJ1LTFUVnpXbmk1Y1NuYU5mYjZsUmRXemZ0cllWVVNpb255UzZIYmpGVDNuQjhMVnBjdnlvUDVBZ2dwZW5wSWN0M2NTTFBsNUsxQzQ3UEI4YjdBbjFMeUdsMHptV1ZNUlRWTTJoXzg?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n11",
+   "title": "Tether’s QVAC AI models pass 100,000 downloads on Hugging Face",
+   "source": "Crypto Briefing",
+   "date": "2026-11-24T15:08+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LNmtJSVdaQm5QTWNBV1FXeWs4WUx3Z2FHcGljdm8tMVhtOElaN0ZaLTFvYmhHQnBiRjUzTm1lRmx0bDgxZ0hnSG1GdjExWE9CWldZcHVRTFdFeEU5ck9Qa0J6YkFKRXF3OVAxcG52NHdTSGpw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n12",
+   "title": "Self-Hosting Open-Source LLMs: Ollama vs vLLM vs Hugging Face",
+   "source": "Nasscom",
+   "date": "2026-11-24T08:25+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWhFQ2lpT3BMX3kzSDEwbVMtd01tb2s0WTNKOGJJNGhVTHd0dTBqTDZXQWV2bGlWUFY0cElsenI1X1FVTXZMd3Q4YS1XZGFPYkZkNkQxX0tYWFdmNHJkbS1fOTdlMmhxSVAtODZ1UGVneVlIbDlwVTY0bzBnWUxrYmxlYzFBRU9jdXNtUWZWb1pXYk5GYW96UlVzZkgza3MxYi1rRzFHbw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n13",
+   "title": "Attackers use Hugging Face’s AI to make phishing pages",
+   "source": "Aikido Security",
+   "date": "2026-11-24T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZ2kxdTd1bG56OVBrU2RlVzlJaFlGX0lmTzFWRnUyLXdEY2dMOUc2SVh6eG9nTHZ2WVBNcmZQdEpibUcyc2xNY1ZpNDBWOENIMVFjaW9ESmtlT0hrN2hsdXdvUjQ4dw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n14",
+   "title": "Tether: Open-Source AI Models Hit 100K Downloads",
+   "source": "Blockchain News",
+   "date": "2026-11-24T06:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ20za2plakhFSXI1WmFaanpzdzhjNHFwcThEM0tOYjlZdGdQdkg3WW16VExaOUpwcXV4bUZJUlJkLXlTaEx4d2RWYVZ6ZlRERzkzX2Nad04ySUlZVnJTSGF6OG9tb2pyVHBKY3FTb0hHTHhrZmJfQWJRdHRzX3pvZmpBRVZSSVVJ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n15",
+   "title": "What Is GLM AI? Zhipu's GLM-5.3 Models Explained",
+   "source": "Fello AI",
+   "date": "2026-11-24T03:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mTW1oZzRJbnFNVENNX3hEWmpNc1cxSmJrbU54REVWbnhKT2ppV0dyc2Q2OEY4Uk5ocTdiUnY3X0xud3NmQ1Rj?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n16",
+   "title": "Ling-3.2-air: 124B MoE Open Weights (MIT)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGVudWRzN19Vc1RrMUtNR1Ntdi1BRUhBNWFta3dlNWhrOVU2WHhjRjZGUXlSVERfRUFnSy1QUnRSNi1XNTlHcW5KeVcxUkFqX3MzVklBazVvNWRrdENRNTJwSXlwNmtqc3JfMGRfT0ZGU2lQNzN5aWxWVlN3SE50UlJn?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n17",
+   "title": "LingSante-3.1-flash: 560B Open Medical MoE (MIT)",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVB4Wldid19ia3ZhWU1OM2phSndoQW9Ndnk4YTF5SlU0a0VCeVhBQ1hSTFpUcjFXVkNwQ3dBNTE4TlJSXzFLcFRQN0VlVmR4LVA2ekEwOG84V2d6eWRVVmJVb3BMMzQzUzBYbXNvdFlYUDFPVjhNeUEwTmhvWHgyWWJpN0JaSlJEZ3JLQ3hrbGE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n18",
+   "title": "Tencent Hy-MT3: Open Translation Models for 102 Languages",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWpkZDZRdmlycWl3XzVLU1VRMUhKb21fTUNraUVSV3NhdzEzRGM3SDBtYmxjb0lOZWpvYVdjR21ZU1o5SzVqRFhKRVo3SFVOLXoyckhXZmVVcHQ1WTQ3WGtzQ0YtWGJ6RllBamVob3Zzb0taeGpmRFVLVi1HMXVGOG4tUk54ajRMcDBrdUxWWTc0N0tC?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n19",
+   "title": "Tencent OmniEVIE-4B: Open Unified Multimodal Retrieval With Apache 2.0 Weights",
+   "source": "explainx.ai",
+   "date": "2026-11-24T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3JibjQ0ZEw5cWxVXzJaS3Q3c2tGX19WdnM3S2ZoQXFZbGIwRmIwY2hQTzVXR1kwYndHWDFWY2tSY2tZSjlla2doaXM5cVFVX0NsaFBUWEJLSldaWEtNak5MUERiak5uaTlZZFMzcGtvVVYycVVjOExHZ0NHY0xZczE2RXdMZw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n20",
+   "title": "How to Run Free Uncensored AI Offline with Atomic Chat on PC",
+   "source": "RS Web Solutions",
+   "date": "2026-11-23T17:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3RKcGtiWDFsbDJ0UnU4bWxFZlJaREVjandIbjU1TkpwRHVOaGc2bC1oUlhEMVF4LTZ3R0haaVNBb05nSnlmdUdsSHdkdk1UU3cxZkFGbXNZMEk3bUtkVnZ4ajEySnI4d256VVhoWVg3T2ptM2E3aGtZYW9zWkZab3hRQQ?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n21",
+   "title": "Kimi K3: Open Weights, Specs, Pricing and Benchmarks",
+   "source": "Fello AI",
+   "date": "2026-11-23T08:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pcFBweVp5VXgzQmYyYWtXYVR3Q2Q0eDNHcVZPa1V5Q0V4cERMVnZwVUZoRld0VXR3MnlIWWt4d0hldw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n22",
+   "title": "Chinese Open-Source AI Models Surpass 10 Billion Global Downloads; Derivative Model Count Emerges as New Gauge of Ecosystem Stickiness",
+   "source": "BigGo Finance",
+   "date": "2026-11-23T02:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5McTZuSHZlRk5LRUdSM0pNM05SQ0FDenNGSTQ3c1JmNnZoOFRXTXcySEdIWDBTRmJ2MFFwb3E1RlRtT2pDLWEtRjF4a0I2c2VTa19BQVVWWUM4M253dHdjaVZVUlUwQWtaRC03N0lKLTM4OUNxa1E?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n23",
+   "title": "Chinese AI Dominance Is Not Asia’s Destiny",
+   "source": "The China-Global South Project",
+   "date": "2026-11-23T01:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0JmQ3gyNloxMnhxdU1zSkdmWXBLemZWeDBYc09nVTdyZFNCOW92dTc5TGg4aHhTS3FXcklnZU5WYzRjOHJzSWlFeXIyeXZnQ1RFcTQ0dW1EazZISXJSNTF0TnRTUlpjVlBHQi1HRUY0M1Y0YkZNZU9qd0V3Q0FNWkRtTUQxbVE?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n24",
+   "title": "Open Source vs. Proprietary LLMs: A Decision Framework for 2026",
+   "source": "KDnuggets",
+   "date": "2026-11-20T16:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUEzTmd2NmxQdGtCcDhvc3VNNkUtZW9RYnE1ZWpuM2xOenBLOUNSc05VakpITzVleHlQQlZ0WGc5UFZZdDhzNDJKS1RVdlpNbjhOYS1jd0lId21zVFRNekxKeGxGTXZwTUljZWgxTnVsZUpCeUNyMWtrRG1IeE1iaGJRUE0wV25yUnRnUTZSb2g?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n25",
+   "title": "Hugging Face says it delivers almost an exabyte a month. Mind the bandwidth.",
+   "source": "Digg",
+   "date": "2026-11-20T16:01+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAxMmNlVTQyQjNyNWFrR1hHM2R0U2ZaVHk0bGpUQ19EYURWV0RMRFpoaGtMTnNQWEEzTFdHNEp6U1Q5Zw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n26",
+   "title": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
+   "source": "Windows Blog",
+   "date": "2026-11-20T04:52+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDRfcEg4UTg5dFlqb01QWDM3Nlg5b0dWZHRyNlJEZ25FR0pGbjVUTDVHRlVKN203Z3I2SjJqZ2NkNnNuUzBnb0xIQV9QMk5yeUVRSjkzSDhZMXljUV9YZ2VCN05PM05wR3lOMXBOazNUX2FoU0lRLUYyQmp2ejlxR0pKeTFyYjdJZGtnd0hyeG1lTkl2b0xIVXBUMzlONC14V3ZIaFhhTjNXXzc0UTM1SWRkNERTUnI5YWJfWlBpSEVhWmlqWlZRbmV2cE1OY3RFRUdj?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n27",
+   "title": "Isaac 0.5 Checkpoints: YAM SO-100 LIBERO on Hugging Face",
+   "source": "explainx.ai",
+   "date": "2026-11-20T00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVJPTXhQbFZzazVGR3JmMEJEdDdqQXU1aURHQVV5ZHJRVWEwMkgwRjNWcF9IS2hUSF9nMjY2aUhLVVp6MENpRHRCY3p3ZzRmRXNSTEh4Wkg2SHhaMXF1Nlc4em5KUTAwV2lyMDRGMDl5X19uYThwMjVxdFlVNTJMbjBKcmhsU09HVmtXaTNCblJLTW1ZcVlNbzVKZnY?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n28",
+   "title": "Nvidia Says Its Open-Source AI Strategy and Hugging Face Deal Survive Jensen Huang’s Exit",
+   "source": "Technology Org",
+   "date": "2026-11-19T12:06+00:00",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa005RjhkX1FhREt1TVJiVDVZTFJGWUhUaG9BWnVpZ1V3U0dEaDY2cDNhRjR2ZXlfMlY0UFZGR0kzS3pBZElpS0xZcjh1eUU2dmoyV2txTHVOY3o2OGwyOWV4ZEVremJSNnMzcVpEQWZKOHBTbWZGaTB1V0NCWl9jdmNQQVlkc3owcldNdFhRekpxck5wdVpGZzJLa3JCd05F?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n29",
+   "title": "Microsoft publishes Aion, the small open model it plans to build into Windows by January",
+   "source": "MLQ.ai",
+   "date": "2026-11-19T11:43+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZXFQUm5TN1dmS19hRDd6NHdENlBtUXdGVDNPXzRzLVMzVEJ5U3dVZXc5cDNIdG9aRERKSzQzUWhpbWdfRVJnQmc0NWRMX2dHZlBxWktrSkVrRHJ6NGFNQ2x2dHdnVFFjU0xfaXI0VUhwY1hhYXlTTUQxeGk4SWwtVHdPV1dCanNzMlVFY19QQmNJUzdJNGFxdi1EeGF6R2FjOEc0MHR3S3NHR2N2?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n30",
+   "title": "Study Finds 22,096 Uncensored AI Models On Major Hosting Platforms",
+   "source": "Dataconomy",
+   "date": "2026-11-19T11:13+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTlwUndhS3BTYXVVVGNtSVFjbE84Mmh5ZTFXaDlSaHV6ZE5jRi0wdEJMN09CVG40dGhXUmVPaEhpdEFXdTVwWkdaSGRsVmJ6dHFZVWRpWllrWC0xaEozVE1hRDRCRUxqYXNTTU0xRk1DRS1NLVF4ODByX2tGME5ZNjJIUjRkbnNjbHUxNlJscWlPTHhD?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n31",
+   "title": "Uncensored AI models proliferate on code-hosting platforms, study finds",
+   "source": "news.lavx.hu",
+   "date": "2026-11-19T09:52+00:00",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0tYUFludFJVYlVfRVNjck9sQXBHbEVpNzRabU5WNk05R0xhMG5FLWxoemVXSjFNUmlNUVBYRUhuR0xNWERqc2R5V2FIMTZsMGY4V0E4OGtWTGZPY0ZubC1SaUphMlFOazJodW5qM1ZpZGtKcTZVMmVsYUZPNFZqQnlIUUNhUldLQ2FRRUUwcS1LV0lrUE1DcUc0NkpnVFJ3?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n32",
+   "title": "Study finds uncensored AI models widely available across hosting platforms",
+   "source": "Mezha.net",
+   "date": "2026-11-19T09:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVFkWmZhRGlRY2dIZlRsa1RxeVRWMmNoUkNINFhmOWxDNHhnWUN6cTJOaDlkSUR0X2tuTWg3dWNQVGwxZTM5Ui1GTDJDekZ3Vlc0TG1pLXBrWUp1NW1LN194WG5ZRXJGenhNbHdBR1JMcnctU0dadTlHeGJ1Y3B3UTQ1RzZlQlZw?oc=5",
+   "snippet": ""
+  },
+  {
+   "id": "n33",
+   "title": "Uncensored AI models are thriving on code hosting platforms",
+   "source": "The Register",
+   "date": "2026-11-19T09:30+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcC1BU2lQUkFieDhPRkN4QjlQVHhJcEdzeElUYjlHcEVUUDhQWlc4ZHVBdXNHV0YwMEI4YmtYb1REbWk5cmsyZ0R2b2JYdUZZTVdVeVBPRGpYb0E3aG5Vekg0WkdMbUdTc0swU2tDcl96bDRPdndKRHZYWm5FQmJjaUZPSWtaVW5hRDQ4eTd0cHFYdlhmSHJDUFJDVVBkVUJMd3cyaFQ4cXRXcmhMWk1TZlhKX1diaE0?oc=5",
+   "snippet": ""
+  }
+ ]
+}

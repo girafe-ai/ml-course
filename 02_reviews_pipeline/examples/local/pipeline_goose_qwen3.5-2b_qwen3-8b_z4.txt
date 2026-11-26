@@ -1,0 +1,15 @@
+$ python3 pipeline.py --period 2026-10
+LLM_BACKEND=goose LLM_MODEL_FAST=qwen3.5:2b LLM_MODEL_SMART=qwen3:8b
+
+1/4 read_reviews
+2/4 label
+  разметка: 0 из кэша, 105 отправляем модели
+  [llm] goose:qwen3.5:2b attempt 1 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+  [llm] goose:qwen3.5:2b attempt 1 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+  [llm] goose:qwen3.5:2b attempt 1 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+  [llm] goose:qwen3.5:2b attempt 1 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+  [llm] goose:qwen3.5:2b attempt 2 failed: goose exit 1: Error: I've reached the maximum number of actions I can do without user input. Would you like me to continue?. Check OLLAMA_HOST and ollama list
+  [llm] goose:qwen3.5:2b 36.9s
+  [llm] goose:qwen3.5:2b attempt 2 failed: $: missing keys [], extra keys ['type']
+
+Прогон с контекстом 4096 прерван оператором после первых отказов Goose, чтобы запустить полный замер с контекстом 16384. Итогов и времени полного прогона нет.

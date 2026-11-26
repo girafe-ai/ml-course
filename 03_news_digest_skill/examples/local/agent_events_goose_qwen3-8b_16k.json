@@ -1,0 +1,14 @@
+[
+  {
+    "type": "message",
+    "text": "The model returned an empty response. Please resend your message to continue."
+  },
+  {
+    "type": "complete",
+    "total_tokens": 6036,
+    "input_tokens": 5904,
+    "output_tokens": 132,
+    "cache_read_input_tokens": 4372,
+    "cache_write_input_tokens": 0
+  }
+]

@@ -1,0 +1,14 @@
+$ python3 evaluate.py
+LLM_BACKEND=goose LLM_MODEL_FAST=mm26-qwen3.5-2b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+  разметка: 100 из кэша, 50 отправляем модели
+  [llm] goose:mm26-qwen3.5-2b:16k 7.9s
+  [llm] goose:mm26-qwen3.5-2b:16k 12.1s
+  [llm] goose:mm26-qwen3.5-2b:16k 19.7s
+  ✗ пачка r101…, попытка 1: ["r104: темы ['courier', 'order_quality', 'payment', 'delivery_time']", "r105: темы ['courier', 'order_quality', 'app', 'payment']"]
+  [llm] goose:mm26-qwen3.5-2b:16k 7.7s
+  ✗ пачка r101…, попытка 2: ["r104: темы ['order_quality', 'payment', 'app', 'prices', 'courier']"]
+модель дважды вернула некорректную разметку — останавливаемся, ничего не теряя молча
+
+exit=1; elapsed_seconds=27.61

@@ -1,0 +1,76 @@
+{
+ "gold": {
+  "delivery_time": 48,
+  "courier": 27,
+  "order_quality": 43,
+  "payment": 37,
+  "app": 36,
+  "prices": 28,
+  "support": 17
+ },
+ "pipeline": {
+  "delivery_time": 48,
+  "courier": 27,
+  "order_quality": 43,
+  "payment": 37,
+  "app": 36,
+  "prices": 28,
+  "support": 17
+ },
+ "naive_runs": [
+  {
+   "delivery_time": 40,
+   "courier": 21,
+   "order_quality": 38,
+   "payment": 29,
+   "app": 26,
+   "prices": 21,
+   "support": 11
+  },
+  {
+   "delivery_time": 48,
+   "courier": 27,
+   "order_quality": 43,
+   "payment": 37,
+   "app": 36,
+   "prices": 28,
+   "support": 17
+  },
+  {
+   "delivery_time": 48,
+   "courier": 27,
+   "order_quality": 43,
+   "payment": 37,
+   "app": 36,
+   "prices": 28,
+   "support": 17
+  },
+  {
+   "delivery_time": 48,
+   "courier": 27,
+   "order_quality": 43,
+   "payment": 37,
+   "app": 36,
+   "prices": 28,
+   "support": 17
+  },
+  {
+   "delivery_time": 48,
+   "courier": 27,
+   "order_quality": 43,
+   "payment": 36,
+   "app": 36,
+   "prices": 28,
+   "support": 17
+  },
+  {
+   "delivery_time": 48,
+   "courier": 27,
+   "order_quality": 43,
+   "payment": 37,
+   "app": 36,
+   "prices": 28,
+   "support": 17
+  }
+ ]
+}

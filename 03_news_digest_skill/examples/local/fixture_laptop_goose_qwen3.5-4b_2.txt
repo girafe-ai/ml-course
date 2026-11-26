@@ -1,0 +1,13 @@
+$ python3 run_digest.py --fixture examples/local_llm_news.json --out out/laptop_goose_qwen3.5-4b_2
+шаг 2: собираем новости скриптом
+news: 13 items for 'локальные языковые модели' over 7 days
+шаги 3–6: модель отбирает и пишет
+  [llm] goose:qwen3.5:4b 57.1s
+  ✗ попытка 1: ["«После замены NVIDIA на AMD многие переходят на CPU, а NVIDIA выпускает ПК для запуска моделей на 120 млрд параметров.»: чисел ['128'] нет в исходных новостях"]
+  [llm] goose:qwen3.5:4b 40.1s
+  [llm] goose:qwen3.5:4b attempt 1 failed: $: missing keys ['headline', 'sections'], extra keys ['ids', 'summary', 'title']
+  [llm] goose:qwen3.5:4b 60.7s
+  ✗ попытка 2: ['пунктов 13, а можно не больше 10']
+модель дважды не прошла проверки — сводка не сохранена
+
+exit=1 elapsed_seconds=158.10

@@ -1,0 +1,24 @@
+$ python3 naive.py --all --runs 3 --model mm26-qwen3-8b:16k
+LLM_BACKEND=openai LLM_MODEL_FAST=mm26-qwen3-8b:16k LLM_MODEL_SMART=mm26-qwen3-8b:16k
+
+LLM_REASONING_EFFORT=none
+  разметка: 150 из кэша, 0 отправляем модели
+  [llm] openai:mm26-qwen3-8b:16k 26.4s
+  [llm] openai:mm26-qwen3-8b:16k 4.3s
+  [llm] openai:mm26-qwen3-8b:16k 4.2s
+
+Отзывов за all: 150
+
+тема                        эталон  пайплайн  один промпт #1  один промпт #2  один промпт #3
+Сроки доставки                  48        47              28              28              28
+Курьер                          27        27              24              24              24
+Состав и качество заказа        43        42              18              18              18
+Оплата и возвраты               37        35              22              22              22
+Приложение                      36        34              19              19              19
+Цены и промо                    28        21              16              16              16
+Поддержка                       17        15              14              14              14
+сумма ошибок                     0        15              95              95              95
+
+сохранено: out/naive_all_mm26_qwen3_8b_16k.json
+
+exit=0; elapsed_seconds=35.05

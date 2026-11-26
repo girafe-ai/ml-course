@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#101217"/>
+
+  <!-- Заголовок -->
+  <text x="56" y="40" font-family="Arial, sans-serif" font-size="56" fill="#F4F5F7">Генерация презентаций</text>
+
+  <!-- Шаги процесса (визуальная схема) -->
+  <g transform="translate(280, 135)">
+    <!-- Step 1: Составить план -->
+    <rect x="10" y="30" width="260" height="70" rx="8" fill="#142825" stroke="#F4F5F7" stroke-width="2"/>
+    <text x="100" y="52" font-family="Arial, sans-serif" font-size="28" fill="#AEB6C4">Составить план</text>
+    
+    <!-- Step 2: Подготовить содержание -->
+    <rect x="310" y="30" width="260" height="70" rx="8" fill="#142825" stroke="#F4F5F7" stroke-width="2"/>
+    <text x="390" y="52" font-family="Arial, sans-serif" font-size="28" fill="#AEB6C4">Подготовить содержание</text>
+    
+    <!-- Step 3: Собрать PPTX -->
+    <rect x="610" y="30" width="260" height="70" rx="8" fill="#211D2D" stroke="#F4F5F7" stroke-width="2"/>
+    <text x="690" y="52" font-family="Arial, sans-serif" font-size="28" fill="#AEB6C4">Собрать PPTX</text>
+    
+    <!-- Step 4: Получить превью -->
+    <rect x="910" y="30" width="260" height="70" rx="8" fill="#211D2D" stroke="#F4F5F7" stroke-width="2"/>
+    <text x="990" y="52" font-family="Arial, sans-serif" font-size="28" fill="#AEB6C4">Получить превью</text>
+
+    <!-- Step 5: Проверить результат -->
+    <rect x="1210" y="30" width="260" height="70" rx="8" fill="#142825" stroke="#F4F5F7" stroke-width="2"/>
+    <text x="1290" y="52" font-family="Arial, sans-serif" font-size="28" fill="#AEB6C4">Проверить результат</text>
+
+    <!-- Step 6: Редактирование -->
+    <rect x="1510" y="30" width="260" height="70" rx="8" fill="#F2C77E" stroke="#142825" stroke-width="2"/>
+    <text x="1590" y="52" font-family="Arial, sans-serif" font-size="28" fill="#F4F5F7">Редактирование</text>
+  </g>
+
+  <!-- Подпись результата -->
+  <text x="320" y="840" font-family="Arial, sans-serif" font-size="24" fill="#AEB6C4">Готовая презентация</text>
+
+  <!-- Стрелки процесса (серые) -->
+  <path d="M 150 210 L 280 210" stroke="#D9D9D9" fill="none" stroke-width="3"/>
+  <path d="M 470 210 L 600 210" stroke="#D9D9D9" fill="none" stroke-width="3"/>
+  <path d="M 790 210 L 920 210" stroke="#D9D9D9" fill="none" stroke-width="3"/>
+  <path d="M 1180 210 L 1310 210" stroke="#D9D9D9" fill="none" stroke-width="3"/>
+  <path d="M 1400 210 L 1460 210" stroke="#D9D9D9" fill="none" stroke-width="3"/>
+
+  <!-- Обратная стрелка редактирования -->
+  <path d="M 1520 720 L 1510 720" stroke="#F2C77E" fill="none" stroke-width="4"/>
+
+  <!-- Текст модели (для шагов с моделью) -->
+  <text x="980" y="630" font-family="Arial, sans-serif" font-size="16" fill="#AEB6C4">модель</text>
+  <text x="270" y="415" font-family="Arial, sans-serif" font-size="16" fill="#AEB6C4">модель</text>
+
+  <!-- Текст кода (для шагов с кодом) -->
+  <text x="680" y="230" font-family="Arial, sans-serif" font-size="16" fill="#AEB6C4">код</text>
+  <text x="950" y="230" font-family="Arial, sans-serif" font-size="16" fill="#AEB6C4">код</text>
+
+  <!-- Текст в шаге проверки -->
+  <text x="1480" y="700" font-family="Arial, sans-serif" font-size="16" fill="#F2C77E">модель</text>
+  
+  <!-- Подписи к шагам (небольшая зачеркивание) -->
+  <text x="430" y="250" font-family="Arial, sans-serif" font-size="14" fill="#F2C77E">модель</text>
+  <text x="690" y="350" font-family="Arial, sans-serif" font-size="14" fill="#AEB6C4">код</text>
+  
+</svg>

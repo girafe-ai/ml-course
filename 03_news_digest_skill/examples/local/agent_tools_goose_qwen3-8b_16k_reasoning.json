@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "load_skill",
+    "status": "ok"
+  },
+  {
+    "tool": "shell",
+    "status": "error"
+  }
+]

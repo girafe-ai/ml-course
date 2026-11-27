@@ -1,7 +1,7 @@
 # Machine Learning Fundamentals: YMLS Uzbekistan, fall 2026
 
-The fall 2026 course of Yandex ML School (YMLS) Uzbekistan. Materials are in English, and new
-weeks appear as the course goes.
+The fall 2026 course of Yandex ML School (YMLS) Uzbekistan. Lecturer and author of the materials:
+Makhmudjon Sodikov. Materials are in English, and new weeks appear as the course goes.
 
 | Week | Topic | Materials |
 | --- | --- | --- |
@@ -14,7 +14,11 @@ weeks appear as the course goes.
 | 7 | Ensembles | [week0_07_ensembles](week0_07_ensembles) |
 | 8 | SVM + Kernels | [week0_08_svm_and_kernels](week0_08_svm_and_kernels) |
 
-Homeworks: [homeworks](homeworks)
+| Homework | Topic | Deadline | Materials |
+| --- | --- | --- | --- |
+| Homework 1 | kNN from scratch | 20 November | [assignment01_knn](homeworks/assignment01_knn) |
+| Homework 2 | A decision tree from scratch | 2 December, 19:00 | [assignment02_decision_tree](homeworks/assignment02_decision_tree) |
+| Lab 1 | Matrix derivatives, an ML pipeline, SVM and kernels | 4 December, 19:00 | [lab01_ml_pipeline](homeworks/lab01_ml_pipeline) |
 
 Interactive pages and quizzes: links in the course chat.
 

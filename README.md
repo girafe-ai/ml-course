@@ -12,6 +12,7 @@ weeks appear as the course goes.
 | 5 | Classification Metrics + Optimisation Methods | [week0_05_metrics_and_optimisation](week0_05_metrics_and_optimisation) |
 | 6 | Decision Trees | [week0_06_decision_trees](week0_06_decision_trees) |
 | 7 | Ensembles | [week0_07_ensembles](week0_07_ensembles) |
+| 8 | SVM + Kernels | [week0_08_svm_and_kernels](week0_08_svm_and_kernels) |
 
 Homeworks: [homeworks](homeworks)
 

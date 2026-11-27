@@ -19,6 +19,8 @@ Makhmudjon Sodikov. Materials are in English, and new weeks appear as the course
 | Homework 1 | kNN from scratch | 20 November | [assignment01_knn](homeworks/assignment01_knn) |
 | Homework 2 | A decision tree from scratch | 2 December, 19:00 | [assignment02_decision_tree](homeworks/assignment02_decision_tree) |
 | Lab 1 | Matrix derivatives, an ML pipeline, SVM and kernels | 4 December, 19:00 | [lab01_ml_pipeline](homeworks/lab01_ml_pipeline) |
+| Homework 3 | k-means and PCA from scratch | 7 December, 19:00 | [assignment03_unsupervised](homeworks/assignment03_unsupervised) |
+| Lab 2 | Tuning, clustering and embeddings | 9 December, 19:00 | [lab02_tuning_clustering_embeddings](homeworks/lab02_tuning_clustering_embeddings) |
 
 Interactive pages and quizzes: links in the course chat.
 

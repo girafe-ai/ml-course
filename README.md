@@ -13,6 +13,7 @@ Makhmudjon Sodikov. Materials are in English, and new weeks appear as the course
 | 6 | Decision Trees | [week0_06_decision_trees](week0_06_decision_trees) |
 | 7 | Ensembles | [week0_07_ensembles](week0_07_ensembles) |
 | 8 | SVM + Kernels | [week0_08_svm_and_kernels](week0_08_svm_and_kernels) |
+| 9 | Model Selection + Hyperparameter Tuning | [week0_09_model_selection](week0_09_model_selection) |
 
 | Homework | Topic | Deadline | Materials |
 | --- | --- | --- | --- |

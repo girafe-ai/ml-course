@@ -10,7 +10,7 @@ in one, two or all three.
 | 2 | An ML pipeline on vehicle silhouettes: logistic regression, a tree, bagging, a random forest, learning curves, boosting | 14, bonus up to 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/26f_ymls_uz/homeworks/lab01_ml_pipeline/lab01_part2_ml_pipeline.ipynb) |
 | 3 | SVM and kernels: XOR, two spirals, the vehicles again | 10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/26f_ymls_uz/homeworks/lab01_ml_pipeline/lab01_part3_svm_kernels.ipynb) |
 
-The lab is out of 30. The bonus in part 2 (PCA, after the lecture on 2 December) makes up for points lost
+The lab is out of 30. The bonus in part 2 (PCA, after the lecture on 4 December) makes up for points lost
 elsewhere, and the total is capped at 30.
 
 ## Hand-in

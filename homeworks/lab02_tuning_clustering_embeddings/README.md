@@ -10,7 +10,7 @@ hand in one, two or all three.
 | 2 | Clustering and dimensionality reduction: PCA and t-SNE, k-means, agglomerative clustering and DBSCAN, customer segments | 10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/26f_ymls_uz/homeworks/lab02_tuning_clustering_embeddings/lab02_part2_clustering_and_pca.ipynb) |
 | 3 | Embeddings and vector search: TF-IDF, LSA, sentence embeddings, an IVF index by hand; bonus: naive Bayes | 10, bonus up to 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/26f_ymls_uz/homeworks/lab02_tuning_clustering_embeddings/lab02_part3_embeddings_and_search.ipynb) |
 
-The lab is out of 30. The bonus in part 3 (naive Bayes, after the lecture on 7 December) makes up for points
+The lab is out of 30. The bonus in part 3 (naive Bayes, after the lecture on 8 December) makes up for points
 lost elsewhere, and the total is capped at 30.
 
 ## Hand-in

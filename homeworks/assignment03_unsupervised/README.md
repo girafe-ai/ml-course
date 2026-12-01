@@ -13,5 +13,5 @@ bonus compress a photo with both methods.
   course platform. Sign-up opens on Sunday 6 December at 16:00.
 - The deadline is Monday 7 December at 19:00, Tashkent time. The homework is worth 10 points, and the bonus
   adds up to 2 more, with the total capped at 10.
-- The defence starts after the lecture on 7 December, when an assistant runs your code and asks you about it.
-- Background: the lectures on clustering (1 December) and on PCA and the SVD (2 December).
+- The defence is in the class on 7 December, when an assistant runs your code and asks you about it.
+- Background: the lectures on clustering (2 December) and on PCA and the SVD (4 December).

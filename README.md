@@ -15,6 +15,7 @@ Makhmudjon Sodikov. Materials are in English, and new weeks appear as the course
 | 8 | SVM + Kernels | [week0_08_svm_and_kernels](week0_08_svm_and_kernels) |
 | 9 | Model Selection + Hyperparameter Tuning | [week0_09_model_selection](week0_09_model_selection) |
 | 10 | Clustering | [week0_10_clustering](week0_10_clustering) |
+| 11 | PCA + SVD | [week0_11_pca_and_svd](week0_11_pca_and_svd) |
 
 | Homework | Topic | Deadline | Materials |
 | --- | --- | --- | --- |

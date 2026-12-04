@@ -1,4 +1,4 @@
-# Week 5: Decision Trees
+# Day 5: Decision Trees
 
 Lecture slides: [`ml-ml-basic_lect06_decision_trees.pdf`](ml-basic_lect06_decision_trees.pdf)
 
@@ -14,4 +14,4 @@ voting together are steadier.
 
 | Notebook | Practice | Solved |
 | --- | --- | --- |
-| Decision trees: Gini and the best split by hand, depth and cross-validation, a regression tree, trees against logistic regression, unstable trees | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/27f_harbour/week0_05_decision_trees/week0_05_01_decision_trees.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/27f_harbour/week0_05_decision_trees/week0_05_01_decision_trees__completed.ipynb) |
+| Decision trees: Gini and the best split by hand, depth and cross-validation, a regression tree, trees against logistic regression, unstable trees | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/27s_harbour/week0_05_decision_trees/week0_05_01_decision_trees.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/27s_harbour/week0_05_decision_trees/week0_05_01_decision_trees__completed.ipynb) |

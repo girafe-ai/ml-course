@@ -1,4 +1,4 @@
-# Week 4: Linear Classification + Logistic Regression
+# Day 4: Linear Classification + Logistic Regression
 
 Lecture slides: [`ml-basic_lect04_logistic_regression.pdf`](ml-basic_lect04_logistic_regression.pdf)
 

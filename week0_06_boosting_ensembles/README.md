@@ -1,6 +1,6 @@
 # Day 6: Boosting & Ensembles
 
-Lecture slides: [`2026_ml_lect006_gradient_boosting`](2026_ml_lect006_gradient_boosting)
+Lecture slides: [`2026_ml_lect006_gradient_boosting`](2026_ml_lect006_gradient_boosting.pdf)
 
 One tree is unstable: a slightly different training set gives a different tree. This lecture builds strong models
 out of many trees in many ways. Bagging draws bootstrap samples from the training set, grows a full tree on each

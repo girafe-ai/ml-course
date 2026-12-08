@@ -12,7 +12,7 @@ the result really is. The lecture ends with features, pipelines and leakage.
 
 | Notebook | Practice |
 | --- | --- |
-| Model selection using optuna | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/26s_harbour/week0_07_hyperopt_features/day07_using_optuna_and_hyperopt.ipynb) |
-| (Extra) An example of stacking for multiple models | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/26s_harbour/week0_07_hyperopt_features/day07_plot_stack_predictors.ipynb) |
+| Model selection using optuna | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/27s_harbour/week0_07_hyperopt_features/day07_using_optuna_and_hyperopt.ipynb) |
+| (Extra) An example of stacking for multiple models | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/girafe-ai/ml-course/blob/27s_harbour/week0_07_hyperopt_features/day07_plot_stack_predictors.ipynb) |
 | SHAP for Regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shap/shap/blob/main/notebooks/tabular_examples/model_agnostic/Diabetes%20regression.ipynb)
 | SHAP for Classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shap/shap/blob/main/notebooks/tabular_examples/model_agnostic/Iris classification with scikit-learn.ipynb)

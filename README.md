@@ -1,4 +1,4 @@
-# Machine Learning Fundamentals: YMLS Uzbekistan, fall 2026
+# Intro to Machine Learning: Harbour Space, spring 2027.
 
 Intro to Machine Learning course for Harbour.Space University. Lecturer and author of the materials:
 Iurii Efimov. Credits: Makhmudjon Sodikov for refactored slides and extended practice notebooks.
@@ -10,15 +10,16 @@ Theoretical minimum and program for the course can be found using [this link](ht
 
 ## Schedule
 
-| Week | Topic | Materials |
+| Day | Topic | Materials |
 | --- | --- | --- |
-| 1 | Intro to ML + k Nearest Neighbors | [week0_01_intro_and_knn](week0_01_intro_and_knn) |
-| 2 | MLE & Linear Regression | [week0_02_mle_and_linear_regression](week0_02_mle_and_linear_regression) |
-| 3 | Overfitting & Regularization | [week0_03_linreg_and_regularisation](week0_03_linreg_and_regularisation) |
-| 4 | Logistic Regression | [week0_04_logistic_regression](week0_04_logistic_regression) |
-| 5 | Decision Trees & Forests | [week0_05_decision_trees](week0_05_decision_trees) |
-| 6 | Boosting & Other Ensembles | [week0_06_boosting_ensembles](week0_06_boosting_ensembles) |
-
+| 01 | Intro to ML + k Nearest Neighbors | [week0_01_intro_and_knn](week0_01_intro_and_knn) |
+| 02 | MLE & Linear Regression | [week0_02_mle_and_linear_regression](week0_02_mle_and_linear_regression) |
+| 03 | Overfitting & Regularization | [week0_03_linreg_and_regularisation](week0_03_linreg_and_regularisation) |
+| 04 | Logistic Regression | [week0_04_logistic_regression](week0_04_logistic_regression) |
+| 05 | Decision Trees & Forests | [week0_05_decision_trees](week0_05_decision_trees) |
+| 06 | Boosting & Other Ensembles | [week0_06_boosting_ensembles](week0_06_boosting_ensembles) |
+| 07 | Boosting & Other Ensembles | [week0_07_hyperopt_features](week0_07_hyperopt_features) |
+| 08 |	Midterm test | 	Revise Theoretical minimum Q1-Q23 from [program](https://github.com/girafe-ai/ml-course/blob/26s_harbour/ml-course_program.pdf) |
 
 | Homework | Topic | Deadline | Materials |
 | --- | --- | --- | --- |

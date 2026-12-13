@@ -20,12 +20,21 @@ Theoretical minimum and program for the course can be found using [this link](ht
 | 06 | Boosting & Other Ensembles | [week0_06_boosting_ensembles](week0_06_boosting_ensembles) |
 | 07 | Boosting & Other Ensembles | [week0_07_hyperopt_features](week0_07_hyperopt_features) |
 | 08 |	Midterm test | 	Revise Theoretical minimum Q1-Q23 from [program](https://github.com/girafe-ai/ml-course/blob/26s_harbour/ml-course_program.pdf) |
+| 09 | Intro to DL | [week0_09_intro_to_dl](week0_09_intro_to_dl)|
+| 10 | CNNs and Image Processing | [week0_10_cnns](week0_10_cnns)|
+| 11 | Optimizers & Regularization | [week0_11_optimizers_and_regularization](week0_11_optimizers_and_regularization)|
+| 12 | RNN and Language Modeling | - |
+| 13 | Embeddings | - |
+| 14 | Practical Session | - |
+| 15 | Final Exam | - Revise all Theoretical minimum Q from [program](https://github.com/girafe-ai/ml-course/blob/26s_harbour/ml-course_program.pdf) |
 
 | Homework | Topic | Deadline | Materials |
 | --- | --- | --- | --- |
 | Homework 1 | kNN from scratch | 8 December | [assignment01_knn](homeworks/assignment01_knn) |
 | Homework 2 | MSE Derivatives | 8 December | [assignment02_derivatives](homeworks/assignment02_derivatives) |
-| Lab 01 | ML Pipeline & SVM self-study | 9 December | [assignment01_knn](homeworks/lab01_ml_pipeline) |
+| Lab 01 | ML Pipeline & SVM self-study | 16 December | [assignment01_knn](homeworks/lab01_ml_pipeline) |
+| Homework 3 | NNs and MNIST | 9 December | [assignment04_mnist](homeworks/assignment04_mnist) |
+| Homework 4 | FMNIST overfitting & fix | 16 December | [assignment05_fmnist](homeworks/assignment05_fmnist) |
 
 
 ## Setup

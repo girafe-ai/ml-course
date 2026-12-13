@@ -13,6 +13,6 @@ looking at ready-made examples, rather than simply copy-pasting them.
 This will help you later.
 
 THis assignment is automatically graded.
-Submission is organized in [yandex context](https://new.contest.yandex.ru/contests/105595/problems).
+Submission is organized in [yandex context](https://contest.yandex.ru/contest/105595/enter).
 Follow the instructions from the .ipynb file and submit resulting .json 
 file to the corresponding problem in the context.

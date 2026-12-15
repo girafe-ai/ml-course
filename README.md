@@ -23,8 +23,8 @@ Theoretical minimum and program for the course can be found using [this link](ht
 | 09 | Intro to DL | [week0_09_intro_to_dl](week0_09_intro_to_dl)|
 | 10 | CNNs and Image Processing | [week0_10_cnns](week0_10_cnns)|
 | 11 | Optimizers & Regularization | [week0_11_optimizers_and_regularization](week0_11_optimizers_and_regularization)|
-| 12 | RNN and Language Modeling | - |
-| 13 | Embeddings | - |
+| 12 | RNN and Language Modeling | [week0_12_rnn_language_modeling](week0_12_rnn_language_modeling) |
+| 13 | Embeddings + Project Presentations |  |
 | 14 | Practical Session | - |
 | 15 | Final Exam | - Revise all Theoretical minimum Q from [program](https://github.com/girafe-ai/ml-course/blob/26s_harbour/ml-course_program.pdf) |
 
